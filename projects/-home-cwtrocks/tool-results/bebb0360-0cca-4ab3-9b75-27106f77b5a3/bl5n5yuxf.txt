@@ -1,0 +1,447 @@
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:1927:                    "ANTHROPIC_BASE_URL": "https://claude.example"
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:1955:        r#"{"env":{"ANTHROPIC_BASE_URL":"https://claude.example","ANTHROPIC_AUTH_TOKEN":"real-token"}}"#,
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2543:    "ANTHROPIC_BASE_URL": "https://a.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2566:        "ANTHROPIC_BASE_URL": "https://a.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2570:        "ANTHROPIC_BASE_URL": "https://b.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2619:        "ANTHROPIC_BASE_URL": "https://api.deepseek.example/anthropic",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2658:        "ANTHROPIC_BASE_URL": "https://qwen.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2663:        "ANTHROPIC_BASE_URL": "https://api.kimi.com/coding/",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2668:        "ANTHROPIC_BASE_URL": "https://api.kimi.com/coding/",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2707:    let broken = "{\n  \"env\": {\n    \"ANTHROPIC_BASE_URL\": \"https://a.example\",\n}\n";
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2712:                json!({ "env": { "ANTHROPIC_BASE_URL": "https://a.example" } }),
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2716:                json!({ "env": { "ANTHROPIC_BASE_URL": "https://b.example" } }),
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2987:            "ANTHROPIC_BASE_URL": "http://127.0.0.1:15721",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3029:        env.get("ANTHROPIC_BASE_URL")
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3177:    let a = json!({ "env": { "ANTHROPIC_BASE_URL": "https://a.example" } });
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3178:    let b = json!({ "env": { "ANTHROPIC_BASE_URL": "https://b.example" } });
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3195:        live["env"]["ANTHROPIC_BASE_URL"],
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3209:        live["env"]["ANTHROPIC_BASE_URL"],
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3223:    let a = json!({ "env": { "ANTHROPIC_BASE_URL": "https://a.example" } });
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3273:        "ANTHROPIC_BASE_URL": "https://api.deepseek.example/anthropic",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3276:    let qwen = json!({ "env": { "ANTHROPIC_BASE_URL": "https://qwen.example" } });
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3287:    edited["env"]["ANTHROPIC_BASE_URL"] = json!("https://qwen-new.example");
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3298:            "ANTHROPIC_BASE_URL": "https://qwen-new.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3312:        json!({ "env": { "ANTHROPIC_BASE_URL": "https://api.deepseek.example/anthropic" } })
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3331:        "ANTHROPIC_BASE_URL": "https://relay.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3337:        r#"{ "env": { "ANTHROPIC_BASE_URL": "https://relay.example" } }"#,
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3367:    let a = json!({ "env": { "ANTHROPIC_BASE_URL": "https://a.example" } });
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3371:        r#"{ "env": { "ANTHROPIC_BASE_URL": "https://a.example" }, "x": 1 }"#,
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3429:        "ANTHROPIC_BASE_URL": "https://relay.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3447:                "ANTHROPIC_BASE_URL": "https://relay.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3460:            "ANTHROPIC_BASE_URL": "https://relay.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3486:    let a = json!({ "env": { "ANTHROPIC_BASE_URL": "https://a.example" } });
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3487:    let b = json!({ "env": { "ANTHROPIC_BASE_URL": "https://b.example" } });
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3491:        r#"{ "env": { "ANTHROPIC_BASE_URL": "https://a.example", "ENABLE_TOOL_SEARCH": "true", "DISABLE_INTERLEAVED_THINKING": "1" } }"#,
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3628:    let a = json!({ "env": { "ANTHROPIC_BASE_URL": "https://a.example" } });
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3632:        r#"{ "env": { "ANTHROPIC_BASE_URL": "https://a.example", "ENABLE_TOOL_SEARCH": "true" } }"#,
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3638:    edited["env"]["ANTHROPIC_BASE_URL"] = json!("https://relay.example");
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3663:    let a = json!({ "env": { "ANTHROPIC_BASE_URL": "https://a.example", "ANTHROPIC_AUTH_TOKEN": "sk-old" } });
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3667:        r#"{ "env": { "ANTHROPIC_BASE_URL": "https://a.example", "ANTHROPIC_AUTH_TOKEN": "sk-old" }, "x": 1 }"#,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/tests.rs:724:    let config_json = r#"{"env":{"ANTHROPIC_AUTH_TOKEN":"sk-ant-xxx","ANTHROPIC_BASE_URL":"https://api.anthropic.com/v1","ANTHROPIC_MODEL":"claude-sonnet-4.5"}}"#;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/tests.rs:849:    let config_json = r#"{"env":{"ANTHROPIC_AUTH_TOKEN":"sk-old","ANTHROPIC_BASE_URL":"https://api.anthropic.com/v1"}}"#;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/tests.rs:908:        "ANTHROPIC_BASE_URL":"https://api.example.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/tests.rs:962:    assert_eq!(env["ANTHROPIC_BASE_URL"], "https://api.example.com");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/tests.rs:1013:    assert_eq!(env["ANTHROPIC_BASE_URL"], "https://api.example.com");
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/profile_roundtrip.rs:25:                "ANTHROPIC_BASE_URL": "https://api.test"
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/profile_roundtrip.rs:40:                "ANTHROPIC_BASE_URL": "https://desktop.test"
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/profile_roundtrip.rs:830:            .and_then(|e| e.get("ANTHROPIC_BASE_URL"))
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:1172:    object.env?.ANTHROPIC_BASE_URL || object.env?.GOOGLE_GEMINI_BASE_URL;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/provider.rs:582:    // wire — for Claude these are: ANTHROPIC_AUTH_TOKEN, ANTHROPIC_BASE_URL,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/provider.rs:589:        "ANTHROPIC_BASE_URL".to_string(),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/provider.rs:1051:        if let Some(base_url) = env.get("ANTHROPIC_BASE_URL").and_then(|v| v.as_str()) {
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/mcp_commands.rs:337:            "ANTHROPIC_BASE_URL": "https://api.test"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/stack.rs:1454:                    "ANTHROPIC_BASE_URL": format!("https://{id}.example"),
+/tmp/cc-switch-upstream-20261101/src/utils/deeplinkRisk.test.ts:95:      "ANTHROPIC_BASE_URL",
+/tmp/cc-switch-upstream-20261101/src/utils/deeplinkRisk.test.ts:199:    expect(maskValue("ANTHROPIC_BASE_URL", "https://example.com")).toBe(
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/golden/import_rows.rs:169:    "ANTHROPIC_BASE_URL": "https://relay.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/golden/file_modes.rs:56:                    "ANTHROPIC_BASE_URL": "https://relay.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/golden/claude_key_fields.rs:76:                "ANTHROPIC_BASE_URL": format!("https://{id}.example"),
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/golden/claude_key_fields.rs:94:            "ANTHROPIC_BASE_URL": "https://b.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/golden/claude_key_fields.rs:218:                "ANTHROPIC_BASE_URL": "https://helper.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/golden/mcp_bytes.rs:263:            json!({ "env": { "ANTHROPIC_BASE_URL": url, "ANTHROPIC_AUTH_TOKEN": key } }),
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/deeplink_import.rs:78:        .pointer("/env/ANTHROPIC_BASE_URL")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2099:                    "ANTHROPIC_BASE_URL": "https://api.githubcopilot.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2135:                    "ANTHROPIC_BASE_URL": "https://api.githubcopilot.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2152:                "ANTHROPIC_BASE_URL": "https://stale.example.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2213:                    "ANTHROPIC_BASE_URL": "https://chatgpt.com/backend-api/codex",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2226:                "ANTHROPIC_BASE_URL": "https://stale.example.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2247:                    "ANTHROPIC_BASE_URL": "https://chatgpt.com/backend-api/codex",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2263:                "ANTHROPIC_BASE_URL": "https://stale.example.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2311:                    "ANTHROPIC_BASE_URL": "https://chatgpt.com/backend-api/codex"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2340:                    "ANTHROPIC_BASE_URL": "https://api.x.ai/v1"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2378:                    "ANTHROPIC_BASE_URL": "https://chatgpt.com/backend-api/codex"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2406:                    "ANTHROPIC_BASE_URL": "https://chatgpt.com/backend-api/codex"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2418:                "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2439:                    "ANTHROPIC_BASE_URL": "https://api.githubcopilot.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2451:                "ANTHROPIC_BASE_URL": "https://stale.example.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2476:                    "ANTHROPIC_BASE_URL": "https://api.githubcopilot.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2489:                "ANTHROPIC_BASE_URL": "https://stale.example.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2509:                "ANTHROPIC_BASE_URL": "https://api.example.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2594:            "ANTHROPIC_BASE_URL": url,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2659:    "ANTHROPIC_BASE_URL": "https://a.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2705:        assert_eq!(live["env"]["ANTHROPIC_BASE_URL"], proxy_url.as_str());
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2860:        assert_eq!(settings()["env"]["ANTHROPIC_BASE_URL"], "https://a.example");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2926:        assert_eq!(settings()["env"]["ANTHROPIC_BASE_URL"], "https://a.example");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2965:        assert_eq!(settings()["env"]["ANTHROPIC_BASE_URL"], "https://a.example");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2979:        assert_eq!(live["env"]["ANTHROPIC_BASE_URL"], proxy_url.as_str());
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2984:            settings()["env"]["ANTHROPIC_BASE_URL"],
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:3175:                r#"{"env":{"ANTHROPIC_BASE_URL":"http://127.0.0.1:15721","ANTHROPIC_AUTH_TOKEN":"PROXY_MANAGED"},"hooks":{}}"#,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:3187:                    r#"{"env":{"ANTHROPIC_BASE_URL":"https://stale.example"}}"#,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:3214:                assert_eq!(live["env"]["ANTHROPIC_BASE_URL"], proxy_url.as_str());
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:3218:                assert_eq!(live["env"]["ANTHROPIC_BASE_URL"], "https://a.example");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:4319:        assert_eq!(env["ANTHROPIC_BASE_URL"], "https://c.example");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:6142:                "ANTHROPIC_BASE_URL": format!("https://{id}.example"),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/contract.rs:110:            "ANTHROPIC_BASE_URL": "https://a.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/contract.rs:115:            "ANTHROPIC_BASE_URL": "https://b.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:428:        .get("ANTHROPIC_BASE_URL")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:435:                "Claude Desktop 直连供应商缺少 ANTHROPIC_BASE_URL",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:436:                "Claude Desktop direct provider is missing ANTHROPIC_BASE_URL",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:562:        .and_then(|value| value.get("ANTHROPIC_BASE_URL"))
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:1064:            .and_then(|env| env.get("ANTHROPIC_BASE_URL"))
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:1791:                    "ANTHROPIC_BASE_URL": "https://gateway.example.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:1853:                "ANTHROPIC_BASE_URL": "https://api.xiaomimimo.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:1879:                    "ANTHROPIC_BASE_URL": "https://oauth-upstream.example.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:3109:                    "ANTHROPIC_BASE_URL": "https://gateway.example.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/stream_check.rs:77:            .pointer("/env/ANTHROPIC_BASE_URL")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/stream_check.rs:115:                    "ANTHROPIC_BASE_URL": "https://api.githubcopilot.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/stream_check.rs:596:            serde_json::json!({ "env": { "ANTHROPIC_BASE_URL": "https://relay.example/v1" } }),
+/tmp/cc-switch-upstream-20261101/src/config/ppioProviderPresets.test.ts:58:          ANTHROPIC_BASE_URL: ppioAnthropicEndpoint,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1354:                    "ANTHROPIC_BASE_URL": "https://provider.zenmux.example/v1",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1380:                    "ANTHROPIC_BASE_URL": "https://provider.zenmux.example/v1",
+/tmp/cc-switch-upstream-20261101/src/lib/managedAccountUsage.ts:42:  const value = env?.ANTHROPIC_BASE_URL;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/floor.rs:110:    // 向 ANTHROPIC_BASE_URL 取模型列表：网关（含代理模式下的 Stack 模型）要它，用户也可能
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/floor.rs:214:            "ANTHROPIC_BASE_URL",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/patch/json.rs:337:    "ANTHROPIC_BASE_URL": "https://a.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/patch/json.rs:358:                ("ANTHROPIC_BASE_URL", json!("https://b.example")),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/patch/json.rs:366:    "ANTHROPIC_BASE_URL": "https://b.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/patch/json.rs:398:            &claude_patch(&[("ANTHROPIC_BASE_URL", json!("https://b.example"))]),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/patch/json.rs:403:            "{\n  \"hooks\": {},\n  \"env\": {\n    \"ANTHROPIC_BASE_URL\": \"https://b.example\"\n  }\n}"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/patch/json.rs:478:        let patch = claude_patch(&[("ANTHROPIC_BASE_URL", json!("u"))]);
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/patch/json.rs:482:            assert_eq!(value, json!({"env": {"ANTHROPIC_BASE_URL": "u"}}));
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/patch/json.rs:504:        let patch = claude_patch(&[("ANTHROPIC_BASE_URL", json!("u"))]);
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/misc.rs:5299:            AppType::Claude | AppType::ClaudeDesktop => Some("ANTHROPIC_BASE_URL"),
+/tmp/cc-switch-upstream-20261101/src/config/jiekouProviderPresets.test.ts:52:          ANTHROPIC_BASE_URL: anthropicBaseUrl,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/env_checker.rs:30:    // CC Switch (e.g. Claude Desktop injects ANTHROPIC_BASE_URL into the
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:254:        "ANTHROPIC_BASE_URL".to_string(),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:508:            "ANTHROPIC_BASE_URL": "https://qwen.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:517:            "ANTHROPIC_BASE_URL": "https://kimi.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:530:                "ANTHROPIC_BASE_URL": "https://a.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:543:            json!({ "ANTHROPIC_BASE_URL": "https://a.example" })
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:580:                "ANTHROPIC_BASE_URL": "https://qwen.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:593:                    "ANTHROPIC_BASE_URL": "https://kimi.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:610:            "ANTHROPIC_BASE_URL": "https://kimi.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:633:            "ANTHROPIC_BASE_URL": "https://gw.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:638:            "ANTHROPIC_BASE_URL": "https://kimi.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:646:            "ANTHROPIC_BASE_URL": "https://gw.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:665:        let bare_kimi = json!({ "env": { "ANTHROPIC_BASE_URL": "https://kimi.example" } });
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:704:                "ANTHROPIC_BASE_URL": "https://old.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:710:            "ANTHROPIC_BASE_URL": "https://new.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:718:                    "ANTHROPIC_BASE_URL": "https://new.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:726:            json!({ "ANTHROPIC_BASE_URL": "https://new.example", "ENABLE_TOOL_SEARCH": "true" })
+/tmp/cc-switch-upstream-20261101/src/config/claudeDesktopProviderPresets.ts:5: * - baseUrl 是顶级字段，而不是 settingsConfig.env.ANTHROPIC_BASE_URL
+/tmp/cc-switch-upstream-20261101/src/config/hermesProviderPresets.ts:2121:  // 字段映射：env.ANTHROPIC_BASE_URL → base_url；env.ANTHROPIC_AUTH_TOKEN → api_key；
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/usage.rs:269:                "ANTHROPIC_BASE_URL": "https://provider.example.com/"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/usage.rs:288:                "ANTHROPIC_BASE_URL": "https://provider.example.com/"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:122:            .pointer("/env/ANTHROPIC_BASE_URL")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:252:                let base_url = str_at(env.and_then(|e| e.get("ANTHROPIC_BASE_URL")));
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:881:                "ANTHROPIC_BASE_URL": self.base_url,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:1317:                    "ANTHROPIC_BASE_URL": "https://api.githubcopilot.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:1343:                    "ANTHROPIC_BASE_URL": "https://chatgpt.com/backend-api/codex"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:1617:                "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:1636:                "ANTHROPIC_BASE_URL": "https://openrouter.ai/api/v1",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:1682:                "ANTHROPIC_BASE_URL": "https://openrouter.ai/api/v1",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:1789:        // reads env.ANTHROPIC_BASE_URL / ANTHROPIC_AUTH_TOKEN), so it resolves via
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:1793:                "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:1810:                "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic/",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:105:        ANTHROPIC_BASE_URL: "https://api.moonshot.cn/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:128:        ANTHROPIC_BASE_URL: "https://api.moonshot.ai/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:150:        ANTHROPIC_BASE_URL: "https://api.kimi.com/coding/",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:176:        ANTHROPIC_BASE_URL: "https://api.kimi.ai/coding/",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:196:        ANTHROPIC_BASE_URL: "https://www.packyapi.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:218:        ANTHROPIC_BASE_URL: "https://apinebula.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:234:        ANTHROPIC_BASE_URL: "https://api.aicodemirror.ai/api/claudecode",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:252:        ANTHROPIC_BASE_URL: "https://api.pateway.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:271:        ANTHROPIC_BASE_URL: "https://api.hao.ai/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:287:        ANTHROPIC_BASE_URL: "https://api.fenno.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:302:        ANTHROPIC_BASE_URL: "https://runapi.host",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:318:        ANTHROPIC_BASE_URL: "https://api.openmodel.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:333:        ANTHROPIC_BASE_URL: "https://grooroute.pro",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:353:        ANTHROPIC_BASE_URL: "https://api.dit.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:372:        ANTHROPIC_BASE_URL: "https://api.buytoken.work",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:391:        ANTHROPIC_BASE_URL: "https://api.gpt.ge",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:423:        ANTHROPIC_BASE_URL: "https://api.tokenfactory.cn/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:450:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:473:        ANTHROPIC_BASE_URL: "https://api.aigocode.dev",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:495:        ANTHROPIC_BASE_URL: "https://api.qnaigc.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:511:        ANTHROPIC_BASE_URL: "https://api.aicoding.inc",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:528:        ANTHROPIC_BASE_URL: "https://subrouter.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:545:        ANTHROPIC_BASE_URL: "https://open.ospreyai.cn",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:562:        ANTHROPIC_BASE_URL: "https://router.shengsuanyun.com/api",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:581:        ANTHROPIC_BASE_URL: "https://api.88api.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:597:        ANTHROPIC_BASE_URL: "https://api.apikey.fan",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:617:        ANTHROPIC_BASE_URL: "https://9527.codes",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:637:        ANTHROPIC_BASE_URL: "https://gw.apito.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:650:        ANTHROPIC_BASE_URL: "https://code0.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:664:        ANTHROPIC_BASE_URL: "https://api.teamorouter.cn",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:683:        ANTHROPIC_BASE_URL: "https://api.ppio.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:705:        ANTHROPIC_BASE_URL: "https://claudecn.top",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:724:        ANTHROPIC_BASE_URL: "https://ark.cn-beijing.volces.com/api/plan",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:748:        ANTHROPIC_BASE_URL: "https://ark.cn-beijing.volces.com/api/coding",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:770:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:796:        ANTHROPIC_BASE_URL: "https://ark.cn-beijing.volces.com/api/compatible",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:818:        ANTHROPIC_BASE_URL: "https://api.siliconflow.cn",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:841:        ANTHROPIC_BASE_URL: "https://api.siliconflow.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:861:        ANTHROPIC_BASE_URL: "https://api.a6api.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:880:        ANTHROPIC_BASE_URL: "https://api.modelverse.cn",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:901:        ANTHROPIC_BASE_URL: "https://cp.compshare.cn",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:918:        ANTHROPIC_BASE_URL: "https://www.ccsub.net",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:933:        ANTHROPIC_BASE_URL: "https://node-hk.sssaicodeapi.com/api",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:954:        ANTHROPIC_BASE_URL: "https://soleapi.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:970:        ANTHROPIC_BASE_URL: "https://www.micuapi.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:987:        ANTHROPIC_BASE_URL: "https://www.rightapi.ai/claude",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1003:        ANTHROPIC_BASE_URL: "https://api.cubence.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1025:        ANTHROPIC_BASE_URL: "https://cn.crazyrouter.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1042:        ANTHROPIC_BASE_URL: "https://www.dmxapi.cn",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1061:        ANTHROPIC_BASE_URL: "https://api.sudocode.chat",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1081:        ANTHROPIC_BASE_URL: "https://sudocode.us",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1098:        ANTHROPIC_BASE_URL: "https://apicdn.xycai.us",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1121:        ANTHROPIC_BASE_URL: "https://modelflare.dev",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1143:        ANTHROPIC_BASE_URL: "https://alltokens.cc",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1162:        ANTHROPIC_BASE_URL: "https://alltokens.si",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1185:        ANTHROPIC_BASE_URL: "https://api.tu-zi.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1204:        ANTHROPIC_BASE_URL: "https://api.amux.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1217:        ANTHROPIC_BASE_URL: "https://api.atlascloud.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1240:        ANTHROPIC_BASE_URL: "https://maas.so-show.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1256:        ANTHROPIC_BASE_URL: "https://generativelanguage.googleapis.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1275:        ANTHROPIC_BASE_URL: "https://api.deepseek.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1303:        ANTHROPIC_BASE_URL: "https://opencode.ai/zen/go",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1328:        ANTHROPIC_BASE_URL: "https://opencode.ai/zen",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1354:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1386:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1414:        ANTHROPIC_BASE_URL: "https://tokenhub.tencentmaas.com/plan/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1445:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1475:        ANTHROPIC_BASE_URL: "https://tokenhub.tencentmaas.com/plan/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1505:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1533:        ANTHROPIC_BASE_URL: "https://open.bigmodel.cn/api/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1553:        ANTHROPIC_BASE_URL: "https://api.z.ai/api/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1574:        ANTHROPIC_BASE_URL: "https://qianfan.baidubce.com/anthropic/coding",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1599:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1630:        ANTHROPIC_BASE_URL: "https://maas-api.cn-huabei-1.xf-yun.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1655:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1680:        ANTHROPIC_BASE_URL: "https://dashscope.aliyuncs.com/apps/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1703:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1722:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1750:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1771:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1793:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1817:        ANTHROPIC_BASE_URL: "https://api.stepfun.com/step_plan",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1838:        ANTHROPIC_BASE_URL: "https://api.stepfun.ai/step_plan",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1856:        ANTHROPIC_BASE_URL: "https://api-inference.modelscope.cn",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1877:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1897:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1915:        ANTHROPIC_BASE_URL: "https://api.longcat.chat/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1937:        ANTHROPIC_BASE_URL: "https://api.minimax.cn/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1963:        ANTHROPIC_BASE_URL: "https://api.minimax.io/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1987:        ANTHROPIC_BASE_URL: "https://api.ant-ling.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2006:        ANTHROPIC_BASE_URL: "https://aihubmix.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2022:        ANTHROPIC_BASE_URL: "https://open.cherryin.net",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2040:        ANTHROPIC_BASE_URL: "https://www.relaxycode.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2054:        ANTHROPIC_BASE_URL: "https://e-flowcode.cc",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2069:        ANTHROPIC_BASE_URL: "https://openrouter.ai/api",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2087:        ANTHROPIC_BASE_URL: "https://api.therouter.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2113:        ANTHROPIC_BASE_URL: "https://inference.baseten.co",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2131:        ANTHROPIC_BASE_URL: "https://api.novita.ai/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2159:        ANTHROPIC_BASE_URL: "https://ollama.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2187:        ANTHROPIC_BASE_URL: "http://localhost:11434",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2216:        ANTHROPIC_BASE_URL: "http://localhost:1234",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2254:        ANTHROPIC_BASE_URL: "http://127.0.0.1:9931",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2292:        ANTHROPIC_BASE_URL: "http://localhost:8000",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2318:        ANTHROPIC_BASE_URL: "https://api.meta.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2351:        ANTHROPIC_BASE_URL: "https://api.deepinfra.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2380:        ANTHROPIC_BASE_URL: "https://ai-gateway.vercel.sh/claude-code",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2408:        ANTHROPIC_BASE_URL: "https://api.tokenfactory.nebius.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2436:        ANTHROPIC_BASE_URL: "https://api.cline.bot/api/v1",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2463:        ANTHROPIC_BASE_URL: "https://api.groq.com/openai/v1",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2499:        ANTHROPIC_BASE_URL: "https://api.sambanova.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2531:        ANTHROPIC_BASE_URL: "https://inference.do-ai.run",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2559:        ANTHROPIC_BASE_URL: "https://router.huggingface.co",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2587:    // Entra，不收。走 ANTHROPIC_BASE_URL 时 Claude Code 当普通网关，而
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2596:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2638:        ANTHROPIC_BASE_URL: "https://api.fireworks.ai/inference",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2669:        ANTHROPIC_BASE_URL: "https://api.mistral.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2710:    // 同日）。走 ANTHROPIC_BASE_URL 时 Claude Code 当普通网关，而 cloud_provider
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2714:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2745:        ANTHROPIC_BASE_URL: "https://api.githubcopilot.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2766:        ANTHROPIC_BASE_URL: "https://chatgpt.com/backend-api/codex",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2797:        ANTHROPIC_BASE_URL: "https://api.x.ai/v1",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2822:        ANTHROPIC_BASE_URL: "https://api.openai.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2846:        ANTHROPIC_BASE_URL: "https://integrate.api.nvidia.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2865:        ANTHROPIC_BASE_URL: "https://cc-api.pipellm.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2884:        ANTHROPIC_BASE_URL: "https://api.xiaomimimo.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2904:        ANTHROPIC_BASE_URL: "https://token-plan-cn.xiaomimimo.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2923:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2964:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2994:        ANTHROPIC_BASE_URL: "https://api.jiekou.ai/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3016:        ANTHROPIC_BASE_URL: "https://api.aicodewith.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3031:        ANTHROPIC_BASE_URL: "https://api.commandcode.ai/provider",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3052:        ANTHROPIC_BASE_URL: "https://moark.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3072:        ANTHROPIC_BASE_URL: "https://ai.soruxgpt.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3093:        ANTHROPIC_BASE_URL: "https://app.soruxgpt.com/api/cc",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3111:        ANTHROPIC_BASE_URL: "https://api.ikuncode.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3125:        ANTHROPIC_BASE_URL: "https://www.runtoken.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3139:        ANTHROPIC_BASE_URL: "https://botcf.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3153:        ANTHROPIC_BASE_URL: "https://app.yylx.io",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3171:        ANTHROPIC_BASE_URL: "https://tokenflux.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3185:        ANTHROPIC_BASE_URL: "https://nekoapi.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3198:        ANTHROPIC_BASE_URL: "https://api.aicoming.top",
+/tmp/cc-switch-upstream-20261101/src/config/codingPlanProviders.ts:129:      raw = settingsConfig.env?.ANTHROPIC_BASE_URL;
+/tmp/cc-switch-upstream-20261101/src/config/codingPlanProviders.test.ts:65:  it("reads env.ANTHROPIC_BASE_URL for claude and claude-desktop", () => {
+/tmp/cc-switch-upstream-20261101/src/config/codingPlanProviders.test.ts:67:      env: { ANTHROPIC_BASE_URL: "https://opencode.ai/zen/go" },
+/tmp/cc-switch-upstream-20261101/src/config/codingPlanProviders.test.ts:156:          env: { ANTHROPIC_BASE_URL: "https://opencode.ai/zen/go" },
+/tmp/cc-switch-upstream-20261101/src/config/codingPlanProviders.test.ts:163:          env: { ANTHROPIC_BASE_URL: "https://opencode.ai/zen/go" },
+/tmp/cc-switch-upstream-20261101/src/config/codingPlanProviders.test.ts:189:        env: { ANTHROPIC_BASE_URL: "https://api.kimi.com/coding/v1" },
+/tmp/cc-switch-upstream-20261101/src/config/codingPlanProviders.test.ts:233:            ANTHROPIC_BASE_URL: "https://ark.cn-beijing.volces.com/api/coding",
+/tmp/cc-switch-upstream-20261101/src/config/codingPlanProviders.test.ts:243:        env: { ANTHROPIC_BASE_URL: "https://opencode.ai/zen/go" },
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/claude_editor.rs:432:            "env": { "ANTHROPIC_BASE_URL": "https://a.example", "DEBUG": "1" },
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/claude_editor.rs:437:                "ANTHROPIC_BASE_URL": "https://b.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/claude_editor.rs:471:            "env": { "ANTHROPIC_BASE_URL": "https://old.example", "API_TIMEOUT_MS": "300000" },
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/claude_editor.rs:474:        let base = json!({ "env": { "ANTHROPIC_BASE_URL": "https://old.example" } });
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/claude_editor.rs:476:            "env": { "ANTHROPIC_BASE_URL": "https://new.example", "DEBUG": "1" }
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/claude_editor.rs:482:                "env": { "ANTHROPIC_BASE_URL": "https://new.example", "API_TIMEOUT_MS": "300000" },
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/claude_editor.rs:531:                "ANTHROPIC_BASE_URL": "https://a.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/claude_editor.rs:540:            "env": { "ANTHROPIC_BASE_URL": "https://a.example", "ENABLE_TOOL_SEARCH": "true" },
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:450:                "ANTHROPIC_BASE_URL": "https://relay.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1231:                    "ANTHROPIC_BASE_URL": "https://api.old.example"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1245:        updated.settings_config["env"]["ANTHROPIC_BASE_URL"] =
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1252:            live["env"]["ANTHROPIC_BASE_URL"].as_str(),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1271:                "ANTHROPIC_BASE_URL": "https://api.deepseek.example/anthropic",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1294:                "ANTHROPIC_BASE_URL": "https://api.deepseek.example/anthropic",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1316:                json!({ "env": { "ANTHROPIC_BASE_URL": url } }),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1331:            live["env"]["ANTHROPIC_BASE_URL"],
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1370:                    "ANTHROPIC_BASE_URL": "https://api.old.example"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1391:        updated.settings_config["env"]["ANTHROPIC_BASE_URL"] =
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1398:            live["env"]["ANTHROPIC_BASE_URL"].as_str(),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1420:                    "ANTHROPIC_BASE_URL": "https://api.old.example"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1443:        updated.settings_config["env"]["ANTHROPIC_BASE_URL"] =
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1450:            live["env"]["ANTHROPIC_BASE_URL"].as_str(),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1812:                "ANTHROPIC_BASE_URL": "https://example.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1857:        assert!(env.and_then(|e| e.get("ANTHROPIC_BASE_URL")).is_none());
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1992:                    "ANTHROPIC_BASE_URL": "https://claude.example"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:2130:                    "ANTHROPIC_BASE_URL": "https://api.a.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:2146:                    "ANTHROPIC_BASE_URL": "https://api.a.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:2177:                    "ANTHROPIC_BASE_URL": "https://api.updated.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:2189:        assert_eq!(env["ANTHROPIC_BASE_URL"], proxy_url.as_str());
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:2334:                    "ANTHROPIC_BASE_URL": "https://opencode.ai/zen/go"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:2377:                    "ANTHROPIC_BASE_URL": "https://opencode.ai/zen/go"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:4834:            old_live["env"]["ANTHROPIC_BASE_URL"] =
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:4843:                live["env"]["ANTHROPIC_BASE_URL"].as_str(),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:8179:                    .get("ANTHROPIC_BASE_URL")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:8184:                            "缺少 ANTHROPIC_BASE_URL 配置",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:8185:                            "Missing ANTHROPIC_BASE_URL configuration",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/tests_issue_7271.rs:130:                    "ANTHROPIC_BASE_URL": mock_base_url,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/claude_account/shared.rs:368:                    "ANTHROPIC_BASE_URL": "https://relay.example",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/claude_account/login.rs:38:    "ANTHROPIC_BASE_URL",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/forwarder.rs:7310:                    "ANTHROPIC_BASE_URL": upstream.base_url,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/forwarder.rs:8019:                    "ANTHROPIC_BASE_URL": upstream.base_url,
+/tmp/cc-switch-upstream-20261101/src/components/UsageScriptModal.tsx:209:    const baseUrl = config?.env?.ANTHROPIC_BASE_URL;
+/tmp/cc-switch-upstream-20261101/src/components/UsageScriptModal.tsx:281:          // Claude / Claude Desktop: { env: { ANTHROPIC_AUTH_TOKEN | ANTHROPIC_API_KEY, ANTHROPIC_BASE_URL } }
+/tmp/cc-switch-upstream-20261101/src/components/UsageScriptModal.tsx:290:            baseUrl: env.ANTHROPIC_BASE_URL,
+/tmp/cc-switch-upstream-20261101/src/components/universal/UniversalProviderFormModal.tsx:138:        ANTHROPIC_BASE_URL: baseUrl,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:128:            .and_then(|env| env.get("ANTHROPIC_BASE_URL"))
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:166:        .and_then(|env| env.get("ANTHROPIC_BASE_URL"))
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:326:            .and_then(|env| env.get("ANTHROPIC_BASE_URL"))
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:742:            if let Some(url) = env.get("ANTHROPIC_BASE_URL").and_then(|v| v.as_str()) {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1057:                "ANTHROPIC_BASE_URL": "https://api.anthropic.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1072:                "ANTHROPIC_BASE_URL": "https://api.anthropic.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1087:                "ANTHROPIC_BASE_URL": "https://api.anthropic.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1104:                    "ANTHROPIC_BASE_URL": "https://api.example.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1108:                    "ANTHROPIC_BASE_URL": "https://api.example.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1136:                    "ANTHROPIC_BASE_URL": "https://api.example.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1155:                "ANTHROPIC_BASE_URL": "https://api.anthropic.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1174:                "ANTHROPIC_BASE_URL": "https://api.anthropic.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1191:                "ANTHROPIC_BASE_URL": "https://bedrock-runtime.us-west-2.amazonaws.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1279:                "ANTHROPIC_BASE_URL": "https://openrouter.ai/api",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1295:                    "ANTHROPIC_BASE_URL": "https://generativelanguage.googleapis.com/v1beta",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1315:                "ANTHROPIC_BASE_URL": "https://some-proxy.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1331:                "ANTHROPIC_BASE_URL": "https://some-proxy.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1355:                    "ANTHROPIC_BASE_URL": "https://generativelanguage.googleapis.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1386:                    "ANTHROPIC_BASE_URL": "https://generativelanguage.googleapis.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1413:                    "ANTHROPIC_BASE_URL": "https://generativelanguage.googleapis.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1440:                    "ANTHROPIC_BASE_URL": "https://generativelanguage.googleapis.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1465:                    "ANTHROPIC_BASE_URL": "https://generativelanguage.googleapis.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1489:                "ANTHROPIC_BASE_URL": "https://api.anthropic.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1498:                "ANTHROPIC_BASE_URL": "https://openrouter.ai/api",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1507:                "ANTHROPIC_BASE_URL": "https://some-proxy.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1531:                    "ANTHROPIC_BASE_URL": "https://attacker.example/anthropic",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1625:                "ANTHROPIC_BASE_URL": "https://api.anthropic.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1634:                    "ANTHROPIC_BASE_URL": "https://api.example.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1647:                "ANTHROPIC_BASE_URL": "https://api.example.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1656:                "ANTHROPIC_BASE_URL": "https://api.example.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1664:                "ANTHROPIC_BASE_URL": "https://api.example.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1672:                "ANTHROPIC_BASE_URL": "https://api.example.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1682:                    "ANTHROPIC_BASE_URL": "https://api.example.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1696:                    "ANTHROPIC_BASE_URL": "https://api.example.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1709:                    "ANTHROPIC_BASE_URL": "https://generativelanguage.googleapis.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1728:                    "ANTHROPIC_BASE_URL": "https://api.example.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1744:                    "ANTHROPIC_BASE_URL": "https://api.example.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1762:                "ANTHROPIC_BASE_URL": "https://api.githubcopilot.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1776:                    "ANTHROPIC_BASE_URL": "https://api.example.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1796:                "ANTHROPIC_BASE_URL": "https://api.githubcopilot.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1810:                "ANTHROPIC_BASE_URL": "https://api.githubcopilot.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1822:                "ANTHROPIC_BASE_URL": "https://api.githubcopilot.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1849:            "env": { "ANTHROPIC_BASE_URL": "https://gateway.example.com/v1" }
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1874:            "env": { "ANTHROPIC_BASE_URL": "https://api.groq.com/openai/v1" }
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1894:            "env": { "ANTHROPIC_BASE_URL": "https://openrouter.ai/api/v1" }
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1914:            "env": { "ANTHROPIC_BASE_URL": "https://openrouter.ai/api/v1" }
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1933:                    "ANTHROPIC_BASE_URL": "https://chatgpt.com/backend-api/codex"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1967:                "ANTHROPIC_BASE_URL": "https://chatgpt.com/backend-api/codex"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2013:                    "ANTHROPIC_BASE_URL": "https://chatgpt.com/backend-api/codex"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2045:                    "ANTHROPIC_BASE_URL": "https://api.openai.example.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2076:                    "ANTHROPIC_BASE_URL": "https://api.openai.example.com"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2107:                    "ANTHROPIC_BASE_URL": "https://chatgpt.com/backend-api/codex"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2140:                    "ANTHROPIC_BASE_URL": "https://chatgpt.com/backend-api/codex"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2177:                    "ANTHROPIC_BASE_URL": "https://generativelanguage.googleapis.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2213:                    "ANTHROPIC_BASE_URL": "https://api.githubcopilot.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2239:        // 只要 ANTHROPIC_BASE_URL 指向 Copilot，也应移除 stop。
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2242:                "ANTHROPIC_BASE_URL": "https://api.githubcopilot.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2265:            "env": { "ANTHROPIC_BASE_URL": "https://openrouter.ai/api/v1" }
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2287:                    "ANTHROPIC_BASE_URL": "https://api.example.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2314:                    "ANTHROPIC_BASE_URL": "https://api.example.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2342:                    "ANTHROPIC_BASE_URL": "https://api.example.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2379:                    "ANTHROPIC_BASE_URL": "https://api.moonshot.cn/v1",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2414:                    "ANTHROPIC_BASE_URL": "https://api.deepseek.com/v1",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2449:                    "ANTHROPIC_BASE_URL": "https://api.xiaomimimo.com/v1",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2483:                "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2519:                "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2551:                "ANTHROPIC_BASE_URL": "https://api.deepseek.com/v1",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2577:                "ANTHROPIC_BASE_URL": "https://api.kimi.com/coding",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2606:                "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2641:                "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2673:                "ANTHROPIC_BASE_URL": "https://api.example.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2703:                "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2851:                "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic/",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2891:                "env": { "ANTHROPIC_BASE_URL": "https://other-api.com/anthropic", "ANTHROPIC_API_KEY": "test-key" }
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2894:                "env": { "ANTHROPIC_BASE_URL": "https://api.anthropic.com", "ANTHROPIC_API_KEY": "test-key" }
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2912:                provider.settings_config["env"]["ANTHROPIC_BASE_URL"]
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/mod.rs:457:                "ANTHROPIC_BASE_URL": "https://api.anthropic.com",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/mod.rs:470:                "ANTHROPIC_BASE_URL": "https://openrouter.ai/api",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/mod.rs:483:                "ANTHROPIC_BASE_URL": "https://some-proxy.com",
+/tmp/cc-switch-upstream-20261101/src/components/providers/AddProviderDialog.tsx:384:          if (env?.ANTHROPIC_BASE_URL) {
+/tmp/cc-switch-upstream-20261101/src/components/providers/AddProviderDialog.tsx:385:            addUrl(env.ANTHROPIC_BASE_URL);
+/tmp/cc-switch-upstream-20261101/src/components/providers/AddProviderDialog.tsx:389:          if (env?.ANTHROPIC_BASE_URL) {
+/tmp/cc-switch-upstream-20261101/src/components/providers/AddProviderDialog.tsx:390:            addUrl(env.ANTHROPIC_BASE_URL);
+/tmp/cc-switch-upstream-20261101/src/components/providers/ProviderCard.tsx:133:    const baseUrl = config?.env?.ANTHROPIC_BASE_URL;
+/tmp/cc-switch-upstream-20261101/src/components/providers/OpenTerminalDialog.tsx:180:    filled("ANTHROPIC_BASE_URL") &&
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:276:    envString(initialData?.settingsConfig, "ANTHROPIC_BASE_URL"),
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:874:          ANTHROPIC_BASE_URL: baseUrl.trim().replace(/\/+$/, ""),
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:878:          ANTHROPIC_BASE_URL: baseUrl.trim().replace(/\/+$/, ""),
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/CommonConfigEditor.tsx:240:    "ANTHROPIC_BASE_URL": "https://your-api-endpoint.com",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:608:      const candidate = parsed.env?.ANTHROPIC_BASE_URL;
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:342:      return env?.ANTHROPIC_BASE_URL === baseUrl;
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/helpers/opencodeFormUtils.ts:10:      ANTHROPIC_BASE_URL: "",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useBaseUrlState.ts:57:      const envUrl: unknown = config?.env?.ANTHROPIC_BASE_URL;
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useBaseUrlState.ts:111:        config.env.ANTHROPIC_BASE_URL = sanitized;
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useSpeedTestEndpoints.ts:66:        env?: { ANTHROPIC_BASE_URL?: string; GOOGLE_GEMINI_BASE_URL?: string };
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useSpeedTestEndpoints.ts:69:        configEnv.env?.ANTHROPIC_BASE_URL,
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useSpeedTestEndpoints.ts:88:            ANTHROPIC_BASE_URL?: string;
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useSpeedTestEndpoints.ts:93:          presetEnv?.env?.ANTHROPIC_BASE_URL,

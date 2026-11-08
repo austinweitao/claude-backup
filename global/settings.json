@@ -1,14 +1,19 @@
 {
   "env": {
-    "ANTHROPIC_BASE_URL": "https://rsxermu666.cn",
-    "ANTHROPIC_AUTH_TOKEN": "sk-ZlOZIkTdbhad0wmyKXDxFAI7NyUglMNYWoptQHc2Sxk9UW7e",
+    "ANTHROPIC_BASE_URL": "http://127.0.0.1:15721",
+    "ANTHROPIC_AUTH_TOKEN": "PROXY_MANAGED",
     "API_TIMEOUT_MS": "3000000",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
-    "ANTHROPIC_MODEL": "claude-opus-5",
-    "ANTHROPIC_SMALL_FAST_MODEL": "claude-opus-5",
-    "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-opus-5",
-    "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-5",
-    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-opus-5"
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-haiku-5-5",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL_NAME": "gpt-6.1-sol",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-5[1M]",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL_NAME": "gpt-6.1-sol",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-5[1M]",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL_NAME": "gpt-6.1-sol",
+    "ANTHROPIC_DEFAULT_FABLE_MODEL": "claude-fable-5[1M]",
+    "ANTHROPIC_DEFAULT_FABLE_MODEL_NAME": "gpt-6.1-sol",
+    "CLAUDE_CODE_SUBAGENT_MODEL": "gpt-6.1-sol[1M]",
+    "CLAUDE_CODE_AUTO_MODE_SERVER": "0"
   },
   "permissions": {
     "allow": [
@@ -28,7 +33,6 @@
     ],
     "defaultMode": "auto"
   },
-  "model": "opus",
   "enableAllProjectMcpServers": true,
   "hooks": {
     "SessionStart": [
@@ -94,5 +98,6 @@
   "skipWorkflowUsageWarning": true,
   "theme": "dark",
   "verbose": true,
-  "autoCompactEnabled": true
+  "autoCompactEnabled": true,
+  "model": "opus"
 }

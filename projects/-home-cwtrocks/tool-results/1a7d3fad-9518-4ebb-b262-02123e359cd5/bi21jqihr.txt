@@ -1,0 +1,320 @@
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-26-What each category roughly holds:
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-27-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-28-| Category | Contents |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-29-|----------|----------|
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:30:| Account sign-in | No API Key needed; sign in with an existing account, such as Claude Official, ChatGPT (Codex), GitHub Copilot, xAI, Google Official. Everything except Claude goes through routing |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-31-| Model vendors | Vendors' own APIs and coding plans. A vendor's domestic site, overseas site, and different plans are merged into one row; after selecting it, switch between them with "Plan", "Region", and "Version" in the next step |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-32-| Third-party platforms | Platforms that aggregate many vendors' models, or relay services that resell official models |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-33-| Cloud providers | Calling models with a cloud vendor's account, such as AWS Bedrock |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-34-| Plugin configs | Model assignment configs for OpenCode plugins |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-35-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:36:Some presets carry a "Needs Routing" badge, meaning the upstream protocol differs from the client's, so you must turn on [local routing](../4-proxy/4.1-service.md) to use them.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-37-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-38-When you switch between versions of the same vendor after already filling in the form, you are told "The form will be refilled for the new version. The API key you entered and any other changes will be cleared." and the switch happens only after you confirm.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-39-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-40-### Steps
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-53-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-54-Claude Code has the fullest set of presets, covering vendors' official offerings, coding plans, and aggregation and relay platforms. Among them:
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-55-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-56-- **Claude Official**: log in with an Anthropic official account; in the "Account sign-in" category
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:57:- **GitHub Copilot / Codex (ChatGPT account) / xAI (Grok)**: also under "Account sign-in"; you must first sign in to the matching account in Accounts, see "Codex OAuth Reverse Proxy" below
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-58-- For the other presets, just enter an API Key; the upstream format and model mapping already written into the preset need no manual changes
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-59-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-60-#### Claude Desktop Presets
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-61-
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-70-#### Codex Presets
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-71-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-72-Configure a Codex provider according to **the protocol of the endpoint you choose**:
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-73-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:74:- **Native Responses**: official presets such as OpenAI Official, DeepSeek, Zhipu GLM, Kimi / Kimi For Coding (including the Global versions), 千问AI平台 (Qwen AI Platform), QwenCloud, MiniMax, Xiaomi MiMo, Longcat, Tencent Hunyuan, 火山 Agent Plan / 火山 Coding Plan (Volcengine), Volcengine Doubao, BytePlus, StepFun API, xAI (Grok), and most relay services including Command Code, connect directly. You do not need local routing for protocol conversion; when local routing is on, requests are forwarded as-is without format conversion.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:75:- **Chat Completions**: presets that only offer a Chat endpoint, such as Baidu Qianfan Coding Plan / Token Plan, Tencent Token Plan, QwenCloud For Coding, StepFun (Step Plan), BaiLing, ModelScope, SiliconFlow, Novita AI, Nvidia, and OpenCode Go need protocol conversion. To use them, turn on [local routing](../4-proxy/4.1-service.md) and enable routing for Codex; the card shows a "Needs Routing" badge.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-76-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-77-Different plans from the same vendor may use different protocols (for example, StepFun API uses Responses while Step Plan uses Chat Completions), so go by the preset you pick; for aggregators, go by the preset and endpoint you pick.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-78-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-79-> **Existing cards are not upgraded automatically**: a provider stores a snapshot of the preset as it was when the card was created. Presets such as DeepSeek, GLM (v3.20.2), and Kimi (v3.20.3) have since moved to native Responses. To let an existing card connect directly, re-add the latest version of the preset. To migrate by hand, change "Upstream Format" to Responses and make sure the API endpoint and model mapping match the vendor's Responses endpoint. See the [v3.20.3 release notes](../../../release-notes/v3.20.3-en.md) for details.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-80-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:81:> 💡 The preset list is updated continuously; refer to the in-app list for the authoritative version. For upstream format, model mapping, and reasoning capability, see "Upstream Format and Model Mapping for Codex / Grok Build" below.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-82-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-83-#### Gemini Presets
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-84-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-85-Gemini CLI presets include "Google Official" (sign in with a Google account, no API Key needed) and a number of relay and aggregation services. Choose "Custom Configuration" when you need to configure every parameter by hand.
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-87-#### OpenCode / OpenClaw Presets
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-88-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-89-OpenCode and OpenClaw are coexist apps: clicking "Add" writes the provider into each one's own configuration file, and multiple providers can exist at the same time. The presets cover mainstream model vendors, aggregation platforms, and relay services, and there is also an "OpenAI Compatible" preset for any OpenAI-compatible interface; OpenCode also has an Oh My OpenCode "Plugin configs" category.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-90-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:91:#### Grok Build Presets
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-92-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:93:Grok Build presets include the official xAI API (xAI (Grok)) and a number of relay services. On a fresh install, the official provider Grok Official is added to the list automatically; if you upgraded from a version before v3.18 and don't have it, you can add it manually from the presets. The Grok Build provider form is similar to Codex's: the upstream format can be Responses (native), Chat Completions, or Anthropic Messages, and the latter two require local routing. It has no model mapping table, but has a separate "Context window" field instead. See "Upstream Format and Model Mapping for Codex / Grok Build" below.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-94-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-95-#### Hermes Presets
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-96-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-97-Hermes presets cover official platforms such as Kimi, Volcengine Ark, and SiliconFlow, plus a number of relay services. Hermes is a coexist app: clicking "Add" writes the provider into `custom_providers` in `~/.hermes/config.yaml`; clicking "Enable" on the card then makes it the provider Hermes currently uses (written to `model.provider` and `model.default`).
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-112-2. Click the **Fetch Models** button (download icon) next to the model input field
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-113-3. CC Switch uses the configured API Key to call the OpenAI-compatible `/v1/models` endpoint
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-114-4. Select a model from the dropdown, grouped by category
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-115-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:116:This feature is available in model-aware provider forms for **Claude Code / Claude Desktop / Codex / Gemini / Grok Build / OpenCode / OpenClaw / Hermes / Pi** (not yet supported for MiniMax Code), and works for providers that support the `/v1/models` endpoint. Codex OAuth providers fetch live model lists from the ChatGPT Codex backend on demand.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-117-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-118-**Common errors:**
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-119-- **Authentication failed (401/403)**: Check your API Key
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-120-- **Endpoint not supported (404/405)**: The provider does not expose a `/v1/models` endpoint; fall back to manual model ID entry
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-124-## Custom Configuration
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-125-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-126-After choosing the "Custom Configuration" preset, you need to manually edit the JSON configuration.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-127-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:128:> 💡 **What takes effect when you switch**: When you add a provider for Claude Code, Codex, Gemini CLI, or Grok Build, the editor shows "what the config file will look like after switching to this provider": the chosen preset applied on top of the tool's current config file. The key fields (endpoint, key, model name, API protocol, etc.) and a few compatibility options are stored in this provider; everything else is a global setting, and if you change it here, it is written straight to the config file when you add the provider and applies to every provider. The rules are the same as when editing; see [2.3 Edit Provider → Config Editor](./2.3-edit.md#config-editor).
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-129-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-130-### Claude Configuration Format
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-131-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-132-```json
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-203-| `GEMINI_API_KEY` | Yes | API key |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-204-| `GOOGLE_GEMINI_BASE_URL` | No | Custom endpoint URL |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-205-| `GEMINI_MODEL` | No | Specify model |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-206-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:207:> 💡 The auth method is determined by the provider type: the Google official provider signs in with a Google account, and all other providers use an API key, so no manual configuration is needed. Providers that use Vertex AI can use `GOOGLE_API_KEY` or `GOOGLE_GENAI_USE_VERTEXAI` instead of `GEMINI_API_KEY`.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-208-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-209-## Universal Provider
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-210-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-211-Universal providers can share configurations across Claude Code / Codex / Gemini, suitable for relay services that support multiple API formats.
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-336-### Enable and Use
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-337-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-338-After adding and saving a Codex OAuth provider:
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-339-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:340:1. The card shows a "Needs Routing" badge: first switch to the "Routing" tab at the top of the app page and click "Start routing" (see [local routing](../4-proxy/4.1-service.md))
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-341-2. Find it in the Claude provider list and click "Route here" on the card; everything else is the same as for any regular provider
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-342-3. Claude Code CLI can then use your ChatGPT subscription through the reverse proxy
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-343-4. The provider also appears in the tray menu's **Claude** submenu for quick switching
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-344-
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-362-You can override the `ANTHROPIC_MODEL` and related environment variables in the provider's JSON editor to customize.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-363-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-364-### Multi-Account Management (Accounts)
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-365-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:366:**Accounts** can manage multiple ChatGPT accounts at the same time (GitHub Copilot and xAI accounts are here too):
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-367-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-368-| Action                 | Description                                                       |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-369-| ---------------------- | ----------------------------------------------------------------- |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-370-| Add another account    | Click "Add account" to repeat the login flow                      |
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-431-| **OpenAI Chat Completions (Requires routing)** | Converted by local routing | Provider only supports OpenAI Chat format |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-432-| **OpenAI Responses API (Requires routing)** | Converted by local routing | Provider only supports OpenAI Responses format |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-433-| **Gemini Native generateContent (Requires routing)** | Converted by local routing | Provider only offers the native Gemini API |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-434-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:435:> **Note**: Format conversion is handled by local routing. When using a non-Anthropic format, local routing must be running with routing enabled for Claude for requests and responses to be converted correctly. See [4.1 Local Routing Service](../4-proxy/4.1-service.md) for details. For the upstream formats of Codex and Grok Build, see below.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-436-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-437-The Advanced Options section auto-expands when a non-default API format is configured.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-438-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-439-### Full URL Endpoint Mode
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-444-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-445-1. Edit the provider and turn on the **Full URL** toggle next to the API endpoint
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-446-2. Fill in the **complete upstream endpoint** (not a prefix) as the API endpoint
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-447-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:448:> ⚠️ **Full URL Mode only works with local routing**: local routing uses this URL as-is instead of appending a path. Once it is on, the provider card shows "Needs Routing", and switching to it prompts you to start routing first.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-449-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-450-**Example comparison**:
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-451-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-452-| Mode                      | `base_url` value                                 | Actual request target                            |
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-479-- **Per provider**: Stored in this provider, written to the config file when you switch to it, and removed when you switch away. Third-party endpoints differ in how they support these three options, so they are set separately for each provider.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-480-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-481-For how the rest of the editor is saved, see [2.3 Edit Provider → Config Editor](./2.3-edit.md#config-editor).
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-482-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:483:### Upstream Format and Model Mapping for Codex / Grok Build
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-484-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:485:Codex natively uses the OpenAI Responses API. Grok Build shares the same Responses pipeline as Codex, so "Upstream Format" and "Reasoning Capability" below apply to Grok Build as well; "Model Mapping" applies to Codex only.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-486-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-487-#### Upstream Format
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-488-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md:489:When editing a Codex or Grok Build provider, the **Upstream Format** option in Advanced Options determines how CC Switch connects to the upstream:
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-490-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-491-| Option | Description |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-492-|--------|-------------|
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/2-providers/2.1-add.md-493-| **Responses (native)** | The upstream natively supports the Responses API; connects directly without format conversion |
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/4-proxy/4.6-aggregation.md-14-|------|------|------|
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/4-proxy/4.6-aggregation.md-15-| Providers used at the same time | One (or rotating through the failover queue) | Several, dispatched by the selected model |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/4-proxy/4.6-aggregation.md-16-| Failover | Supported | Not supported |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/4-proxy/4.6-aggregation.md-17-| How you switch providers | Switch in CC Switch | Pick a model in the client's `/model` |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/4-proxy/4.6-aggregation.md:18:| Supported apps | Claude Code / Codex / Gemini CLI / Grok Build | Claude Code / Codex only |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/4-proxy/4.6-aggregation.md-19-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/4-proxy/4.6-aggregation.md-20-Both go through the routing service on your machine, so both need CC Switch to keep running. An app can only be in one of three modes at a time: Direct, Routing or Aggregation.
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/4-proxy/4.6-aggregation.md-21-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/en/4-proxy/4.6-aggregation.md-22-## Enter Aggregation Mode
+--
+/tmp/cc-switch-upstream-20261101/README.md-1-<div align="center">
+/tmp/cc-switch-upstream-20261101/README.md-2-
+/tmp/cc-switch-upstream-20261101/README.md-3-# CC Switch
+/tmp/cc-switch-upstream-20261101/README.md-4-
+/tmp/cc-switch-upstream-20261101/README.md:5:### The All-in-One Manager for Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build, OpenCode, OpenClaw, Hermes Agent, Pi, MiniMax Code, Kimi Code & Oh My Pi
+/tmp/cc-switch-upstream-20261101/README.md-6-
+/tmp/cc-switch-upstream-20261101/README.md-7-**Switch API providers in one click and manage MCP, Skills, and Prompts in one place — no more hand-editing JSON / TOML / YAML config files.**
+/tmp/cc-switch-upstream-20261101/README.md-8-
+/tmp/cc-switch-upstream-20261101/README.md-9-[![Version](https://img.shields.io/github/v/release/farion1231/cc-switch?color=blue&label=version)](https://github.com/farion1231/cc-switch/releases)
+--
+/tmp/cc-switch-upstream-20261101/README.md-64-</tr>
+/tmp/cc-switch-upstream-20261101/README.md-65-
+/tmp/cc-switch-upstream-20261101/README.md-66-<tr>
+/tmp/cc-switch-upstream-20261101/README.md-67-<td width="180"><a href="https://hao.ai/invite/DTBZS3OR"><img src="assets/partners/logos/haoai-banner.png" alt="hao.ai" width="150"></a></td>
+/tmp/cc-switch-upstream-20261101/README.md:68:<td>Thanks to hao.ai for sponsoring this project! hao.ai is a fast, stable unified LLM API gateway for developers and teams. With one API key and a unified interface, you can access GPT, Claude, xAI Grok, and other leading models, compatible with common protocols and SDKs such as OpenAI and Anthropic. The platform offers model routing, failover, team management, and complete request logs, with model prices as low as 15% of official reference prices, making it simpler, more stable, and cheaper to build AI applications. hao.ai offers CC Switch users a special perk: register via <a href="https://hao.ai/invite/DTBZS3OR">this link</a> to get 5% bonus credit on your first order!</td>
+/tmp/cc-switch-upstream-20261101/README.md-69-</tr>
+/tmp/cc-switch-upstream-20261101/README.md-70-
+/tmp/cc-switch-upstream-20261101/README.md-71-<tr>
+/tmp/cc-switch-upstream-20261101/README.md-72-<td width="180"><a href="https://api.fenno.ai/register?redirect=/purchase?tab=subscription%26group=16&aff=P9MR3D3PLCNL"><img src="assets/partners/logos/fenno-banner.png" alt="Fenno.ai" width="150"></a></td>
+--
+/tmp/cc-switch-upstream-20261101/README.md-239-AI coding tools like Claude Code, Codex, and Gemini CLI each have their own configuration format. Switching API providers means hand-editing JSON, TOML, YAML, or `.env` files, and MCP, Skills, and prompts have to be maintained separately in every tool.
+/tmp/cc-switch-upstream-20261101/README.md-240-
+/tmp/cc-switch-upstream-20261101/README.md-241-**CC Switch** brings all of this into a single desktop app: pick a preset, enter your key, and switch in one click. Switching replaces only the connection details — endpoint, key, and model — so plugins, hooks, MCP, and comments you added yourself stay as they are.
+/tmp/cc-switch-upstream-20261101/README.md-242-
+/tmp/cc-switch-upstream-20261101/README.md:243:- **One App, Twelve Tools** — Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build, OpenCode, OpenClaw, Hermes, Pi, MiniMax Code, Kimi Code, and Oh My Pi
+/tmp/cc-switch-upstream-20261101/README.md-244-- **No More Manual Editing** — 90+ provider presets including AWS Bedrock, NVIDIA NIM, and community relays
+/tmp/cc-switch-upstream-20261101/README.md-245-- **Direct, Routing, or Aggregation — Your Choice** — Direct connects the tool straight to the provider; Routing forwards requests through your machine, converting API formats and failing over automatically, so you can use GPT in Claude Code and Claude in Codex; Aggregation puts models from several providers into one model list in Claude Code or Codex, and each request goes to the provider of the model you pick
+/tmp/cc-switch-upstream-20261101/README.md-246-- **Centralized MCP, Skills & Prompts** — Add MCP servers and Skills once, then choose which tools to sync them to; prompts are maintained separately for each tool
+/tmp/cc-switch-upstream-20261101/README.md-247-- **Sessions You Can Read** — Turns each tool's session logs into a reading view: what each turn did, which files changed, and which step failed, all at a glance
+--
+/tmp/cc-switch-upstream-20261101/README.md-321-
+/tmp/cc-switch-upstream-20261101/README.md-322-1. **Add Provider**: Select the tool you want to manage in the sidebar, then click "+" (Add Provider) in the top-right corner of the page → Choose a preset or create a custom configuration
+/tmp/cc-switch-upstream-20261101/README.md-323-2. **Switch Provider**:
+/tmp/cc-switch-upstream-20261101/README.md-324-   - Main UI: Select provider → Click "Enable" (for OpenCode, OpenClaw, Hermes, MiniMax Code, and Kimi Code the button is "Add", and for Pi and Oh My Pi it's "Enable" / "Remove"; these seven are coexist-mode tools, so you can add several providers at once)
+/tmp/cc-switch-upstream-20261101/README.md:325:   - System Tray: One row per tool showing "name · mode · provider · quota"; click a provider name in its submenu to switch (Claude Code, Claude Desktop, Codex, Gemini CLI, and Grok Build)
+/tmp/cc-switch-upstream-20261101/README.md:326:3. **Takes Effect**: Claude Code needs no restart; for Codex, Gemini CLI, and Grok Build, restart your terminal or the CLI tool; for Claude Desktop, restart the app itself (see FAQ)
+/tmp/cc-switch-upstream-20261101/README.md-327-4. **Back to Official Login**: Switch to the built-in official provider in the list (e.g. "Claude Official"), restart the tool, then follow its login/OAuth flow
+/tmp/cc-switch-upstream-20261101/README.md:328:5. **Routing & Aggregation (optional)**: The Claude Code, Codex, Gemini CLI, and Grok Build pages have "Direct" / "Routing" tabs at the top, and Claude Code and Codex also have "Aggregation". Clicking a tab only changes what you're looking at and doesn't touch your configuration; to actually switch, click "Start routing" or "Switch to Aggregation" on the page, and click "Back to direct" to return. Use Routing to use OpenAI- or Gemini-format providers in Claude Code, or Claude in Codex; use Aggregation to mix models from several providers in one model list
+/tmp/cc-switch-upstream-20261101/README.md-329-6. **Manage Tools**: The "Apps" page in the sidebar shows each AI coding tool's version, install location, and source in one place; you can install, upgrade, or upgrade all, and choose which tools appear in the sidebar
+/tmp/cc-switch-upstream-20261101/README.md-330-
+/tmp/cc-switch-upstream-20261101/README.md-331-### MCP, Prompts, Skills, Projects & Sessions
+/tmp/cc-switch-upstream-20261101/README.md-332-
+--
+/tmp/cc-switch-upstream-20261101/README.md-334-- **Prompts**: Click "Prompts" in the sidebar → Create prompts with the Markdown editor → Enable one to write it to that tool's prompt file
+/tmp/cc-switch-upstream-20261101/README.md-335-- **Skills**: Click "Skills" in the sidebar → "Discover Skills" → Search skills.sh or browse GitHub repos → One-click install to supported tools
+/tmp/cc-switch-upstream-20261101/README.md-336-- **Projects**: First turn on "Show project switcher" in "Settings → General", then on the Claude Code, Claude Desktop, or Codex page, open the project switcher at the top → "New project" to save the current configuration; later, pick it from the switcher to switch the whole setup at once
+/tmp/cc-switch-upstream-20261101/README.md-337-- **Sessions**: Click "Sessions" in the sidebar → Browse and search conversation history, open the reading view, or restore each tool's sessions
+/tmp/cc-switch-upstream-20261101/README.md:338:- **Accounts**: Click "Accounts" in the sidebar to sign in to GitHub Copilot, ChatGPT, xAI (Grok), and Kimi Code accounts and use your subscriptions as providers. Kimi Code supports multiple official accounts, each with separate credentials and a native provider; the first login uses Kimi's native default credential slot. Manage sign-in, reauthentication and sign-out here. Official Kimi OAuth nodes still present in the native configuration are protected on the provider page; saved profiles can be deleted after their native nodes are removed.
+/tmp/cc-switch-upstream-20261101/README.md-339-
+/tmp/cc-switch-upstream-20261101/README.md:340:> **Note**: On first launch, CC Switch automatically imports your existing Claude Code, Codex, Gemini CLI, and Grok Build configuration as a provider named `default` and adds an official provider for each of these tools and Claude Desktop, so nothing you had configured is lost.
+/tmp/cc-switch-upstream-20261101/README.md-341-
+/tmp/cc-switch-upstream-20261101/README.md-342-For detailed guides on every feature, check out the **[User Manual](docs/user-manual/en/README.md)**, covering provider management, MCP/Prompts/Skills, local routing & failover, and more.
+/tmp/cc-switch-upstream-20261101/README.md-343-
+/tmp/cc-switch-upstream-20261101/README.md-344-## Features
+--
+/tmp/cc-switch-upstream-20261101/README.md-352-| Claude Code | Switch | ✓ | ✓ | ✓ | ✓ | ✓ | CLAUDE.md | ✓ | ✓ |
+/tmp/cc-switch-upstream-20261101/README.md-353-| Claude Desktop | Switch | Model Mapping only | – | ✓ | – | – | – | – | Model Mapping only |
+/tmp/cc-switch-upstream-20261101/README.md-354-| Codex | Switch | ✓ | ✓ | ✓ | ✓ | ✓ | AGENTS.md | ✓ | ✓ |
+/tmp/cc-switch-upstream-20261101/README.md-355-| Gemini CLI | Switch | ✓ | – | ✓ | ✓ | ✓ | GEMINI.md | ✓ | ✓ |
+/tmp/cc-switch-upstream-20261101/README.md:356:| Grok Build | Switch | ✓ | – | ✓ | ✓ | ✓ | AGENTS.md | ✓ | ✓ |
+/tmp/cc-switch-upstream-20261101/README.md-357-| OpenCode | Coexist | – | – | – | ✓ | ✓ | AGENTS.md | ✓ | ✓ |
+/tmp/cc-switch-upstream-20261101/README.md-358-| OpenClaw | Coexist | – | – | – | – | – | Workspace editor | ✓ | – |
+/tmp/cc-switch-upstream-20261101/README.md-359-| Hermes | Coexist | – | – | – | ✓ | ✓ | Memory | ✓ | – |
+/tmp/cc-switch-upstream-20261101/README.md-360-| Pi | Coexist | – | – | – | ✓ | ✓ | AGENTS.md, SYSTEM.md, prompt templates | ✓ | ✓ |
+--
+/tmp/cc-switch-upstream-20261101/README.md-373-
+/tmp/cc-switch-upstream-20261101/README.md-374-- **90+ provider presets** — Pick a preset and enter your key to add a provider, or create a custom configuration. The add panel lets you search by name (including Chinese names) and domain, and a vendor's different plans and regions are merged into one row
+/tmp/cc-switch-upstream-20261101/README.md-375-- **Key fields only** — Switching replaces only the connection details such as the endpoint, key, and model; plugins, hooks, MCP, settings you added yourself, and comments stay as they are. The editor shows what the config file will look like after switching, and CC Switch automatically backs up each config file before rewriting it for the first time
+/tmp/cc-switch-upstream-20261101/README.md-376-- **Projects** — Save Claude Code's or Codex's current provider, MCP, Skills, and prompt files as a project (for Claude Desktop, only the provider is saved), then switch the whole setup in one click from the project switcher at the top of the page or from the tray; when you switch to another project, the current state is automatically saved back to the previous project. The project switcher is hidden by default; turn on "Show project switcher" in "Settings → General"
+/tmp/cc-switch-upstream-20261101/README.md:377:- **Accounts (Beta)** — Sign in to multiple GitHub Copilot, ChatGPT, and xAI (Grok) accounts under "Accounts" in the sidebar and use those subscriptions as providers in Claude Code, Claude Desktop, and Codex (everything except Codex's OpenAI Official has to be used in Routing mode). Using a subscription outside the official client may violate the vendor's terms of service; assess the risk yourself
+/tmp/cc-switch-upstream-20261101/README.md-378-- **Third-party providers for Claude Desktop** — Connect directly to Anthropic-compatible endpoints; for non-Claude models, choose "Model Mapping" to map tiers like Sonnet, Opus, and Haiku to the provider's actual models through local routing
+/tmp/cc-switch-upstream-20261101/README.md-379-- **Universal providers** — One config syncs to Claude Code, Codex, and Gemini CLI
+/tmp/cc-switch-upstream-20261101/README.md:380:- One-click switching, system tray quick switching (Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build), drag-and-drop sorting, import/export
+/tmp/cc-switch-upstream-20261101/README.md-381-
+/tmp/cc-switch-upstream-20261101/README.md-382-### Local Routing & Failover
+/tmp/cc-switch-upstream-20261101/README.md-383-
+/tmp/cc-switch-upstream-20261101/README.md:384:- **API format conversion** — Local routing converts requests between Anthropic Messages, OpenAI Chat Completions, OpenAI Responses, and Gemini Native: Claude Code and Claude Desktop can use OpenAI- or Gemini-format providers, and Codex and Grok Build can use Chat Completions or Anthropic Messages providers
+/tmp/cc-switch-upstream-20261101/README.md:385:- **Per-tool toggle** — Claude Code, Codex, Gemini CLI, and Grok Build can each enter Routing mode separately: click "Start routing" on the "Routing" tab at the top of the page. In Routing mode, switching providers takes effect immediately for subsequent requests (Codex, Gemini CLI, and Grok Build may still need a restart if the switch changes the model). When you quit CC Switch, it writes the direct configuration back first and reconnects the next time it starts
+/tmp/cc-switch-upstream-20261101/README.md-386-- **Auto-failover** — Configure a failover queue for each tool; when a request fails, CC Switch automatically moves on to the next provider in the queue, backed by a circuit breaker and provider health monitoring
+/tmp/cc-switch-upstream-20261101/README.md-387-- **Rectifier** — Automatically fixes certain requests that some upstreams can't handle (e.g. Thinking signatures, or falling back when images aren't supported)
+/tmp/cc-switch-upstream-20261101/README.md-388-- Official providers (e.g. Claude Official) can't go through local routing (except Codex's OpenAI Official)
+/tmp/cc-switch-upstream-20261101/README.md-389-- The routing service's status, listen address, and failover settings are all in "Settings → Local routing"
+--
+/tmp/cc-switch-upstream-20261101/README.md-398-- Documentation: [Aggregation mode manual](docs/user-manual/en/4-proxy/4.6-aggregation.md) · [Illustrated guide (Chinese)](docs/guides/aggregation-mode-guide-zh.md)
+/tmp/cc-switch-upstream-20261101/README.md-399-
+/tmp/cc-switch-upstream-20261101/README.md-400-### MCP, Prompts & Skills
+/tmp/cc-switch-upstream-20261101/README.md-401-
+/tmp/cc-switch-upstream-20261101/README.md:402:- **Unified MCP panel** — Manage all MCP servers in one place, choose which tools to sync each one to (Claude Code, Codex, Gemini CLI, Grok Build, OpenCode, Hermes, Pi, MiniMax Code, Kimi Code, Oh My Pi), import existing configs from each tool, and import via Deep Link
+/tmp/cc-switch-upstream-20261101/README.md-403-- **Prompts** — A per-tool prompt library with a Markdown editor; enabling a prompt writes it to that tool's prompt file (CLAUDE.md / AGENTS.md / GEMINI.md), and the file's existing content is saved back to the library first, so nothing is lost. Pi can also edit SYSTEM.md, APPEND_SYSTEM.md, and prompt templates
+/tmp/cc-switch-upstream-20261101/README.md-404-- **Skills** — Search skills.sh, or install in one click from GitHub repos or ZIP files; check for updates and update all in one click; sync to each tool automatically, via symlinks only, or via copies only; you can optionally store them in `~/.agents/skills`
+/tmp/cc-switch-upstream-20261101/README.md-405-- All three panels support search, and MCP and Skills can also be enabled or disabled all at once per tool; providers, MCP servers, and prompts are edited full-page in the content area, and you're warned before leaving with unsaved changes
+/tmp/cc-switch-upstream-20261101/README.md-406-
+--
+/tmp/cc-switch-upstream-20261101/README.md-429-
+/tmp/cc-switch-upstream-20261101/README.md-430-<details>
+/tmp/cc-switch-upstream-20261101/README.md-431-<summary><strong>Which AI tools does CC Switch support?</strong></summary>
+/tmp/cc-switch-upstream-20261101/README.md-432-
+/tmp/cc-switch-upstream-20261101/README.md:433:CC Switch supports twelve tools: **Claude Code**, **Claude Desktop**, **Codex**, **Gemini CLI**, **Grok Build**, **OpenCode**, **OpenClaw**, **Hermes**, **Pi**, **MiniMax Code**, **Kimi Code**, **Oh My Pi**. Each tool has dedicated provider presets and configuration management; see [Supported Features by Tool](#supported-features-by-tool) for what each one supports.
+/tmp/cc-switch-upstream-20261101/README.md-434-
+/tmp/cc-switch-upstream-20261101/README.md-435-</details>
+/tmp/cc-switch-upstream-20261101/README.md-436-
+/tmp/cc-switch-upstream-20261101/README.md-437-<details>
+--
+/tmp/cc-switch-upstream-20261101/README.md-439-
+/tmp/cc-switch-upstream-20261101/README.md-440-It depends on the tool:
+/tmp/cc-switch-upstream-20261101/README.md-441-
+/tmp/cc-switch-upstream-20261101/README.md-442-- **Claude Code**: supports hot-switching of provider data — no restart needed.
+/tmp/cc-switch-upstream-20261101/README.md:443:- **Codex, Gemini CLI, Grok Build**: restart your terminal or the CLI tool for changes to take effect (CC Switch reminds you after switching). In Routing mode, requests go to the new provider immediately, but all three tools may still need a restart if the switch changes the model.
+/tmp/cc-switch-upstream-20261101/README.md-444-- **Aggregation mode**: changes to Claude Code's aggregated models take effect immediately; for Codex, entering or leaving Aggregation and changing the aggregated model list all require a full restart — see the next entry.
+/tmp/cc-switch-upstream-20261101/README.md-445-- **Claude Desktop**: fully quit and reopen Claude Desktop; when using "Model Mapping", also keep CC Switch running.
+/tmp/cc-switch-upstream-20261101/README.md-446-- **OpenCode, OpenClaw, Hermes, Pi, MiniMax Code, Kimi Code, Oh My Pi**: these are coexist-mode tools — clicking "Add" ("Enable" for Pi and Oh My Pi) writes the provider into the tool's own config alongside the others; you then pick the model you want inside the tool. Kimi Code also provides a "Switch" button to select a provider's model; models still referenced as primary or secondary models cannot be removed. See the [Kimi Code integration guide](docs/kimi-code-integration-zh.md) (Chinese) for configuration and account details.
+/tmp/cc-switch-upstream-20261101/README.md-447-
+--
+/tmp/cc-switch-upstream-20261101/README.md-462-
+/tmp/cc-switch-upstream-20261101/README.md-463-<details>
+/tmp/cc-switch-upstream-20261101/README.md-464-<summary><strong>Will switching providers change my plugins, hooks, or other settings?</strong></summary>
+/tmp/cc-switch-upstream-20261101/README.md-465-
+/tmp/cc-switch-upstream-20261101/README.md:466:No. When you switch providers for Claude Code, Codex, Gemini CLI, or Grok Build, CC Switch replaces only the **key fields** in the config file: the endpoint, key, model name, and API protocol (plus the reasoning effort for Codex and the auth method for Gemini CLI), along with a few compatibility options that belong to the provider (such as Claude Code's "Disable Artifact Tool" and the context window). Plugins, hooks, permissions, MCP, environment variables you added yourself, comments, and formatting all stay as they are and apply to every provider.
+/tmp/cc-switch-upstream-20261101/README.md-467-
+/tmp/cc-switch-upstream-20261101/README.md-468-You can change these shared settings in the tool itself or by editing the config file by hand. You can also edit any provider in CC Switch: the editor shows "what the config file will look like after switching to this provider". When you save, the key fields are stored in that provider, and every other change is written to the config file and applies to every provider.
+/tmp/cc-switch-upstream-20261101/README.md-469-
+/tmp/cc-switch-upstream-20261101/README.md-470-So the old "Common Config Snippet" is no longer needed, and its buttons have been removed. Settings that were in your snippet before the upgrade were already written into the config file when you switched, so they stay. Before CC Switch rewrites each config file for the first time, it also backs up the original to `~/.cc-switch/backups/live-first-write/`.
+--
+/tmp/cc-switch-upstream-20261101/README.md-484-<summary><strong>Why can't I delete the provider currently in use?</strong></summary>
+/tmp/cc-switch-upstream-20261101/README.md-485-
+/tmp/cc-switch-upstream-20261101/README.md-486-CC Switch follows a "minimal intrusion" design principle — even if you uninstall the app, your tools will continue to work normally.
+/tmp/cc-switch-upstream-20261101/README.md-487-
+/tmp/cc-switch-upstream-20261101/README.md:488:So for tools that use one active provider at a time (Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build), the system always keeps one configuration in use, because deleting all configurations would make the corresponding tool unusable; to delete it, switch to another provider first. Likewise, the default provider in Aggregation mode can't be removed; make another provider the default first. Coexist-mode tools (OpenCode, OpenClaw, Hermes, Pi, and MiniMax Code) aren't subject to this restriction — you can delete any provider directly. If you rarely use a tool, you can hide it from the sidebar on the "Apps" page. To switch back to official login, see the next question.
+/tmp/cc-switch-upstream-20261101/README.md-489-
+/tmp/cc-switch-upstream-20261101/README.md-490-</details>
+/tmp/cc-switch-upstream-20261101/README.md-491-
+/tmp/cc-switch-upstream-20261101/README.md-492-<details>
+/tmp/cc-switch-upstream-20261101/README.md-493-<summary><strong>How do I switch back to official login?</strong></summary>
+/tmp/cc-switch-upstream-20261101/README.md-494-
+/tmp/cc-switch-upstream-20261101/README.md:495:In CC Switch, the provider lists for Claude Code, Claude Desktop, Codex, Gemini CLI, and Grok Build each include a built-in official provider (**Claude Official**, **Claude Desktop Official**, **OpenAI Official**, **Google Official**, **Grok Official**); if you deleted it, add it back from the presets. After switching to the official provider, follow the tool's own login flow (e.g. `/login` in Claude Code, `codex login` for Codex), and then you can freely switch between the official provider and third-party providers.
+/tmp/cc-switch-upstream-20261101/README.md-496-
+/tmp/cc-switch-upstream-20261101/README.md-497-For Codex, you can also sign in to multiple ChatGPT accounts inside CC Switch via "Sign in with ChatGPT" and choose an "Account to use" for each **OpenAI Official** card, so switching between multiple Plus, Pro, or Team accounts takes one click; cards set to "Follow Codex login" keep using the Codex CLI's own login.
+/tmp/cc-switch-upstream-20261101/README.md-498-
+/tmp/cc-switch-upstream-20261101/README.md-499-Note: official subscriptions use the tool's own login and don't go through local routing. Official providers can't be selected in Routing mode (Codex's OpenAI Official cards are the exception); switch back to Direct first.
+--
+/tmp/cc-switch-upstream-20261101/README.md-515-<summary><strong>Can I use OpenAI-compatible APIs, Gemini, or local models in Claude Code?</strong></summary>
+/tmp/cc-switch-upstream-20261101/README.md-516-
+/tmp/cc-switch-upstream-20261101/README.md-517-Yes, but you need to use Routing. When editing the provider, set "Upstream Format" under "Advanced Options" to match the provider's API: choose "OpenAI Chat Completions" for services that only offer a Chat Completions endpoint (as many local model servers do), "OpenAI Responses API" for services that offer a Responses endpoint, and "Gemini Native generateContent" for Gemini. Then click "Start routing" on the "Routing" tab of the Claude Code page. Choosing the wrong format or not starting routing usually results in a 404 or 405 error.
+/tmp/cc-switch-upstream-20261101/README.md-518-
+/tmp/cc-switch-upstream-20261101/README.md:519:Conversely, choosing "Anthropic Messages" as the "Upstream Format" in Codex or Grok Build lets you use Claude-format providers; this also requires Routing. See [Using GPT in Claude Code](docs/guides/claude-codex-routing-guide-en.md) and [Using Claude in Codex](docs/guides/codex-claude-routing-guide-en.md) for details.
+/tmp/cc-switch-upstream-20261101/README.md-520-
+/tmp/cc-switch-upstream-20261101/README.md-521-</details>
+/tmp/cc-switch-upstream-20261101/README.md-522-
+/tmp/cc-switch-upstream-20261101/README.md-523-<details>
+--
+/tmp/cc-switch-upstream-20261101/README.md-536-- **Local settings**: `settings.json` (device-level settings such as each tool's config directory, backup policy, and cloud sync connection details)
+/tmp/cc-switch-upstream-20261101/README.md-537-- **Backups**: `backups/` (backed up automatically every 24 hours by default, keeping the 10 most recent; adjustable in "Settings → Data → Backup & Restore"; "Other Backups" below it lists the location and size of every other backup, which you can clean up by category)
+/tmp/cc-switch-upstream-20261101/README.md-538-- **Skills**: `skills/` (can be changed to `~/.agents/skills` in Settings), synced to each tool via symlinks by default, falling back to copying if that fails
+/tmp/cc-switch-upstream-20261101/README.md-539-- **Skill Backups**: `skill-backups/` (created automatically before uninstalling or updating a skill, keeping the 20 most recent)
+/tmp/cc-switch-upstream-20261101/README.md:540:- **OAuth login credentials**: `copilot_auth.json`, `codex_oauth_auth.json`, `xai_oauth_auth.json`
+/tmp/cc-switch-upstream-20261101/README.md-541-- **Logs**: `logs/cc-switch.log` and `crash.log` — please attach them when reporting an issue
+/tmp/cc-switch-upstream-20261101/README.md-542-- **Device state**: `live-state.json` (whether each tool is currently in Direct, Routing, or Aggregation mode, and what was last written), `codex-login-stash.json` (the official Codex login moved aside when you switch to a third-party provider, restored when you switch back to an official one)
+/tmp/cc-switch-upstream-20261101/README.md-543-- **Original config files**: `backups/live-first-write/` (each tool's config file as it was before CC Switch first rewrote it)
+/tmp/cc-switch-upstream-20261101/README.md-544-
+--
+/tmp/cc-switch-upstream-20261101/README.md-548-
+/tmp/cc-switch-upstream-20261101/README.md-549-<details>
+/tmp/cc-switch-upstream-20261101/README.md-550-<summary><strong>How do I manage tools inside WSL on Windows?</strong></summary>
+/tmp/cc-switch-upstream-20261101/README.md-551-
+/tmp/cc-switch-upstream-20261101/README.md:552:CC Switch doesn't detect WSL automatically. In "Settings → App config", change the config directory for the corresponding tool to a path inside WSL, e.g. `\\wsl.localhost\Ubuntu\home\<user>\.claude`; after you save, CC Switch reads and writes the config inside WSL (supported for Claude Code, Codex, Gemini CLI, Grok Build, OpenCode, OpenClaw, Hermes, and Pi). Once this is set, the "Apps" page in the sidebar also detects and upgrades that tool in the corresponding WSL distribution.
+/tmp/cc-switch-upstream-20261101/README.md-553-
+/tmp/cc-switch-upstream-20261101/README.md-554-Note: Routing and Aggregation write `127.0.0.1` as the address into the config. In WSL2's default NAT networking mode, `127.0.0.1` inside WSL can't reach local routing on Windows; switch WSL to mirrored networking mode instead.
+/tmp/cc-switch-upstream-20261101/README.md-555-
+/tmp/cc-switch-upstream-20261101/README.md-556-</details>

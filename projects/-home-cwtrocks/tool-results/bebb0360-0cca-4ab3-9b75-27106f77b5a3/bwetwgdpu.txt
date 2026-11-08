@@ -1,0 +1,324 @@
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:74:    // Claude API Key (优先 ANTHROPIC_AUTH_TOKEN，其次 ANTHROPIC_API_KEY)
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:75:    const token = env.ANTHROPIC_AUTH_TOKEN;
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:162:      Object.prototype.hasOwnProperty.call(env, "ANTHROPIC_AUTH_TOKEN") ||
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:233:    if ("ANTHROPIC_AUTH_TOKEN" in env) {
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:234:      env.ANTHROPIC_AUTH_TOKEN = apiKey;
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:238:      env[apiKeyField ?? "ANTHROPIC_AUTH_TOKEN"] = apiKey;
+/tmp/cc-switch-upstream-20261101/src/utils/deeplinkRisk.test.ts:94:      "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/src/utils/deeplinkRisk.test.ts:196:    expect(maskValue("ANTHROPIC_AUTH_TOKEN", "sk-ant-1234567890abcdef")).toBe(
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:1926:                    "ANTHROPIC_AUTH_TOKEN": "real-token",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:1955:        r#"{"env":{"ANTHROPIC_BASE_URL":"https://claude.example","ANTHROPIC_AUTH_TOKEN":"real-token"}}"#,
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2545:    "ANTHROPIC_AUTH_TOKEN": "sk-a",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2567:        "ANTHROPIC_AUTH_TOKEN": "sk-a"
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2571:        "ANTHROPIC_AUTH_TOKEN": "sk-b"
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2620:        "ANTHROPIC_AUTH_TOKEN": "sk-ds",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2659:        "ANTHROPIC_AUTH_TOKEN": "sk-qwen",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2664:        "ANTHROPIC_AUTH_TOKEN": "sk-kimi",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2669:        "ANTHROPIC_AUTH_TOKEN": "sk-old-kimi"
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:2988:            "ANTHROPIC_AUTH_TOKEN": "PROXY_MANAGED"
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3024:        env.get("ANTHROPIC_AUTH_TOKEN").and_then(|v| v.as_str()),
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3069:                    json!({ "env": { "ANTHROPIC_AUTH_TOKEN": key } }),
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3430:        "ANTHROPIC_AUTH_TOKEN": "sk-relay"
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3448:                "ANTHROPIC_AUTH_TOKEN": "sk-relay"
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3461:            "ANTHROPIC_AUTH_TOKEN": "sk-relay"
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3663:    let a = json!({ "env": { "ANTHROPIC_BASE_URL": "https://a.example", "ANTHROPIC_AUTH_TOKEN": "sk-old" } });
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3667:        r#"{ "env": { "ANTHROPIC_BASE_URL": "https://a.example", "ANTHROPIC_AUTH_TOKEN": "sk-old" }, "x": 1 }"#,
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3674:    edited["env"]["ANTHROPIC_AUTH_TOKEN"] = json!("sk-new");
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/provider_service.rs:3697:        claude_live()["env"]["ANTHROPIC_AUTH_TOKEN"],
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/profile_roundtrip.rs:24:                "ANTHROPIC_AUTH_TOKEN": token,
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/profile_roundtrip.rs:39:                "ANTHROPIC_AUTH_TOKEN": token,
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/mcp_commands.rs:336:            "ANTHROPIC_AUTH_TOKEN": "test-key",
+/tmp/cc-switch-upstream-20261101/src/config/ppioProviderPresets.test.ts:59:          ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/types.ts:309:export type ClaudeApiKeyField = "ANTHROPIC_AUTH_TOKEN" | "ANTHROPIC_API_KEY";
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:442:        .get("ANTHROPIC_AUTH_TOKEN")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:449:                "Claude Desktop 直连供应商缺少 ANTHROPIC_AUTH_TOKEN（Bearer Token）",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:450:                "Claude Desktop direct provider is missing ANTHROPIC_AUTH_TOKEN (Bearer Token)",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:577:                "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:1792:                    "ANTHROPIC_AUTH_TOKEN": "test-token",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:1854:                "ANTHROPIC_AUTH_TOKEN": "test-token"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2207:        provider.settings_config["env"]["ANTHROPIC_AUTH_TOKEN"] = json!("");
+/tmp/cc-switch-upstream-20261101/src/config/jiekouProviderPresets.test.ts:53:          ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/hermesProviderPresets.ts:2121:  // 字段映射：env.ANTHROPIC_BASE_URL → base_url；env.ANTHROPIC_AUTH_TOKEN → api_key；
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/golden/mcp_bytes.rs:263:            json!({ "env": { "ANTHROPIC_BASE_URL": url, "ANTHROPIC_AUTH_TOKEN": key } }),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/tests.rs:724:    let config_json = r#"{"env":{"ANTHROPIC_AUTH_TOKEN":"sk-ant-xxx","ANTHROPIC_BASE_URL":"https://api.anthropic.com/v1","ANTHROPIC_MODEL":"claude-sonnet-4.5"}}"#;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/tests.rs:849:    let config_json = r#"{"env":{"ANTHROPIC_AUTH_TOKEN":"sk-old","ANTHROPIC_BASE_URL":"https://api.anthropic.com/v1"}}"#;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/tests.rs:907:        "ANTHROPIC_AUTH_TOKEN":"sk-ant-xxx",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/tests.rs:961:    assert_eq!(env["ANTHROPIC_AUTH_TOKEN"], "sk-ant-xxx");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/tests.rs:1012:    assert_eq!(env["ANTHROPIC_AUTH_TOKEN"], "sk");
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/golden/import_rows.rs:168:    "ANTHROPIC_AUTH_TOKEN": "sk-live",
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/golden/file_modes.rs:57:                    "ANTHROPIC_AUTH_TOKEN": "sk-relay"
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/golden/claude_key_fields.rs:77:                "ANTHROPIC_AUTH_TOKEN": format!("sk-{id}"),
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:38:  // 新增：指定该预设所使用的 API Key 字段名（默认 ANTHROPIC_AUTH_TOKEN）
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:39:  apiKeyField?: "ANTHROPIC_AUTH_TOKEN" | "ANTHROPIC_API_KEY";
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:106:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:129:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:151:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:177:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:197:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:219:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:235:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:272:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:288:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:303:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:319:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:334:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:354:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:373:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:392:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:424:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:452:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:474:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:496:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:512:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:529:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:546:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:563:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:582:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:598:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:618:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:638:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:651:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:665:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:684:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:706:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:725:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:749:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:772:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:797:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:819:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:842:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:862:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:881:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:902:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:919:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:934:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:955:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:971:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:988:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1004:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1026:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1043:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1062:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1082:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1094:    // 说明：该供应商使用 ANTHROPIC_API_KEY（而非 ANTHROPIC_AUTH_TOKEN）
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1122:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1144:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1163:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1205:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1218:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1241:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1276:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1297:    // 必须用 ANTHROPIC_API_KEY，不能换回 ANTHROPIC_AUTH_TOKEN。
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1356:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1388:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1415:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1447:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1476:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1507:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1534:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1554:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1575:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1601:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1631:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1657:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1681:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1705:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1724:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1752:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1773:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1795:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1818:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1839:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1857:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1879:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1899:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1916:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1938:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1964:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1988:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2002:    // 说明：该供应商使用 ANTHROPIC_API_KEY（而非 ANTHROPIC_AUTH_TOKEN）
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2023:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2041:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2053:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2070:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2088:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2114:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2132:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2160:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2188:        ANTHROPIC_AUTH_TOKEN: "ollama",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2217:        ANTHROPIC_AUTH_TOKEN: "lmstudio",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2255:        ANTHROPIC_AUTH_TOKEN: "no-key",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2293:        ANTHROPIC_AUTH_TOKEN: "dummy",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2319:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2352:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2381:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2409:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2437:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2464:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2500:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2532:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2560:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2639:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2670:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2716:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2823:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2847:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2866:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2885:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2905:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2995:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3017:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3032:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3053:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3073:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3094:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3112:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3126:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3140:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3154:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3172:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3186:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3199:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/provider.rs:582:    // wire — for Claude these are: ANTHROPIC_AUTH_TOKEN, ANTHROPIC_BASE_URL,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/provider.rs:585:        "ANTHROPIC_AUTH_TOKEN".to_string(),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/provider.rs:1044:        if let Some(token) = env.get("ANTHROPIC_AUTH_TOKEN").and_then(|v| v.as_str()) {
+/tmp/cc-switch-upstream-20261101/src-tauri/tests/deeplink_import.rs:74:        .pointer("/env/ANTHROPIC_AUTH_TOKEN")
+/tmp/cc-switch-upstream-20261101/src/config/claudeDesktopProviderPresets.ts:55:  apiKeyField?: "ANTHROPIC_AUTH_TOKEN" | "ANTHROPIC_API_KEY";
+/tmp/cc-switch-upstream-20261101/src/config/claudeDesktopProviderPresets.ts:1910:    // ANTHROPIC_AUTH_TOKEN 发 Bearer；三个模型窗口均为 1M（docs.baseten.co/
+/tmp/cc-switch-upstream-20261101/src/config/claudeDesktopProviderPresets.ts:1947:    // 2026-10-14 核对）只认 Bearer，路由按 ANTHROPIC_AUTH_TOKEN 发 Bearer；
+/tmp/cc-switch-upstream-20261101/src/config/claudeDesktopProviderPresets.ts:2041:    // ANTHROPIC_AUTH_TOKEN 发 Bearer（dev.meta.ai/docs/coding-agents.md，
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/misc.rs:7646:            claude_terminal_launch(&[("ANTHROPIC_AUTH_TOKEN".into(), "t".into())], "p").unwrap();
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1355:                    "ANTHROPIC_AUTH_TOKEN": "sk-provider"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1381:                    "ANTHROPIC_AUTH_TOKEN": "sk-provider"
+/tmp/cc-switch-upstream-20261101/src/components/universal/UniversalProviderFormModal.tsx:139:        ANTHROPIC_AUTH_TOKEN: apiKey,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/stack.rs:1032:        let bare = provider("q", "Bare", None, json!({ "ANTHROPIC_AUTH_TOKEN": "sk" }));
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/stack.rs:1455:                    "ANTHROPIC_AUTH_TOKEN": format!("sk-{id}"),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/claude_account/shared.rs:369:                    "ANTHROPIC_AUTH_TOKEN": "sk-x",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2118:            env.get("ANTHROPIC_AUTH_TOKEN")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2202:        assert_env_str(env, "ANTHROPIC_AUTH_TOKEN", Some(PROXY_TOKEN_PLACEHOLDER));
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2264:                "ANTHROPIC_AUTH_TOKEN": "stale-token",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2301:        assert_env_str(env, "ANTHROPIC_AUTH_TOKEN", Some(PROXY_TOKEN_PLACEHOLDER));
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2330:        assert_env_str(env, "ANTHROPIC_AUTH_TOKEN", Some(PROXY_TOKEN_PLACEHOLDER));
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2352:                "ANTHROPIC_AUTH_TOKEN": "old-token",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2363:        assert_env_str(env, "ANTHROPIC_AUTH_TOKEN", Some(PROXY_TOKEN_PLACEHOLDER));
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2394:        assert_env_str(env, "ANTHROPIC_AUTH_TOKEN", Some(PROXY_TOKEN_PLACEHOLDER));
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2419:                "ANTHROPIC_AUTH_TOKEN": "sk-third-party"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2428:        assert_env_str(env, "ANTHROPIC_AUTH_TOKEN", Some(PROXY_TOKEN_PLACEHOLDER));
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2452:                "ANTHROPIC_AUTH_TOKEN": "stale-token",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2465:        assert_env_str(env, "ANTHROPIC_AUTH_TOKEN", Some(PROXY_TOKEN_PLACEHOLDER));
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2490:                "ANTHROPIC_AUTH_TOKEN": "stale-token"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2502:        assert_env_str(env, "ANTHROPIC_AUTH_TOKEN", None);
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2525:                .and_then(|env| env.get("ANTHROPIC_AUTH_TOKEN"))
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2595:            "ANTHROPIC_AUTH_TOKEN": format!("sk-{id}"),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2660:    "ANTHROPIC_AUTH_TOKEN": "sk-a",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2706:        assert_eq!(live["env"]["ANTHROPIC_AUTH_TOKEN"], PROXY_TOKEN_PLACEHOLDER);
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2932:            settings()["env"]["ANTHROPIC_AUTH_TOKEN"],
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2980:        assert_eq!(live["env"]["ANTHROPIC_AUTH_TOKEN"], PROXY_TOKEN_PLACEHOLDER);
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:3006:            settings()["env"]["ANTHROPIC_AUTH_TOKEN"],
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:3040:        edited["env"]["ANTHROPIC_AUTH_TOKEN"] = json!("sk-b-new");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:3063:                .settings_config["env"]["ANTHROPIC_AUTH_TOKEN"]
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:3070:        assert_eq!(settings()["env"]["ANTHROPIC_AUTH_TOKEN"], b_token(&state));
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:3123:            let live_is_proxy = live["env"]["ANTHROPIC_AUTH_TOKEN"] == PROXY_TOKEN_PLACEHOLDER;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:3175:                r#"{"env":{"ANTHROPIC_BASE_URL":"http://127.0.0.1:15721","ANTHROPIC_AUTH_TOKEN":"PROXY_MANAGED"},"hooks":{}}"#,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:3219:                assert_eq!(live["env"]["ANTHROPIC_AUTH_TOKEN"], "sk-a");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:6143:                "ANTHROPIC_AUTH_TOKEN": format!("sk-{id}"),
+/tmp/cc-switch-upstream-20261101/src/components/UsageScriptModal.tsx:281:          // Claude / Claude Desktop: { env: { ANTHROPIC_AUTH_TOKEN | ANTHROPIC_API_KEY, ANTHROPIC_BASE_URL } }
+/tmp/cc-switch-upstream-20261101/src/components/UsageScriptModal.tsx:286:              env.ANTHROPIC_AUTH_TOKEN ||
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/claude_account/login.rs:37:    "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/floor.rs:215:            "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:216:    /// 路由供应商的行里有 `ANTHROPIC_AUTH_TOKEN` / `ANTHROPIC_API_KEY` 就沿用同名键写占位
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:217:    /// 符，都没有就写 `ANTHROPIC_AUTH_TOKEN`。
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:220:    /// 「Both ANTHROPIC_AUTH_TOKEN and ANTHROPIC_API_KEY set」警告（#4919）。
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:221:    /// - Codex 系要 `ANTHROPIC_AUTH_TOKEN`，缺了会弹登录提示（#3784）；
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:222:    /// - Copilot 默认也用 `ANTHROPIC_AUTH_TOKEN`：`ANTHROPIC_API_KEY` 占位会触发自定义 key
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:268:            for key in ["ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_API_KEY"] {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:275:                env.insert("ANTHROPIC_AUTH_TOKEN".to_string(), placeholder);
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:280:                "ANTHROPIC_AUTH_TOKEN"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:509:            "ANTHROPIC_AUTH_TOKEN": "sk-qwen",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:518:            "ANTHROPIC_AUTH_TOKEN": "sk-kimi",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:582:                "ANTHROPIC_AUTH_TOKEN": "sk-qwen",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:595:                    "ANTHROPIC_AUTH_TOKEN": "sk-kimi",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:634:            "ANTHROPIC_AUTH_TOKEN": "sk-gw",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:639:            "ANTHROPIC_AUTH_TOKEN": "sk-kimi"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:647:            "ANTHROPIC_AUTH_TOKEN": "sk-gw",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:650:        let official = json!({ "env": { "ANTHROPIC_AUTH_TOKEN": "sk-official" } });
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:771:            "ANTHROPIC_AUTH_TOKEN": "sk",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:802:        assert_eq!(env("ANTHROPIC_AUTH_TOKEN"), Some(PROXY_TOKEN_PLACEHOLDER));
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:816:            "ANTHROPIC_AUTH_TOKEN": "sk",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/proxy.rs:338:            "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/patch/json.rs:339:    "ANTHROPIC_AUTH_TOKEN": "sk-a",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/patch/json.rs:357:                ("ANTHROPIC_AUTH_TOKEN", json!("sk-b")),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/patch/json.rs:368:    "ANTHROPIC_AUTH_TOKEN": "sk-b"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/patch/json.rs:456:        let patch = claude_patch(&[("ANTHROPIC_AUTH_TOKEN", json!("sk-b"))]);
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/tests_issue_7271.rs:131:                    "ANTHROPIC_AUTH_TOKEN": "test-inline-think-key"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:102:    /// non-default choice, so `None` means the default ANTHROPIC_AUTH_TOKEN.
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:162:        // `ANTHROPIC_AUTH_TOKEN` as present-but-empty placeholders, so a plain
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:256:                        "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:553:    /// Claude 认证字段名（"ANTHROPIC_AUTH_TOKEN" 或 "ANTHROPIC_API_KEY"）
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:882:                "ANTHROPIC_AUTH_TOKEN": self.api_key,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:1618:                "ANTHROPIC_AUTH_TOKEN": "sk-claude",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:1677:        // Presets seed ANTHROPIC_AUTH_TOKEN as a present-but-empty placeholder.
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:1683:                "ANTHROPIC_AUTH_TOKEN": "",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:1789:        // reads env.ANTHROPIC_BASE_URL / ANTHROPIC_AUTH_TOKEN), so it resolves via
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:1794:                "ANTHROPIC_AUTH_TOKEN": "sk-desktop",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:1811:                "ANTHROPIC_AUTH_TOKEN": "sk-claude",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/usage.rs:268:                "ANTHROPIC_AUTH_TOKEN": "provider-key",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/usage.rs:287:                "ANTHROPIC_AUTH_TOKEN": "provider-key",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/forwarder.rs:7311:                    "ANTHROPIC_AUTH_TOKEN": "sk-third-party",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/forwarder.rs:8020:                    "ANTHROPIC_AUTH_TOKEN": "sk-test",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/contract.rs:111:            "ANTHROPIC_AUTH_TOKEN": "sk-a",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/contract.rs:116:            "ANTHROPIC_AUTH_TOKEN": "sk-b",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/contract.rs:127:        let plain = json!({ "env": { "ANTHROPIC_AUTH_TOKEN": "sk" }});
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/contract.rs:129:            "ANTHROPIC_AUTH_TOKEN": "sk",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/contract.rs:143:            "ANTHROPIC_AUTH_TOKEN": "sk",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/contract.rs:150:            "ANTHROPIC_AUTH_TOKEN": "sk"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:451:                "ANTHROPIC_AUTH_TOKEN": "editor-key",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1230:                    "ANTHROPIC_AUTH_TOKEN": "token-a",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1369:                    "ANTHROPIC_AUTH_TOKEN": "token-a",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1419:                    "ANTHROPIC_AUTH_TOKEN": "token-a",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1802:                "ANTHROPIC_AUTH_TOKEN": "tok-ant",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1835:            "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:1991:                    "ANTHROPIC_AUTH_TOKEN": "token",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:2333:                    "ANTHROPIC_AUTH_TOKEN": "token-a",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:2376:                    "ANTHROPIC_AUTH_TOKEN": "token-updated",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:4847:                live["env"]["ANTHROPIC_AUTH_TOKEN"].as_str(),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:8166:                    .get("ANTHROPIC_AUTH_TOKEN")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/codex.rs:1124:        //   ANTHROPIC_AUTH_TOKEN → Authorization: Bearer (default, AuthStrategy::Bearer)
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/codex.rs:1962:        // No meta.apiKeyField (defaults to ANTHROPIC_AUTH_TOKEN) → Authorization: Bearer only
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:612:                .get("ANTHROPIC_AUTH_TOKEN")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:617:                log::debug!("[Claude] 使用 ANTHROPIC_AUTH_TOKEN");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:692:    /// - `ANTHROPIC_AUTH_TOKEN` → `ClaudeAuth`（发送 `Authorization: Bearer`）
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:707:        if has_value("ANTHROPIC_AUTH_TOKEN") {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:851:                // ANTHROPIC_AUTH_TOKEN → Authorization: Bearer
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1067:        // ANTHROPIC_AUTH_TOKEN 在 Anthropic SDK 里语义就是 Authorization: Bearer，
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1073:                "ANTHROPIC_AUTH_TOKEN": "sk-ant-test-key"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1109:                    "ANTHROPIC_AUTH_TOKEN": "sk-test"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1156:                "ANTHROPIC_AUTH_TOKEN": "sk-from-auth-token",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1316:                "ANTHROPIC_AUTH_TOKEN": "sk-proxy-key"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1332:                "ANTHROPIC_AUTH_TOKEN": "sk-proxy-key",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1490:                "ANTHROPIC_AUTH_TOKEN": "sk-ant-test"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:1508:                "ANTHROPIC_AUTH_TOKEN": "sk-test"
+/tmp/cc-switch-upstream-20261101/src/components/providers/OpenTerminalDialog.tsx:181:    (filled("ANTHROPIC_AUTH_TOKEN") || filled("ANTHROPIC_API_KEY"))
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/mod.rs:458:                "ANTHROPIC_AUTH_TOKEN": "sk-ant-test"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/mod.rs:484:                "ANTHROPIC_AUTH_TOKEN": "sk-test"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:163:  // Auth Field (ANTHROPIC_AUTH_TOKEN or ANTHROPIC_API_KEY)
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:275:    apiKeyField !== "ANTHROPIC_AUTH_TOKEN" ||
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:948:          <SelectItem value="ANTHROPIC_AUTH_TOKEN">
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:950:              defaultValue: "ANTHROPIC_AUTH_TOKEN（默认）",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:85:type ApiKeyField = "ANTHROPIC_AUTH_TOKEN" | "ANTHROPIC_API_KEY";
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:279:    envString(initialData?.settingsConfig, "ANTHROPIC_AUTH_TOKEN") ||
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:285:      : "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:450:    setApiKeyField(preset.apiKeyField ?? "ANTHROPIC_AUTH_TOKEN");
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:499:      setApiKeyField("ANTHROPIC_AUTH_TOKEN");
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:869:    delete env.ANTHROPIC_AUTH_TOKEN;
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:534:      if (appId !== "claude") return "ANTHROPIC_AUTH_TOKEN";
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:540:      return "ANTHROPIC_AUTH_TOKEN";
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:831:      : "ANTHROPIC_AUTH_TOKEN";
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:2090:        localApiKeyField !== "ANTHROPIC_AUTH_TOKEN"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:2095:              localCodexAnthropicAuthField !== "ANTHROPIC_AUTH_TOKEN"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:2445:    setLocalApiKeyField(preset.apiKeyField ?? "ANTHROPIC_AUTH_TOKEN");
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/GrokBuildProviderForm.tsx:139:      initialData?.meta?.apiKeyField ?? "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/CommonConfigEditor.tsx:241:    "ANTHROPIC_AUTH_TOKEN": "your-api-key-here"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/CodexFormFields.tsx:1487:          <SelectItem value="ANTHROPIC_AUTH_TOKEN">
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/CodexFormFields.tsx:1489:              defaultValue: "ANTHROPIC_AUTH_TOKEN（Authorization）",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/helpers/opencodeFormUtils.ts:11:      ANTHROPIC_AUTH_TOKEN: "",

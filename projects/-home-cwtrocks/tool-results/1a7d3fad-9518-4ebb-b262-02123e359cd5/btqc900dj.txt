@@ -1,0 +1,176 @@
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-1-# CC Switch v4.0
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-2-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md:3:### 正式版（4.0.4）：全新界面，全新聚合模式，更稳的配置切换
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-4-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-5-这是 v4.0 的首个正式版，应用内会自动更新。它包含 4.0 预览版的全部内容，以及预览期间 4.0.1 到 4.0.4 的修复和新增。
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-6-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-7-这是 CC Switch 迄今规模最大的一次更新。这次更新，我们重新梳理了 CC Switch 最核心的体验：如何接入模型、如何切换供应商，以及如何管理越来越多的 AI 编程工具。
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-8-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md:9:界面从侧边栏到托盘全部重新设计，应用、配置、用量和会话都有了清楚的位置。新推出的聚合模式可以把多家供应商的模型放进 Claude Code 或 Codex 的同一个模型列表，在客户端里随手切换。用量统计页面也重新设计了：每一次请求的 Token 用量、花费和输出速度都有记录；时间范围选「全部」，还能用热力图看过去一年每天的用量。会话管理也从头重写，AI 每一轮做了什么、改了什么、哪一步失败了，都一目了然。重写了配置写入的底层机制：切换供应商时，由全量重写改为关键字段替换，大幅降低复杂度的同时避免了一系列配置丢失问题。MCP 服务器现在也能同步到 Pi 了，一份 MCP 配置可以同时用在 8 个 AI 编程工具里。
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-10-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-11-> **从 3.x 升级？** 切换供应商的方式、数据库版本和几个设置都有变化，建议先看一下下方的「升级须知」。
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-12-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-13----
+--
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-46-- **Codex 混用不报错**：把官方账号设为默认，官方模型和第三方模型会并列显示。在不同供应商的模型之间来回切换，上下文压缩和推理状态都能接上
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-47-- **同一会话里换模型**：可以在一个会话中途换用其他模型。注意每次切换后，新模型都要重新建立提示词缓存，切换后的第一轮费用会明显高一些
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-48-- **重启提醒**：Codex 的模型列表变化后会提示重启，Codex CLI 可以在横幅里一键重启后台服务；Claude Code 的聚合模型改动立即生效，不用重启
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-49-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md:50:<p align="center"><img src="https://raw.githubusercontent.com/farion1231/cc-switch/main/assets/release-notes/v4.0.0/agg-zh.png" alt="聚合模式：一家默认供应商，另外添加了 6 家" width="720"></p>
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-51-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md:52:聚合需要手动开启，目前支持 Claude Code 和 Codex。Claude Code 的聚合模型列表需要 Claude Code 2.1.243 或更新版本。它按你选的模型分发请求，不提供故障转移。
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-53-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-54-| 模式 | 请求怎么走 | 适合什么情况 |
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-55-|------|-----------|--------|
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-56-| **直连** | 客户端直接连供应商 | 日常使用 |
+--
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-58-| **聚合** | 经本地路由，按模型分发给多家供应商 | 在一个会话里混用多家模型 |
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-59-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-60-> **致敬 opencodex**
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-61->
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md:62:> 聚合模式大量学习和参考了 [opencodex](https://github.com/lidge-jun/opencodex)。给模型 ID 加上供应商前缀，让多家模型同时出现在 Claude Code 和 Codex 的选择器里；让 Codex 在第三方模型上也能做上下文压缩；检测后台服务是否还在用旧的模型列表，并提醒重启。这些思路都来自 opencodex 的探索。感谢 opencodex 的作者（[@lidge-jun](https://github.com/lidge-jun)）和贡献者们把这些成果开源出来，向他们的开源精神致以崇高的敬意！
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-63->
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-64-> 如果你想要一个专注于「任意模型接入 Codex 和 Claude Code」的工具，非常推荐试试 opencodex！
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-65-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-66----
+--
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-168-**数据库结构升到了 20。** 升级前的数据库会自动备份在 `~/.cc-switch/backups/`（`db_backup_` 开头）；之后再装回 3.x 会提示「数据库版本过新」。
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-169-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-170-**已有的卡片保持原样。** 预设更新只影响新建的供应商，比如已有的 Claude 供应商不会自动勾上「关闭 auto mode 服务端检查」，需要的话在编辑器里勾选。新定价只回补之前按 $0 记录的请求，其余历史费用不会重算。
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-171-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md:172:**Claude Code 的聚合模式需要 2.1.243 或更新版本。** 聚合的模型通过 Claude Code 新增的 `modelPicker` 设置列进 `/model`，更早的版本会忽略它，`/model` 里就看不到聚合的模型。用 `claude --version` 查看版本，`claude update` 升级。
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-173-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-174-**几个设置移除了。** 供应商成本倍率（中转站价格本身已经包含倍率，再乘一次只会算错）；连通性检查的高级设置（现在使用内置默认值）；Claude 的「Teammates」和「最大强度」两个快捷开关（每个 Claude Code 会话现在都自带团队功能；最大强度会把所有会话锁在最贵的档位，需要时在会话里用 `/effort max`）。已经写在配置里的变量不会被删除。
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-175-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-176----
+--
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-204-已经装过 4.0.0 到 4.0.3 预览版的用户，这一节列出预览期间的改动，上面的正文已经包含这些内容。
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-205-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-206-**新增**：Claude Code「关闭 auto mode 服务端检查」快捷开关和每个开关的说明；MCP 同步到 Pi 1.0；MCP 和提示词整页编辑、离开前提醒保存；「其他备份」总览；Codex Credits 余额；OpenCode 2.0 新版供应商配置和思考档位；用量模型表格的成功率和速度列；OpenCode Zen、模力方舟预设；已安装 Skill 全选；切换日志；更新后显示更新摘要。
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-207-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md:208:**修复**：ChatGPT 账号对话报 400；关了思考仍全力推理；Claude Code 聚合模式下 `/model` 顶部是四行同一个模型；导入 Skill 勾选的应用收不到；其他工具改过 Codex 模型目录设置后，模型映射和聚合模型不生效；Gemini CLI 会话读不到；WSL 下的 Codex 拖慢扫描；上游错误被报成输出达到上限；Claude Desktop 用 OpenCode Go 报 400；流式工具调用丢失；用量表格没算缓存 token；写用量拖慢路由；时间 MCP 预设启动即退出；Codex 用量同步可能卡死；以及侧边栏动画、分隔线、推理等级多选撑宽、时间范围选择器边框、图标铺满等界面细节。
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-209-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-210-**体验改进**：改了 Claude Code 的聚合模型不用再重启；供应商表单跟着所在标签页走，Codex 完整表单里获取的模型可以直接挑进模型映射表；去掉了 Claude 的「Teammates」和「最大强度」快捷开关。
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-211-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-212-**4.0.4 新增的改动**：
+--
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-224-[@Owlbay](https://github.com/Owlbay)（会话阅读页重做、用量页热力图与性能、整页编辑和未保存提醒、Pi 的 MCP 同步、时间 MCP 预设、MiMo 预设）、[@qyinter](https://github.com/qyinter)（大量 UI/UX 打磨）、[@allenxu09](https://github.com/allenxu09)、[@parkavenue9639](https://github.com/parkavenue9639)、[@ggbdpq](https://github.com/ggbdpq)、[@SailingLoong](https://github.com/SailingLoong)、[@DEAN-Cherry](https://github.com/DEAN-Cherry)、[@LystranG](https://github.com/LystranG)、[@lcgash](https://github.com/lcgash)、[@Chris-Xie369](https://github.com/Chris-Xie369)、[@fisHarly0](https://github.com/fisHarly0)、[@minc-nice-100](https://github.com/minc-nice-100)、[@funkpopo](https://github.com/funkpopo)、[@ISuuuu](https://github.com/ISuuuu)、[@tingfeng347](https://github.com/tingfeng347)、[@Hexc01](https://github.com/Hexc01)、[@zhengkaics](https://github.com/zhengkaics)、[@7ten7](https://github.com/7ten7)、[@2doright](https://github.com/2doright)、[@RemindZ](https://github.com/RemindZ)、[@M3chD09](https://github.com/M3chD09)、[@Richard-Zhang1019](https://github.com/Richard-Zhang1019)、[@YuxuZhou-CN](https://github.com/YuxuZhou-CN)、[@Eureka0w0v0](https://github.com/Eureka0w0v0)、[@Ne1ther](https://github.com/Ne1ther)、[@h6rime](https://github.com/h6rime)、[@bigben446](https://github.com/bigben446)、[@szupzj18](https://github.com/szupzj18)、[@AnxForever](https://github.com/AnxForever)
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-225-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-226-感谢 [@PnutCN](https://github.com/PnutCN)、[@Aaron-WealthTech](https://github.com/Aaron-WealthTech)、[@RuriLothlorien](https://github.com/RuriLothlorien)、[@Ming-Sir-69](https://github.com/Ming-Sir-69)、[@juntaosun](https://github.com/juntaosun)、[@killServer0](https://github.com/killServer0)、[@shangchaovo](https://github.com/shangchaovo)、[@gsmchen](https://github.com/gsmchen)、[@winter-maple](https://github.com/winter-maple)、[@guangzh3n](https://github.com/guangzh3n)、[@AltCtrlFn](https://github.com/AltCtrlFn)、[@R-Tsubasa](https://github.com/R-Tsubasa)、[@Lingbou](https://github.com/Lingbou)、[@Enough1122](https://github.com/Enough1122)、[@IAld010](https://github.com/IAld010) 详细的问题报告、排查和建议，帮我们准确定位了问题。
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-227-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md:228:特别感谢 [opencodex](https://github.com/lidge-jun/opencodex) 项目，聚合模式的许多设计都受益于它的开源探索。
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-229-
+/tmp/cc-switch-upstream-20261101/docs/release-notes/v4.0.4-zh.md-230-也感谢每一位提交 issue、帮忙复现问题的用户。完整的技术细节请见 [CHANGELOG](https://github.com/farion1231/cc-switch/blob/main/CHANGELOG.md)。
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:1:# 4.6 聚合模式
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-2-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-3-## 功能说明
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-4-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:5:聚合模式把多家供应商的模型放进 Claude Code 或 Codex 的同一个模型列表。在客户端的 `/model` 里选哪个模型，请求就发给哪一家，不用回到 CC Switch 切换供应商。
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-6-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:7:聚合模式只支持 **Claude Code** 和 **Codex**，两个应用的供应商和聚合名单需要分别配置。
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-8-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:9:完整图文步骤见 [聚合模式使用攻略](../../../guides/aggregation-mode-guide-zh.md)。
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-10-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:11:![聚合模式：一家默认供应商，另外添加了多家](../../../../assets/release-notes/v4.0.0/agg-zh.png)
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-12-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-13-## 与路由的区别
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-14-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-15-| | 路由 | 聚合 |
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-20-| 适用应用 | Claude Code / Codex / Gemini CLI / Grok Build | 仅 Claude Code / Codex |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-21-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-22-两者都经过本机的路由服务，所以都需要 CC Switch 保持运行。一个应用同一时间只能处于直连、路由、聚合三种模式之一。
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-23-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:24:## 进入聚合模式
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-25-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-26-### 操作位置
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-27-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-28-侧栏选择 Claude Code 或 Codex → 页面顶部的「聚合」标签
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-30-### 操作步骤
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-31-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-32-1. 点「聚合」标签。点标签只是查看，不会改动配置
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-33-2. 配好各家的模型列表，把需要的供应商加入聚合名单，再确认默认供应商（见下文）
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:34:3. 点“切换到聚合模式”
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:35:4. 在弹出的确认框里查看默认供应商和将出现在 `/model` 里的模型，点“切换到聚合模式”确认
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-36-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-37-切换后页面会显示“聚合生效中 · 默认”，以及默认供应商和另外几家共多少个模型。回到直连点“回到直连”，改用路由点「路由」标签里的“开始路由”。
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-38-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-39-## 添加和移除供应商
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-78-默认供应商承接所有不带前缀的请求。在供应商卡片上点“设为默认”可以更换。
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-79-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-80-使用 Codex 官方账号时，可以将 **OpenAI Official 设为默认供应商**，再添加其他供应商。OpenAI Official 只能作为默认供应商，不能作为普通聚合成员加入。
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-81-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:82:**聚合模式暂不支持 Claude 官方订阅**。需要使用该订阅时，请回到直连模式，在 Claude Code 中通过官方登录流程使用。这个限制针对 Claude 官方订阅，不影响 Claude Code 聚合其他已支持的模型供应商。
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-83-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-84-支持官方账号接入不等于承诺账号“零风险”，使用时仍需遵守平台规则。官方说明：[Codex 认证](https://learn.chatgpt.com/docs/auth#alternative-model-providers)、[Claude Code 认证与凭据使用](https://code.claude.com/docs/en/legal-and-compliance#authentication-and-credential-use)。
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-85-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-86-## `/model` 里的 `ccs-` 前缀
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-88-除默认供应商外，其他已添加的供应商，它们的模型会以 `ccs-` 前缀出现在 `/model` 里。选择带 `ccs-` 前缀的模型，请求发给对应的那一家；选择不带前缀的，请求发给默认供应商。
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-89-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-90-![Codex 的模型选择器里同时列出多家供应商的模型](../../../../assets/release-notes/v4.0.0/agg-codex-zh.png)
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-91-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:92:> 同一会话里换模型后，新模型要重新建立提示词缓存，第一轮费用会高一些。Claude Code 需要 2.1.243 或更新版本。
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-93-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-94-## 什么时候需要重启
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-95-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-96-| 应用 | 聚合模型列表变化后 |
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-107-在已经加载好的模型列表里选择另一个模型，不需要每次重启。Claude Code 在 CC Switch 改写客户端配置后，如果当前选中的是聚合模型，请按提示重新选择一次。
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-108-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-109-## Codex 子 agent 用另一个模型
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-110-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:111:Codex 的子 agent 默认跟随主模型。想让主 agent 用 GPT、子 agent 用 DeepSeek 这类便宜的模型时，在「切换到聚合模式」的确认框里就可以选；聚合生效后，也能随时在聚合页签右上角点齿轮打开「聚合设置」修改：
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-112-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-113-- **子代理模型**：从聚合里已发布的模型中选一个，主 agent 派出的子 agent 默认用它；主 agent 派单时自己指定了模型的除外。选「跟随主模型」恢复默认
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-114-- **子代理推理强度**：只列所选模型支持的档位，选「模型默认」时用该模型自己的默认档
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:115:- **写在哪里**：CC Switch 写进 `~/.codex/config.toml` 的 `[agents]`（`default_subagent_model`、`default_subagent_reasoning_effort`）。不用重启 Codex：新开的对话就会用上，已经开着的对话仍按原来的设置。这是本机设置，不跟供应商走；聚合模式下供应商卡上的子代理设置不写入
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-116-- **模型不在聚合里了**：所选供应商被移出聚合或不再发布这个模型时，不写这两项，子 agent 暂时跟随主模型；加回来后自动恢复。不会留下 Codex 找不到的模型名（那样每次派子 agent 都会失败）
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:117:- **跨供应商**：子 agent 和主 agent 不在同一家时，必须打开下面的经典子 agent 工具（默认已打开），否则子 agent 读不到任务。默认那家自己的模型不在选项里，所以选出来的一定是另一家；如果你关过经典工具，选好模型时会看到提醒
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-118-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-119-## Codex 自动审批用另一个模型
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-120-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:121:Codex 开了自动审批（Approve for me，`approvals_reviewer = "auto_review"`）时，每个要越过沙箱的操作都会先交给一个审批模型判断能不能放行。审批请求和主对话发给同一家供应商；聚合模式下可以借 `ccs-` 模型把它换到另一家：在聚合页签右上角点齿轮打开「聚合设置」，选「自动审批模型」。
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-122-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-123-- **默认**：默认那家是官方时，用官方的 Auto Review（`codex-auto-review`）；是第三方时，由主模型自己审批
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-124-- **能选什么**：聚合里已发布的模型（默认那家自己的除外）。比如主 agent 用 GPT，审批交给更便宜、更快的模型
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-125-- **写在哪里**：CC Switch 写进模型目录（`cc-switch-model-catalog.json`）每一行的 `auto_review_model_override`。Codex 只在启动时读模型目录，改完要重启 Codex（见上文「什么时候需要重启」）
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-126-- **模型不在聚合里了**：所选供应商被移出聚合或不再发布这个模型时不写，审批暂时用默认模型；加回来后自动恢复
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-127-- **选听指令的模型**：审批结果要按约定的 JSON 返回。经 Chat / Anthropic 格式转换的模型只靠提示词约束，回答不合格式会算作审批失败
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:128:- **直连、路由模式**：在供应商卡的编辑页选「自动审批模型」，只能选这张卡模型列表里的模型。卡上没有模型列表时，Codex 会用官方的 `codex-auto-review`，只有部分转发 ChatGPT 账号的中转认它，不认就会报 404；在模型列表里加上模型后，默认改为主模型自己审批，也可以另选一个。聚合模式下卡上的这一项不生效
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-129-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-130-## Codex 子 agent 读不到任务
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-131-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-132-关掉了经典子 agent 工具，又让主 agent 和子 agent 用了不同供应商的模型时，子 agent 可能报 `Encrypted function output content could not be decrypted`、`stream disconnected before completion` 或 `unreadable_encrypted_agent_task`。原因是 Codex 新版的子 agent 工具会让主 agent 那家供应商加密任务，换一家就解不开。
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-133-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:134:- **解决**：在聚合页签的「聚合设置」里重新打开「聚合模式下子 agent 用经典工具」（默认打开），然后重启 Codex。聚合的所有模型改用经典子 agent 工具，任务以明文传递
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-135-- **代价**：没有 `followup_task`、`interrupt_agent` 等新版功能。只有主、子 agent 始终在同一家时才可以关掉
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:136:- **范围**：只影响聚合模式
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-137-- **开了不生效**：`~/.codex/config.toml` 的 `[features]` 里如果有 `multi_agent_v2 = true`，它优先于这个开关，需要先删掉
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-138-- **不开开关**：让子 agent 用和主 agent 同一家的模型
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-139-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-140-## 官方额度用完后第三方也发不出去
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-141-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:142:官方 5 小时额度用完后，Codex 可能锁住发送键，或者模型选择器只剩“Luna Reserve”。这是 Codex 客户端自己的限制：只要本机有 ChatGPT 官方登录，它就自己查询账号额度，发现用完就在请求发出前把模型换成 Luna Reserve，请求到不了 CC Switch。聚合模式会保留官方登录（Codex 桌面版继续旧会话需要它），所以把第三方设为默认供应商也绕不开。
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-143-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-144-- **绕开**：在应用页顶部切到「直连」，确认「设置 → 应用配置 → Codex」里的「非接管切换时保留官方登录」是关闭的（默认关闭），再切换到一家第三方供应商。CC Switch 会把官方登录暂时收起来。然后彻底重启 Codex，新开会话
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-145-- **恢复**：官方额度恢复后切回「聚合」，再重启一次 Codex，收起来的官方登录会自动还回去
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-146-- **代价**：期间只能用这一家第三方的模型，聚合里的其他模型和 OpenAI 官方模型都不在选择器里
+--
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-148-- **仍然被锁**：请到 [#7962](https://github.com/farion1231/cc-switch/issues/7962) 反馈
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-149-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-150-## 限制
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-151-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:152:- **不做故障转移**：聚合模式下队列和设置会保留，回到路由模式后恢复
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-153-- **Codex 的 OpenAI Official 只能作默认供应商**，不能作为普通聚合成员加入
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-154-- **暂不支持 Claude 官方订阅**，需要回到直连模式使用
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-155-- **默认供应商不能移除**
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-156-- **需要 CC Switch 保持运行**：退出 CC Switch 会自动回到直连，下次启动再接上
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-157-- 回到路由模式时，聚合的模型会从 `/model` 撤下（名单保留），已选中的聚合模型需要改回普通模型
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-158-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-159-## 致谢
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md-160-
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.6-aggregation.md:161:聚合模式的许多设计参考了 [opencodex](https://github.com/lidge-jun/opencodex)，感谢作者和贡献者。

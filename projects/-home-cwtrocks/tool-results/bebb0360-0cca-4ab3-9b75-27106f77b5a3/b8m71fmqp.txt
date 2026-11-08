@@ -1,0 +1,1020 @@
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/5-faq/5.4-env-conflict.md:11:| Claude Code | 以 `ANTHROPIC` 开头的变量 | `ANTHROPIC_API_KEY`、`ANTHROPIC_BASE_URL` |
+/tmp/cc-switch-upstream-20261101/tests/utils/providerConfigUtils.bedrock.test.ts:25:    expect(parsed.env).not.toHaveProperty("ANTHROPIC_AUTH_TOKEN");
+/tmp/cc-switch-upstream-20261101/tests/utils/providerConfigUtils.baseUrl.test.ts:8:      { env: { ANTHROPIC_BASE_URL: "https://claude.example.com" } },
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/5-faq/5.1-config-files.md:109:    "ANTHROPIC_API_KEY": "sk-xxx",
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/5-faq/5.1-config-files.md:110:    "ANTHROPIC_BASE_URL": "https://api.anthropic.com"
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/5-faq/5.1-config-files.md:120:| `env.ANTHROPIC_API_KEY` | API 密钥 |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/5-faq/5.1-config-files.md:121:| `env.ANTHROPIC_BASE_URL` | API 端点（可选） |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/5-faq/5.1-config-files.md:122:| `env.ANTHROPIC_AUTH_TOKEN` | 替代认证方式 |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/5-faq/5.1-config-files.md:344:    ANTHROPIC_API_KEY: "sk-..."
+/tmp/cc-switch-upstream-20261101/tests/utils/claudeEditorOverlay.test.ts:5:  const gateway = { env: { ANTHROPIC_BASE_URL: "https://gw.example" } };
+/tmp/cc-switch-upstream-20261101/tests/utils/claudeEditorOverlay.test.ts:12:          ANTHROPIC_BASE_URL: "https://gw.example",
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.2-routing.md:56:    "ANTHROPIC_BASE_URL": "https://api.anthropic.com"
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.2-routing.md:63:    "ANTHROPIC_BASE_URL": "http://127.0.0.1:15721"
+/tmp/cc-switch-upstream-20261101/src/config/ppioProviderPresets.test.ts:58:          ANTHROPIC_BASE_URL: ppioAnthropicEndpoint,
+/tmp/cc-switch-upstream-20261101/src/config/ppioProviderPresets.test.ts:59:          ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/ppioProviderPresets.test.ts:60:          ANTHROPIC_MODEL: `${ppioModelId}[1M]`,
+/tmp/cc-switch-upstream-20261101/src/config/ppioProviderPresets.test.ts:61:          ANTHROPIC_DEFAULT_HAIKU_MODEL: `${ppioModelId}[1M]`,
+/tmp/cc-switch-upstream-20261101/src/config/ppioProviderPresets.test.ts:62:          ANTHROPIC_DEFAULT_SONNET_MODEL: `${ppioModelId}[1M]`,
+/tmp/cc-switch-upstream-20261101/src/config/ppioProviderPresets.test.ts:63:          ANTHROPIC_DEFAULT_OPUS_MODEL: `${ppioModelId}[1M]`,
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/4-proxy/4.1-service.md:118:    "ANTHROPIC_BASE_URL": "http://127.0.0.1:15721"
+/tmp/cc-switch-upstream-20261101/src/config/codingPlanProviders.ts:129:      raw = settingsConfig.env?.ANTHROPIC_BASE_URL;
+/tmp/cc-switch-upstream-20261101/src/config/codingPlanProviders.test.ts:65:  it("reads env.ANTHROPIC_BASE_URL for claude and claude-desktop", () => {
+/tmp/cc-switch-upstream-20261101/src/config/codingPlanProviders.test.ts:67:      env: { ANTHROPIC_BASE_URL: "https://opencode.ai/zen/go" },
+/tmp/cc-switch-upstream-20261101/src/config/codingPlanProviders.test.ts:156:          env: { ANTHROPIC_BASE_URL: "https://opencode.ai/zen/go" },
+/tmp/cc-switch-upstream-20261101/src/config/codingPlanProviders.test.ts:163:          env: { ANTHROPIC_BASE_URL: "https://opencode.ai/zen/go" },
+/tmp/cc-switch-upstream-20261101/src/config/codingPlanProviders.test.ts:189:        env: { ANTHROPIC_BASE_URL: "https://api.kimi.com/coding/v1" },
+/tmp/cc-switch-upstream-20261101/src/config/codingPlanProviders.test.ts:233:            ANTHROPIC_BASE_URL: "https://ark.cn-beijing.volces.com/api/coding",
+/tmp/cc-switch-upstream-20261101/src/config/codingPlanProviders.test.ts:243:        env: { ANTHROPIC_BASE_URL: "https://opencode.ai/zen/go" },
+/tmp/cc-switch-upstream-20261101/tests/lib/managedAccountUsage.test.ts:46:      { env: { ANTHROPIC_BASE_URL: "https://api.githubcopilot.com" } },
+/tmp/cc-switch-upstream-20261101/tests/lib/managedAccountUsage.test.ts:51:    provider("plain", {}, { env: { ANTHROPIC_BASE_URL: "https://x.test" } }),
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:74:    // Claude API Key (优先 ANTHROPIC_AUTH_TOKEN，其次 ANTHROPIC_API_KEY)
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:75:    const token = env.ANTHROPIC_AUTH_TOKEN;
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:76:    const apiKey = env.ANTHROPIC_API_KEY;
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:162:      Object.prototype.hasOwnProperty.call(env, "ANTHROPIC_AUTH_TOKEN") ||
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:163:      Object.prototype.hasOwnProperty.call(env, "ANTHROPIC_API_KEY")
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:233:    if ("ANTHROPIC_AUTH_TOKEN" in env) {
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:234:      env.ANTHROPIC_AUTH_TOKEN = apiKey;
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:235:    } else if ("ANTHROPIC_API_KEY" in env) {
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:236:      env.ANTHROPIC_API_KEY = apiKey;
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:238:      env[apiKeyField ?? "ANTHROPIC_AUTH_TOKEN"] = apiKey;
+/tmp/cc-switch-upstream-20261101/src/utils/providerConfigUtils.ts:1172:    object.env?.ANTHROPIC_BASE_URL || object.env?.GOOGLE_GEMINI_BASE_URL;
+/tmp/cc-switch-upstream-20261101/src/config/claudeDesktopProviderPresets.ts:5: * - baseUrl 是顶级字段，而不是 settingsConfig.env.ANTHROPIC_BASE_URL
+/tmp/cc-switch-upstream-20261101/src/config/claudeDesktopProviderPresets.ts:55:  apiKeyField?: "ANTHROPIC_AUTH_TOKEN" | "ANTHROPIC_API_KEY";
+/tmp/cc-switch-upstream-20261101/src/config/claudeDesktopProviderPresets.ts:1220:    apiKeyField: "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/src/config/claudeDesktopProviderPresets.ts:1602:  // 官方文档要求把 ANTHROPIC_MODEL 显式设成 qwen 模型名，端点不认
+/tmp/cc-switch-upstream-20261101/src/config/claudeDesktopProviderPresets.ts:1820:    apiKeyField: "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/src/config/claudeDesktopProviderPresets.ts:1910:    // ANTHROPIC_AUTH_TOKEN 发 Bearer；三个模型窗口均为 1M（docs.baseten.co/
+/tmp/cc-switch-upstream-20261101/src/config/claudeDesktopProviderPresets.ts:1947:    // 2026-10-14 核对）只认 Bearer，路由按 ANTHROPIC_AUTH_TOKEN 发 Bearer；
+/tmp/cc-switch-upstream-20261101/src/config/claudeDesktopProviderPresets.ts:2041:    // ANTHROPIC_AUTH_TOKEN 发 Bearer（dev.meta.ai/docs/coding-agents.md，
+/tmp/cc-switch-upstream-20261101/src/config/claudeDesktopProviderPresets.ts:2254:    // 文档只把 Bearer 写成 Entra token 的用法，故走路由，按 ANTHROPIC_API_KEY 发
+/tmp/cc-switch-upstream-20261101/src/config/claudeDesktopProviderPresets.ts:2259:    apiKeyField: "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/2-providers/2.6-claude-desktop.md:54:- `ANTHROPIC_DEFAULT_SONNET_MODEL`、`ANTHROPIC_DEFAULT_OPUS_MODEL`、`ANTHROPIC_DEFAULT_HAIKU_MODEL` 会转换为 Desktop 的 Sonnet / Opus / Haiku 映射
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/2-providers/2.2-switch.md:134:    "ANTHROPIC_API_KEY": "新的 API Key",
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/2-providers/2.2-switch.md:135:    "ANTHROPIC_BASE_URL": "新的端点"
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/2-providers/2.1-add.md:135:    "ANTHROPIC_API_KEY": "your-api-key",
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/2-providers/2.1-add.md:136:    "ANTHROPIC_BASE_URL": "https://api.example.com"
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/2-providers/2.1-add.md:143:| `ANTHROPIC_API_KEY` | 是 | API 密钥 |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/2-providers/2.1-add.md:144:| `ANTHROPIC_BASE_URL` | 否 | 自定义端点地址 |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/2-providers/2.1-add.md:145:| `ANTHROPIC_AUTH_TOKEN` | 否 | 替代 API_KEY 的认证方式 |
+/tmp/cc-switch-upstream-20261101/docs/user-manual/zh/2-providers/2.1-add.md:362:你可以在供应商的 JSON 编辑器中覆盖 `ANTHROPIC_MODEL` 等环境变量来自定义。
+/tmp/cc-switch-upstream-20261101/src/config/jiekouProviderPresets.test.ts:52:          ANTHROPIC_BASE_URL: anthropicBaseUrl,
+/tmp/cc-switch-upstream-20261101/src/config/jiekouProviderPresets.test.ts:53:          ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/jiekouProviderPresets.test.ts:54:          ANTHROPIC_MODEL: defaultModelId,
+/tmp/cc-switch-upstream-20261101/src/config/jiekouProviderPresets.test.ts:55:          ANTHROPIC_DEFAULT_HAIKU_MODEL: defaultModelId,
+/tmp/cc-switch-upstream-20261101/src/config/jiekouProviderPresets.test.ts:56:          ANTHROPIC_DEFAULT_SONNET_MODEL: defaultModelId,
+/tmp/cc-switch-upstream-20261101/src/config/jiekouProviderPresets.test.ts:57:          ANTHROPIC_DEFAULT_OPUS_MODEL: defaultModelId,
+/tmp/cc-switch-upstream-20261101/src/utils/deeplinkRisk.test.ts:94:      "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/src/utils/deeplinkRisk.test.ts:95:      "ANTHROPIC_BASE_URL",
+/tmp/cc-switch-upstream-20261101/src/utils/deeplinkRisk.test.ts:98:      "ANTHROPIC_MODEL",
+/tmp/cc-switch-upstream-20261101/src/utils/deeplinkRisk.test.ts:196:    expect(maskValue("ANTHROPIC_AUTH_TOKEN", "sk-ant-1234567890abcdef")).toBe(
+/tmp/cc-switch-upstream-20261101/src/utils/deeplinkRisk.test.ts:199:    expect(maskValue("ANTHROPIC_BASE_URL", "https://example.com")).toBe(
+/tmp/cc-switch-upstream-20261101/src/config/hermesProviderPresets.ts:2121:  // 字段映射：env.ANTHROPIC_BASE_URL → base_url；env.ANTHROPIC_AUTH_TOKEN → api_key；
+/tmp/cc-switch-upstream-20261101/src/config/hermesProviderPresets.ts:2124:  // ANTHROPIC_MODEL / DEFAULT_HAIKU / SONNET / OPUS_MODEL 去重后塞进 models[]。
+/tmp/cc-switch-upstream-20261101/tests/hooks/useApiKeyState.test.tsx:27:    expect(updated.env.ANTHROPIC_AUTH_TOKEN).toBe("sk-test");
+/tmp/cc-switch-upstream-20261101/tests/hooks/useApiKeyLink.test.tsx:23:      settingsConfig: { env: { ANTHROPIC_BASE_URL: baseUrl } },
+/tmp/cc-switch-upstream-20261101/src/lib/managedAccountUsage.ts:42:  const value = env?.ANTHROPIC_BASE_URL;
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:38:  // 新增：指定该预设所使用的 API Key 字段名（默认 ANTHROPIC_AUTH_TOKEN）
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:39:  apiKeyField?: "ANTHROPIC_AUTH_TOKEN" | "ANTHROPIC_API_KEY";
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:105:        ANTHROPIC_BASE_URL: "https://api.moonshot.cn/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:106:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:107:        ANTHROPIC_MODEL: "kimi-k2.7-code",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:108:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "kimi-k2.7-code",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:109:        ANTHROPIC_DEFAULT_SONNET_MODEL: "kimi-k2.7-code",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:110:        ANTHROPIC_DEFAULT_OPUS_MODEL: "kimi-k2.7-code",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:128:        ANTHROPIC_BASE_URL: "https://api.moonshot.ai/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:129:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:130:        ANTHROPIC_MODEL: "kimi-k2.7-code",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:131:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "kimi-k2.7-code",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:132:        ANTHROPIC_DEFAULT_SONNET_MODEL: "kimi-k2.7-code",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:133:        ANTHROPIC_DEFAULT_OPUS_MODEL: "kimi-k2.7-code",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:150:        ANTHROPIC_BASE_URL: "https://api.kimi.com/coding/",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:151:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:154:        ANTHROPIC_MODEL: "kimi-for-coding",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:155:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "kimi-for-coding",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:156:        ANTHROPIC_DEFAULT_SONNET_MODEL: "kimi-for-coding",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:157:        ANTHROPIC_DEFAULT_OPUS_MODEL: "kimi-for-coding",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:176:        ANTHROPIC_BASE_URL: "https://api.kimi.ai/coding/",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:177:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:178:        ANTHROPIC_MODEL: "kimi-for-coding",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:179:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "kimi-for-coding",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:180:        ANTHROPIC_DEFAULT_SONNET_MODEL: "kimi-for-coding",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:181:        ANTHROPIC_DEFAULT_OPUS_MODEL: "kimi-for-coding",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:196:        ANTHROPIC_BASE_URL: "https://www.packyapi.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:197:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:218:        ANTHROPIC_BASE_URL: "https://apinebula.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:219:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:234:        ANTHROPIC_BASE_URL: "https://api.aicodemirror.ai/api/claudecode",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:235:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:249:    apiKeyField: "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:252:        ANTHROPIC_BASE_URL: "https://api.pateway.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:253:        ANTHROPIC_API_KEY: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:271:        ANTHROPIC_BASE_URL: "https://api.hao.ai/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:272:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:287:        ANTHROPIC_BASE_URL: "https://api.fenno.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:288:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:302:        ANTHROPIC_BASE_URL: "https://runapi.host",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:303:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:318:        ANTHROPIC_BASE_URL: "https://api.openmodel.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:319:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:333:        ANTHROPIC_BASE_URL: "https://grooroute.pro",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:334:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:335:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "claude-sonnet-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:353:        ANTHROPIC_BASE_URL: "https://api.dit.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:354:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:355:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "claude-haiku-4-5-20251001",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:372:        ANTHROPIC_BASE_URL: "https://api.buytoken.work",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:373:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:374:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "claude-haiku-4-5-20251001",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:391:        ANTHROPIC_BASE_URL: "https://api.gpt.ge",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:392:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:423:        ANTHROPIC_BASE_URL: "https://api.tokenfactory.cn/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:424:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:425:        ANTHROPIC_MODEL: "glm-5.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:426:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:427:        ANTHROPIC_DEFAULT_SONNET_MODEL: "glm-5.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:428:        ANTHROPIC_DEFAULT_OPUS_MODEL: "kimi-k3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:450:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:452:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:453:        ANTHROPIC_MODEL: "deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:454:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:455:        ANTHROPIC_DEFAULT_SONNET_MODEL: "deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:456:        ANTHROPIC_DEFAULT_OPUS_MODEL: "deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:473:        ANTHROPIC_BASE_URL: "https://api.aigocode.dev",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:474:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:495:        ANTHROPIC_BASE_URL: "https://api.qnaigc.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:496:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:511:        ANTHROPIC_BASE_URL: "https://api.aicoding.inc",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:512:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:528:        ANTHROPIC_BASE_URL: "https://subrouter.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:529:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:545:        ANTHROPIC_BASE_URL: "https://open.ospreyai.cn",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:546:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:547:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "claude-haiku-4-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:562:        ANTHROPIC_BASE_URL: "https://router.shengsuanyun.com/api",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:563:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:564:        ANTHROPIC_MODEL: "anthropic/claude-sonnet-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:565:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "anthropic/claude-haiku-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:566:        ANTHROPIC_DEFAULT_SONNET_MODEL: "anthropic/claude-sonnet-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:567:        ANTHROPIC_DEFAULT_OPUS_MODEL: "anthropic/claude-opus-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:581:        ANTHROPIC_BASE_URL: "https://api.88api.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:582:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:597:        ANTHROPIC_BASE_URL: "https://api.apikey.fan",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:598:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:617:        ANTHROPIC_BASE_URL: "https://9527.codes",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:618:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:637:        ANTHROPIC_BASE_URL: "https://gw.apito.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:638:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:650:        ANTHROPIC_BASE_URL: "https://code0.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:651:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:664:        ANTHROPIC_BASE_URL: "https://api.teamorouter.cn",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:665:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:683:        ANTHROPIC_BASE_URL: "https://api.ppio.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:684:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:685:        ANTHROPIC_MODEL: "deepseek/deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:686:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "deepseek/deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:687:        ANTHROPIC_DEFAULT_SONNET_MODEL: "deepseek/deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:688:        ANTHROPIC_DEFAULT_OPUS_MODEL: "deepseek/deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:705:        ANTHROPIC_BASE_URL: "https://claudecn.top",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:706:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:724:        ANTHROPIC_BASE_URL: "https://ark.cn-beijing.volces.com/api/plan",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:725:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:726:        ANTHROPIC_MODEL: "ark-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:727:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "ark-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:728:        ANTHROPIC_DEFAULT_SONNET_MODEL: "ark-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:729:        ANTHROPIC_DEFAULT_OPUS_MODEL: "ark-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:748:        ANTHROPIC_BASE_URL: "https://ark.cn-beijing.volces.com/api/coding",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:749:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:750:        ANTHROPIC_MODEL: "ark-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:751:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "ark-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:752:        ANTHROPIC_DEFAULT_SONNET_MODEL: "ark-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:753:        ANTHROPIC_DEFAULT_OPUS_MODEL: "ark-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:770:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:772:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:773:        ANTHROPIC_MODEL: "ark-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:774:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "ark-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:775:        ANTHROPIC_DEFAULT_SONNET_MODEL: "ark-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:776:        ANTHROPIC_DEFAULT_OPUS_MODEL: "ark-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:796:        ANTHROPIC_BASE_URL: "https://ark.cn-beijing.volces.com/api/compatible",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:797:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:798:        ANTHROPIC_MODEL: "doubao-seed-2-1-pro-260915",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:799:        ANTHROPIC_DEFAULT_SONNET_MODEL: "doubao-seed-2-1-pro-260915",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:800:        ANTHROPIC_DEFAULT_OPUS_MODEL: "doubao-seed-2-1-pro-260915",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:801:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "doubao-seed-2-1-pro-260915",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:818:        ANTHROPIC_BASE_URL: "https://api.siliconflow.cn",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:819:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:821:        ANTHROPIC_MODEL: "deepseek-ai/DeepSeek-V4-Flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:822:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "deepseek-ai/DeepSeek-V4-Flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:823:        ANTHROPIC_DEFAULT_SONNET_MODEL: "deepseek-ai/DeepSeek-V4-Flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:824:        ANTHROPIC_DEFAULT_OPUS_MODEL: "deepseek-ai/DeepSeek-V4-Flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:841:        ANTHROPIC_BASE_URL: "https://api.siliconflow.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:842:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:843:        ANTHROPIC_MODEL: "MiniMaxAI/MiniMax-M3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:844:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "MiniMaxAI/MiniMax-M3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:845:        ANTHROPIC_DEFAULT_SONNET_MODEL: "MiniMaxAI/MiniMax-M3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:846:        ANTHROPIC_DEFAULT_OPUS_MODEL: "MiniMaxAI/MiniMax-M3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:861:        ANTHROPIC_BASE_URL: "https://api.a6api.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:862:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:880:        ANTHROPIC_BASE_URL: "https://api.modelverse.cn",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:881:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:901:        ANTHROPIC_BASE_URL: "https://cp.compshare.cn",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:902:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:918:        ANTHROPIC_BASE_URL: "https://www.ccsub.net",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:919:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:933:        ANTHROPIC_BASE_URL: "https://node-hk.sssaicodeapi.com/api",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:934:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:954:        ANTHROPIC_BASE_URL: "https://soleapi.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:955:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:970:        ANTHROPIC_BASE_URL: "https://www.micuapi.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:971:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:987:        ANTHROPIC_BASE_URL: "https://www.rightapi.ai/claude",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:988:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1003:        ANTHROPIC_BASE_URL: "https://api.cubence.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1004:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1025:        ANTHROPIC_BASE_URL: "https://cn.crazyrouter.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1026:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1042:        ANTHROPIC_BASE_URL: "https://www.dmxapi.cn",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1043:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1061:        ANTHROPIC_BASE_URL: "https://api.sudocode.chat",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1062:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1081:        ANTHROPIC_BASE_URL: "https://sudocode.us",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1082:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1094:    // 说明：该供应商使用 ANTHROPIC_API_KEY（而非 ANTHROPIC_AUTH_TOKEN）
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1095:    apiKeyField: "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1098:        ANTHROPIC_BASE_URL: "https://apicdn.xycai.us",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1099:        ANTHROPIC_API_KEY: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1121:        ANTHROPIC_BASE_URL: "https://modelflare.dev",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1122:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1123:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "claude-sonnet-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1143:        ANTHROPIC_BASE_URL: "https://alltokens.cc",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1144:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1162:        ANTHROPIC_BASE_URL: "https://alltokens.si",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1163:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1164:        ANTHROPIC_MODEL: "claude-sonnet-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1165:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "claude-sonnet-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1166:        ANTHROPIC_DEFAULT_SONNET_MODEL: "claude-sonnet-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1167:        ANTHROPIC_DEFAULT_OPUS_MODEL: "claude-opus-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1181:    // 兔子文档要求 Claude Code 用 ANTHROPIC_API_KEY（x-api-key）而非 AUTH_TOKEN
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1182:    apiKeyField: "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1185:        ANTHROPIC_BASE_URL: "https://api.tu-zi.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1186:        ANTHROPIC_API_KEY: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1204:        ANTHROPIC_BASE_URL: "https://api.amux.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1205:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1217:        ANTHROPIC_BASE_URL: "https://api.atlascloud.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1218:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1219:        ANTHROPIC_MODEL: "zai-org/glm-5.3",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1220:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "zai-org/glm-5.3-flash",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1221:        ANTHROPIC_DEFAULT_SONNET_MODEL: "zai-org/glm-5.3",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1222:        ANTHROPIC_DEFAULT_OPUS_MODEL: "zai-org/glm-5.3",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1240:        ANTHROPIC_BASE_URL: "https://maas.so-show.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1241:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1242:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "claude-sonnet-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1253:    apiKeyField: "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1256:        ANTHROPIC_BASE_URL: "https://generativelanguage.googleapis.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1257:        ANTHROPIC_API_KEY: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1258:        ANTHROPIC_MODEL: "gemini-3.8-flash",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1259:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "gemini-3.8-flash",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1260:        ANTHROPIC_DEFAULT_SONNET_MODEL: "gemini-3.8-flash",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1261:        ANTHROPIC_DEFAULT_OPUS_MODEL: "gemini-3.8-flash",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1275:        ANTHROPIC_BASE_URL: "https://api.deepseek.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1276:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1277:        ANTHROPIC_MODEL: "deepseek-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1278:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "deepseek-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1279:        ANTHROPIC_DEFAULT_SONNET_MODEL: "deepseek-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1280:        ANTHROPIC_DEFAULT_OPUS_MODEL: "deepseek-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1297:    // 必须用 ANTHROPIC_API_KEY，不能换回 ANTHROPIC_AUTH_TOKEN。
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1300:    apiKeyField: "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1303:        ANTHROPIC_BASE_URL: "https://opencode.ai/zen/go",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1304:        ANTHROPIC_API_KEY: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1305:        ANTHROPIC_MODEL: "deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1306:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1307:        ANTHROPIC_DEFAULT_SONNET_MODEL: "deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1308:        ANTHROPIC_DEFAULT_OPUS_MODEL: "deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1325:    apiKeyField: "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1328:        ANTHROPIC_BASE_URL: "https://opencode.ai/zen",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1329:        ANTHROPIC_API_KEY: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1330:        ANTHROPIC_MODEL: "claude-sonnet-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1331:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "claude-haiku-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1332:        ANTHROPIC_DEFAULT_SONNET_MODEL: "claude-sonnet-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1333:        ANTHROPIC_DEFAULT_OPUS_MODEL: "claude-opus-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1354:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1356:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1357:        ANTHROPIC_MODEL: "tc-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1358:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "tc-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1359:        ANTHROPIC_DEFAULT_SONNET_MODEL: "tc-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1360:        ANTHROPIC_DEFAULT_OPUS_MODEL: "tc-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1386:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1388:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1389:        ANTHROPIC_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1390:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1391:        ANTHROPIC_DEFAULT_SONNET_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1392:        ANTHROPIC_DEFAULT_OPUS_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1414:        ANTHROPIC_BASE_URL: "https://tokenhub.tencentmaas.com/plan/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1415:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1416:        ANTHROPIC_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1417:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1418:        ANTHROPIC_DEFAULT_SONNET_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1419:        ANTHROPIC_DEFAULT_OPUS_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1445:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1447:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1448:        ANTHROPIC_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1449:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1450:        ANTHROPIC_DEFAULT_SONNET_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1451:        ANTHROPIC_DEFAULT_OPUS_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1475:        ANTHROPIC_BASE_URL: "https://tokenhub.tencentmaas.com/plan/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1476:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1477:        ANTHROPIC_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1478:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1479:        ANTHROPIC_DEFAULT_SONNET_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1480:        ANTHROPIC_DEFAULT_OPUS_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1505:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1507:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1508:        ANTHROPIC_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1509:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1510:        ANTHROPIC_DEFAULT_SONNET_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1511:        ANTHROPIC_DEFAULT_OPUS_MODEL: "auto",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1533:        ANTHROPIC_BASE_URL: "https://open.bigmodel.cn/api/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1534:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1535:        ANTHROPIC_MODEL: "glm-5.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1536:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "glm-5.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1537:        ANTHROPIC_DEFAULT_SONNET_MODEL: "glm-5.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1538:        ANTHROPIC_DEFAULT_OPUS_MODEL: "glm-5.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1553:        ANTHROPIC_BASE_URL: "https://api.z.ai/api/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1554:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1555:        ANTHROPIC_MODEL: "glm-5.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1556:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "glm-5.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1557:        ANTHROPIC_DEFAULT_SONNET_MODEL: "glm-5.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1558:        ANTHROPIC_DEFAULT_OPUS_MODEL: "glm-5.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1574:        ANTHROPIC_BASE_URL: "https://qianfan.baidubce.com/anthropic/coding",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1575:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1576:        ANTHROPIC_MODEL: "qianfan-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1577:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "qianfan-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1578:        ANTHROPIC_DEFAULT_SONNET_MODEL: "qianfan-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1579:        ANTHROPIC_DEFAULT_OPUS_MODEL: "qianfan-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1599:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1601:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1602:        ANTHROPIC_MODEL: "deepseek-v4-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1603:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "deepseek-v4-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1604:        ANTHROPIC_DEFAULT_SONNET_MODEL: "deepseek-v4-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1605:        ANTHROPIC_DEFAULT_OPUS_MODEL: "deepseek-v4-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1630:        ANTHROPIC_BASE_URL: "https://maas-api.cn-huabei-1.xf-yun.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1631:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1632:        ANTHROPIC_MODEL: "spark-x2.6",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1633:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "spark-x2.6",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1634:        ANTHROPIC_DEFAULT_SONNET_MODEL: "spark-x2.6",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1635:        ANTHROPIC_DEFAULT_OPUS_MODEL: "spark-x2.6",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1655:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1657:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1658:        ANTHROPIC_MODEL: "astron-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1659:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "astron-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1660:        ANTHROPIC_DEFAULT_SONNET_MODEL: "astron-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1661:        ANTHROPIC_DEFAULT_OPUS_MODEL: "astron-code-latest",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1680:        ANTHROPIC_BASE_URL: "https://dashscope.aliyuncs.com/apps/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1681:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1682:        ANTHROPIC_MODEL: "qwen3.8-max[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1683:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "qwen3.8-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1684:        ANTHROPIC_DEFAULT_SONNET_MODEL: "qwen3.7-plus[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1685:        ANTHROPIC_DEFAULT_OPUS_MODEL: "qwen3.8-max[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1703:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1705:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1722:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1724:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1725:        ANTHROPIC_MODEL: "qwen3.8-max[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1726:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "qwen3.8-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1727:        ANTHROPIC_DEFAULT_SONNET_MODEL: "qwen3.7-plus[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1728:        ANTHROPIC_DEFAULT_OPUS_MODEL: "qwen3.8-max[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1750:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1752:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1753:        ANTHROPIC_MODEL: "qwen3.8-max[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1754:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "qwen3.8-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1755:        ANTHROPIC_DEFAULT_SONNET_MODEL: "qwen3.7-plus[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1756:        ANTHROPIC_DEFAULT_OPUS_MODEL: "qwen3.8-max[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1771:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1773:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1774:        ANTHROPIC_MODEL: "qwen3.7-plus[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1775:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "qwen3.7-plus[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1776:        ANTHROPIC_DEFAULT_SONNET_MODEL: "qwen3.7-plus[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1777:        ANTHROPIC_DEFAULT_OPUS_MODEL: "qwen3.7-plus[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1793:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1795:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1796:        ANTHROPIC_MODEL: "qwen3.8-max[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1797:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "qwen3.8-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1798:        ANTHROPIC_DEFAULT_SONNET_MODEL: "qwen3.7-plus[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1799:        ANTHROPIC_DEFAULT_OPUS_MODEL: "qwen3.8-max[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1817:        ANTHROPIC_BASE_URL: "https://api.stepfun.com/step_plan",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1818:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1819:        ANTHROPIC_MODEL: "step-5-preview",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1820:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "step-5-preview",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1821:        ANTHROPIC_DEFAULT_SONNET_MODEL: "step-5-preview",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1822:        ANTHROPIC_DEFAULT_OPUS_MODEL: "step-5-preview",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1838:        ANTHROPIC_BASE_URL: "https://api.stepfun.ai/step_plan",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1839:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1840:        ANTHROPIC_MODEL: "step-3.5-flash-2603",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1841:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "step-3.5-flash-2603",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1842:        ANTHROPIC_DEFAULT_SONNET_MODEL: "step-3.5-flash-2603",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1843:        ANTHROPIC_DEFAULT_OPUS_MODEL: "step-3.5-flash-2603",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1856:        ANTHROPIC_BASE_URL: "https://api-inference.modelscope.cn",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1857:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1858:        ANTHROPIC_MODEL: "ZhipuAI/GLM-5.2[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1859:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "ZhipuAI/GLM-5.2[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1860:        ANTHROPIC_DEFAULT_SONNET_MODEL: "ZhipuAI/GLM-5.2[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1861:        ANTHROPIC_DEFAULT_OPUS_MODEL: "ZhipuAI/GLM-5.2[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1877:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1879:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1880:        ANTHROPIC_MODEL: "kat-coder-pro-v2.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1881:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "kat-coder-pro-v2.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1882:        ANTHROPIC_DEFAULT_SONNET_MODEL: "kat-coder-pro-v2.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1883:        ANTHROPIC_DEFAULT_OPUS_MODEL: "kat-coder-pro-v2.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1897:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1899:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1900:        ANTHROPIC_MODEL: "kat-coder-pro-v2.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1901:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "kat-coder-pro-v2.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1902:        ANTHROPIC_DEFAULT_SONNET_MODEL: "kat-coder-pro-v2.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1903:        ANTHROPIC_DEFAULT_OPUS_MODEL: "kat-coder-pro-v2.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1915:        ANTHROPIC_BASE_URL: "https://api.longcat.chat/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1916:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1917:        ANTHROPIC_MODEL: "LongCat-2.0[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1919:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "LongCat-2.0[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1920:        ANTHROPIC_DEFAULT_SONNET_MODEL: "LongCat-2.0[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1921:        ANTHROPIC_DEFAULT_OPUS_MODEL: "LongCat-2.0[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1937:        ANTHROPIC_BASE_URL: "https://api.minimax.cn/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1938:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1940:        ANTHROPIC_MODEL: "MiniMax-M3.1-Flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1941:        ANTHROPIC_DEFAULT_SONNET_MODEL: "MiniMax-M3.1-Flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1943:        ANTHROPIC_DEFAULT_OPUS_MODEL: "MiniMax-M3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1944:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "MiniMax-M3.1-Flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1963:        ANTHROPIC_BASE_URL: "https://api.minimax.io/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1964:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1966:        ANTHROPIC_MODEL: "MiniMax-M3.1-Flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1967:        ANTHROPIC_DEFAULT_SONNET_MODEL: "MiniMax-M3.1-Flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1969:        ANTHROPIC_DEFAULT_OPUS_MODEL: "MiniMax-M3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1970:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "MiniMax-M3.1-Flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1987:        ANTHROPIC_BASE_URL: "https://api.ant-ling.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1988:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1989:        ANTHROPIC_MODEL: "Ling-2.6-1T",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1990:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "Ling-2.6-1T",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1991:        ANTHROPIC_DEFAULT_SONNET_MODEL: "Ling-2.6-1T",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:1992:        ANTHROPIC_DEFAULT_OPUS_MODEL: "Ling-2.6-1T",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2002:    // 说明：该供应商使用 ANTHROPIC_API_KEY（而非 ANTHROPIC_AUTH_TOKEN）
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2003:    apiKeyField: "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2006:        ANTHROPIC_BASE_URL: "https://aihubmix.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2007:        ANTHROPIC_API_KEY: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2022:        ANTHROPIC_BASE_URL: "https://open.cherryin.net",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2023:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2024:        ANTHROPIC_MODEL: "anthropic/claude-sonnet-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2025:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "anthropic/claude-haiku-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2026:        ANTHROPIC_DEFAULT_SONNET_MODEL: "anthropic/claude-sonnet-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2027:        ANTHROPIC_DEFAULT_OPUS_MODEL: "anthropic/claude-opus-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2040:        ANTHROPIC_BASE_URL: "https://www.relaxycode.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2041:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2053:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2054:        ANTHROPIC_BASE_URL: "https://e-flowcode.cc",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2069:        ANTHROPIC_BASE_URL: "https://openrouter.ai/api",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2070:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2071:        ANTHROPIC_MODEL: "anthropic/claude-sonnet-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2072:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "anthropic/claude-haiku-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2073:        ANTHROPIC_DEFAULT_SONNET_MODEL: "anthropic/claude-sonnet-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2074:        ANTHROPIC_DEFAULT_OPUS_MODEL: "anthropic/claude-opus-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2087:        ANTHROPIC_BASE_URL: "https://api.therouter.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2088:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2089:        ANTHROPIC_API_KEY: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2090:        ANTHROPIC_MODEL: "anthropic/claude-sonnet-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2091:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "anthropic/claude-haiku-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2092:        ANTHROPIC_DEFAULT_SONNET_MODEL: "anthropic/claude-sonnet-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2093:        ANTHROPIC_DEFAULT_OPUS_MODEL: "anthropic/claude-opus-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2113:        ANTHROPIC_BASE_URL: "https://inference.baseten.co",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2114:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2115:        ANTHROPIC_MODEL: "zai-org/GLM-5.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2116:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "zai-org/GLM-5.3-Flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2117:        ANTHROPIC_DEFAULT_SONNET_MODEL: "zai-org/GLM-5.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2118:        ANTHROPIC_DEFAULT_OPUS_MODEL: "moonshotai/Kimi-K3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2131:        ANTHROPIC_BASE_URL: "https://api.novita.ai/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2132:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2133:        ANTHROPIC_MODEL: "zai-org/glm-5.3",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2134:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "zai-org/glm-5.3-flash",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2135:        ANTHROPIC_DEFAULT_SONNET_MODEL: "zai-org/glm-5.3",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2136:        ANTHROPIC_DEFAULT_OPUS_MODEL: "zai-org/glm-5.3",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2153:    // ANTHROPIC_API_KEY 置空。云端只认 Authorization: Bearer，不认单独的
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2159:        ANTHROPIC_BASE_URL: "https://ollama.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2160:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2161:        ANTHROPIC_API_KEY: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2162:        ANTHROPIC_MODEL: "glm-5.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2163:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "glm-5.3-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2164:        ANTHROPIC_DEFAULT_SONNET_MODEL: "glm-5.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2165:        ANTHROPIC_DEFAULT_OPUS_MODEL: "kimi-k3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2178:    // AUTH_TOKEN=ollama、ANTHROPIC_API_KEY 置空；默认只监听 127.0.0.1:11434
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2187:        ANTHROPIC_BASE_URL: "http://localhost:11434",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2188:        ANTHROPIC_AUTH_TOKEN: "ollama",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2189:        ANTHROPIC_API_KEY: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2190:        ANTHROPIC_MODEL: "qwen3.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2191:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "qwen3.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2192:        ANTHROPIC_DEFAULT_SONNET_MODEL: "qwen3.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2193:        ANTHROPIC_DEFAULT_OPUS_MODEL: "qwen3.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2216:        ANTHROPIC_BASE_URL: "http://localhost:1234",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2217:        ANTHROPIC_AUTH_TOKEN: "lmstudio",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2218:        ANTHROPIC_MODEL: "openai/gpt-oss-20b",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2219:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "openai/gpt-oss-20b",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2220:        ANTHROPIC_DEFAULT_SONNET_MODEL: "openai/gpt-oss-20b",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2221:        ANTHROPIC_DEFAULT_OPUS_MODEL: "openai/gpt-oss-20b",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2254:        ANTHROPIC_BASE_URL: "http://127.0.0.1:9931",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2255:        ANTHROPIC_AUTH_TOKEN: "no-key",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2256:        ANTHROPIC_MODEL: "ggml-org/Qwen3-Coder-30B-A3B-Instruct-Q8_0-GGUF",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2257:        ANTHROPIC_DEFAULT_HAIKU_MODEL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2259:        ANTHROPIC_DEFAULT_SONNET_MODEL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2261:        ANTHROPIC_DEFAULT_OPUS_MODEL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2292:        ANTHROPIC_BASE_URL: "http://localhost:8000",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2293:        ANTHROPIC_AUTH_TOKEN: "dummy",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2294:        ANTHROPIC_MODEL: "Qwen/Qwen3.6-27B",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2295:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "Qwen/Qwen3.6-27B",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2296:        ANTHROPIC_DEFAULT_SONNET_MODEL: "Qwen/Qwen3.6-27B",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2297:        ANTHROPIC_DEFAULT_OPUS_MODEL: "Qwen/Qwen3.6-27B",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2312:    // Authorization: Bearer，Key 填 AUTH_TOKEN 而非 ANTHROPIC_API_KEY
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2318:        ANTHROPIC_BASE_URL: "https://api.meta.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2319:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2320:        ANTHROPIC_MODEL: "muse-wonder-1.0[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2321:        ANTHROPIC_DEFAULT_OPUS_MODEL: "muse-wonder-1.0[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2322:        ANTHROPIC_DEFAULT_SONNET_MODEL: "muse-spark-1.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2323:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "muse-spark-1.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2343:    // 收，默认的 AUTH_TOKEN 即可。档位与 ANTHROPIC_MODEL 照抄官方表：opus
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2351:        ANTHROPIC_BASE_URL: "https://api.deepinfra.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2352:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2353:        ANTHROPIC_MODEL: "deepseek-ai/DeepSeek-V4.1-Flash-1017[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2354:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "inclusionAI/Ling-3.0-flash",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2355:        ANTHROPIC_DEFAULT_SONNET_MODEL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2357:        ANTHROPIC_DEFAULT_OPUS_MODEL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2373:    // ANTHROPIC_API_KEY 置空。模型 ID 带 anthropic/ 前缀，档位取平台目录同日
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2380:        ANTHROPIC_BASE_URL: "https://ai-gateway.vercel.sh/claude-code",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2381:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2382:        ANTHROPIC_API_KEY: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2383:        ANTHROPIC_MODEL: "anthropic/claude-sonnet-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2384:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "anthropic/claude-haiku-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2385:        ANTHROPIC_DEFAULT_SONNET_MODEL: "anthropic/claude-sonnet-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2386:        ANTHROPIC_DEFAULT_OPUS_MODEL: "anthropic/claude-opus-5.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2408:        ANTHROPIC_BASE_URL: "https://api.tokenfactory.nebius.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2409:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2410:        ANTHROPIC_MODEL: "zai-org/GLM-5.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2411:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "zai-org/GLM-5.3-Flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2412:        ANTHROPIC_DEFAULT_SONNET_MODEL: "zai-org/GLM-5.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2413:        ANTHROPIC_DEFAULT_OPUS_MODEL: "zai-org/GLM-5.3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2436:        ANTHROPIC_BASE_URL: "https://api.cline.bot/api/v1",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2437:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2438:        ANTHROPIC_MODEL: "cline-pass/kimi-k3.1-pro[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2439:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "cline-pass/glm-5.3-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2440:        ANTHROPIC_DEFAULT_SONNET_MODEL: "cline-pass/kimi-k3.1-pro[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2441:        ANTHROPIC_DEFAULT_OPUS_MODEL: "cline-pass/kimi-k3.1-pro[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2463:        ANTHROPIC_BASE_URL: "https://api.groq.com/openai/v1",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2464:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2465:        ANTHROPIC_MODEL: "openai/gpt-oss-120b",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2466:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "openai/gpt-oss-20b",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2467:        ANTHROPIC_DEFAULT_SONNET_MODEL: "openai/gpt-oss-120b",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2468:        ANTHROPIC_DEFAULT_OPUS_MODEL: "openai/gpt-oss-120b",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2499:        ANTHROPIC_BASE_URL: "https://api.sambanova.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2500:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2501:        ANTHROPIC_MODEL: "MiniMax-M3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2502:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "MiniMax-M3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2503:        ANTHROPIC_DEFAULT_SONNET_MODEL: "MiniMax-M3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2504:        ANTHROPIC_DEFAULT_OPUS_MODEL: "MiniMax-M3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2531:        ANTHROPIC_BASE_URL: "https://inference.do-ai.run",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2532:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2559:        ANTHROPIC_BASE_URL: "https://router.huggingface.co",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2560:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2561:        ANTHROPIC_MODEL: "zai-org/GLM-5.3:baseten[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2562:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "zai-org/GLM-5.3-Flash:baseten[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2563:        ANTHROPIC_DEFAULT_SONNET_MODEL: "zai-org/GLM-5.3:baseten[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2564:        ANTHROPIC_DEFAULT_OPUS_MODEL: "zai-org/GLM-5.3:baseten[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2584:    // Key 填 ANTHROPIC_API_KEY；Hermes 有用户报 x-api-key 401、Bearer 可用
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2587:    // Entra，不收。走 ANTHROPIC_BASE_URL 时 Claude Code 当普通网关，而
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2593:    apiKeyField: "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2596:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2598:        ANTHROPIC_API_KEY: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2599:        ANTHROPIC_MODEL: "claude-opus-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2600:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "claude-haiku-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2601:        ANTHROPIC_DEFAULT_SONNET_MODEL: "claude-sonnet-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2602:        ANTHROPIC_DEFAULT_OPUS_MODEL: "claude-opus-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2625:    // Bearer 鉴权；文档说 Key 放 ANTHROPIC_API_KEY 可能触发 "Not logged in"，
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2638:        ANTHROPIC_BASE_URL: "https://api.fireworks.ai/inference",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2639:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2640:        ANTHROPIC_MODEL: "accounts/fireworks/models/glm-5p3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2641:        ANTHROPIC_DEFAULT_HAIKU_MODEL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2643:        ANTHROPIC_DEFAULT_SONNET_MODEL: "accounts/fireworks/models/glm-5p3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2644:        ANTHROPIC_DEFAULT_OPUS_MODEL: "accounts/fireworks/models/kimi-k3[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2669:        ANTHROPIC_BASE_URL: "https://api.mistral.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2670:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2671:        ANTHROPIC_MODEL: "mistral-medium-3-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2672:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "mistral-small-2603",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2673:        ANTHROPIC_DEFAULT_SONNET_MODEL: "mistral-medium-3-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2674:        ANTHROPIC_DEFAULT_OPUS_MODEL: "mistral-medium-3-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2699:    // 2026-10-14 核对）。该页写法是 ANTHROPIC_API_KEY 填网关 token 再加
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2710:    // 同日）。走 ANTHROPIC_BASE_URL 时 Claude Code 当普通网关，而 cloud_provider
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2714:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2716:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2717:        ANTHROPIC_MODEL: "claude-sonnet-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2718:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "claude-haiku-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2719:        ANTHROPIC_DEFAULT_SONNET_MODEL: "claude-sonnet-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2720:        ANTHROPIC_DEFAULT_OPUS_MODEL: "claude-opus-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2745:        ANTHROPIC_BASE_URL: "https://api.githubcopilot.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2746:        ANTHROPIC_MODEL: "claude-sonnet-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2747:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "claude-haiku-4.5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2748:        ANTHROPIC_DEFAULT_SONNET_MODEL: "claude-sonnet-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2749:        ANTHROPIC_DEFAULT_OPUS_MODEL: "claude-sonnet-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2766:        ANTHROPIC_BASE_URL: "https://chatgpt.com/backend-api/codex",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2767:        ANTHROPIC_MODEL: "gpt-5.6-sol",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2768:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "gpt-5.6-luna",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2769:        ANTHROPIC_DEFAULT_SONNET_MODEL: "gpt-5.6-sol",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2770:        ANTHROPIC_DEFAULT_OPUS_MODEL: "gpt-5.6-sol",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2797:        ANTHROPIC_BASE_URL: "https://api.x.ai/v1",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2798:        ANTHROPIC_MODEL: "grok-4.7",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2799:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "grok-4.7",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2800:        ANTHROPIC_DEFAULT_SONNET_MODEL: "grok-4.7",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2801:        ANTHROPIC_DEFAULT_OPUS_MODEL: "grok-4.7",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2822:        ANTHROPIC_BASE_URL: "https://api.openai.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2823:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2824:        ANTHROPIC_MODEL: "gpt-6.1-sol",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2825:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "gpt-6-luna",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2826:        ANTHROPIC_DEFAULT_SONNET_MODEL: "gpt-6.1-sol",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2827:        ANTHROPIC_DEFAULT_OPUS_MODEL: "gpt-6.1-sol",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2846:        ANTHROPIC_BASE_URL: "https://integrate.api.nvidia.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2847:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2848:        ANTHROPIC_MODEL: "moonshotai/kimi-k2.6",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2849:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "moonshotai/kimi-k2.6",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2850:        ANTHROPIC_DEFAULT_SONNET_MODEL: "moonshotai/kimi-k2.6",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2851:        ANTHROPIC_DEFAULT_OPUS_MODEL: "moonshotai/kimi-k2.6",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2865:        ANTHROPIC_BASE_URL: "https://cc-api.pipellm.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2866:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2867:        ANTHROPIC_MODEL: "claude-opus-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2868:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "claude-haiku-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2869:        ANTHROPIC_DEFAULT_SONNET_MODEL: "claude-sonnet-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2870:        ANTHROPIC_DEFAULT_OPUS_MODEL: "claude-opus-5-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2884:        ANTHROPIC_BASE_URL: "https://api.xiaomimimo.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2885:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2886:        ANTHROPIC_MODEL: "mimo-v2.6-pro[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2887:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "mimo-v2.6-pro[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2888:        ANTHROPIC_DEFAULT_SONNET_MODEL: "mimo-v2.6-pro[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2889:        ANTHROPIC_DEFAULT_OPUS_MODEL: "mimo-v2.6-pro[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2904:        ANTHROPIC_BASE_URL: "https://token-plan-cn.xiaomimimo.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2905:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2906:        ANTHROPIC_MODEL: "mimo-v2.6-pro[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2907:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "mimo-v2.6-pro[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2908:        ANTHROPIC_DEFAULT_SONNET_MODEL: "mimo-v2.6-pro[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2909:        ANTHROPIC_DEFAULT_OPUS_MODEL: "mimo-v2.6-pro[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2923:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2928:        ANTHROPIC_MODEL: "global.anthropic.claude-opus-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2929:        ANTHROPIC_DEFAULT_HAIKU_MODEL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2931:        ANTHROPIC_DEFAULT_SONNET_MODEL: "global.anthropic.claude-sonnet-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2932:        ANTHROPIC_DEFAULT_OPUS_MODEL: "global.anthropic.claude-opus-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2964:        ANTHROPIC_BASE_URL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2969:        ANTHROPIC_MODEL: "global.anthropic.claude-opus-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2970:        ANTHROPIC_DEFAULT_HAIKU_MODEL:
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2972:        ANTHROPIC_DEFAULT_SONNET_MODEL: "global.anthropic.claude-sonnet-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2973:        ANTHROPIC_DEFAULT_OPUS_MODEL: "global.anthropic.claude-opus-5",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2994:        ANTHROPIC_BASE_URL: "https://api.jiekou.ai/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2995:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2996:        ANTHROPIC_MODEL: "claude-fable-5-1",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2997:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "claude-fable-5-1",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2998:        ANTHROPIC_DEFAULT_SONNET_MODEL: "claude-fable-5-1",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:2999:        ANTHROPIC_DEFAULT_OPUS_MODEL: "claude-fable-5-1",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3016:        ANTHROPIC_BASE_URL: "https://api.aicodewith.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3017:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3031:        ANTHROPIC_BASE_URL: "https://api.commandcode.ai/provider",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3032:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3033:        ANTHROPIC_MODEL: "deepseek/deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3034:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "deepseek/deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3035:        ANTHROPIC_DEFAULT_SONNET_MODEL: "deepseek/deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3036:        ANTHROPIC_DEFAULT_OPUS_MODEL: "deepseek/deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3052:        ANTHROPIC_BASE_URL: "https://moark.com/anthropic",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3053:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3054:        ANTHROPIC_MODEL: "deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3055:        ANTHROPIC_DEFAULT_HAIKU_MODEL: "deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3056:        ANTHROPIC_DEFAULT_SONNET_MODEL: "deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3057:        ANTHROPIC_DEFAULT_OPUS_MODEL: "deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3072:        ANTHROPIC_BASE_URL: "https://ai.soruxgpt.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3073:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3093:        ANTHROPIC_BASE_URL: "https://app.soruxgpt.com/api/cc",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3094:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3111:        ANTHROPIC_BASE_URL: "https://api.ikuncode.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3112:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3125:        ANTHROPIC_BASE_URL: "https://www.runtoken.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3126:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3139:        ANTHROPIC_BASE_URL: "https://botcf.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3140:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3153:        ANTHROPIC_BASE_URL: "https://app.yylx.io",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3154:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3171:        ANTHROPIC_BASE_URL: "https://tokenflux.com",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3172:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3185:        ANTHROPIC_BASE_URL: "https://nekoapi.ai",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3186:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3198:        ANTHROPIC_BASE_URL: "https://api.aicoming.top",
+/tmp/cc-switch-upstream-20261101/src/config/claudeProviderPresets.ts:3199:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/tests/hooks/useModelState.test.tsx:14:        ANTHROPIC_MODEL: "fallback-model",
+/tmp/cc-switch-upstream-20261101/tests/hooks/useModelState.test.tsx:16:        ANTHROPIC_DEFAULT_SONNET_MODEL: "deepseek-v4-pro",
+/tmp/cc-switch-upstream-20261101/tests/hooks/useModelState.test.tsx:17:        ANTHROPIC_DEFAULT_SONNET_MODEL_NAME: "DeepSeek V4 Pro",
+/tmp/cc-switch-upstream-20261101/tests/hooks/useModelState.test.tsx:18:        ANTHROPIC_DEFAULT_OPUS_MODEL: "kimi-k2",
+/tmp/cc-switch-upstream-20261101/tests/hooks/useModelState.test.tsx:19:        ANTHROPIC_DEFAULT_OPUS_MODEL_NAME: "Kimi K2",
+/tmp/cc-switch-upstream-20261101/tests/hooks/useModelState.test.tsx:44:        ANTHROPIC_DEFAULT_SONNET_MODEL: "deepseek-v4-pro",
+/tmp/cc-switch-upstream-20261101/tests/hooks/useModelState.test.tsx:60:        "ANTHROPIC_DEFAULT_SONNET_MODEL_NAME",
+/tmp/cc-switch-upstream-20261101/tests/hooks/useModelState.test.tsx:66:    expect(env.ANTHROPIC_DEFAULT_SONNET_MODEL).toBe("deepseek-v4-pro");
+/tmp/cc-switch-upstream-20261101/tests/hooks/useModelState.test.tsx:67:    expect(env.ANTHROPIC_DEFAULT_SONNET_MODEL_NAME).toBe("DeepSeek V4 Pro");
+/tmp/cc-switch-upstream-20261101/tests/hooks/useModelState.test.tsx:71:        "ANTHROPIC_DEFAULT_SONNET_MODEL_NAME",
+/tmp/cc-switch-upstream-20261101/tests/hooks/useModelState.test.tsx:77:    expect(env.ANTHROPIC_DEFAULT_SONNET_MODEL).toBe("deepseek-v4-pro");
+/tmp/cc-switch-upstream-20261101/tests/hooks/useModelState.test.tsx:78:    expect(env.ANTHROPIC_DEFAULT_SONNET_MODEL_NAME).toBeUndefined();
+/tmp/cc-switch-upstream-20261101/tests/hooks/useModelState.test.tsx:84:        ANTHROPIC_DEFAULT_SONNET_MODEL: "deepseek-v4-pro[1M]",
+/tmp/cc-switch-upstream-20261101/tests/hooks/useModelState.test.tsx:102:        ANTHROPIC_MODEL: "fallback-model",
+/tmp/cc-switch-upstream-20261101/tests/hooks/useModelState.test.tsx:124:    expect(env.ANTHROPIC_MODEL).toBe("fallback-model");
+/tmp/cc-switch-upstream-20261101/tests/config/xaiOauthProviderPresets.test.ts:23:      ANTHROPIC_BASE_URL: "https://api.x.ai/v1",
+/tmp/cc-switch-upstream-20261101/tests/config/xaiOauthProviderPresets.test.ts:24:      ANTHROPIC_MODEL: "grok-4.7",
+/tmp/cc-switch-upstream-20261101/tests/config/xaiOauthProviderPresets.test.ts:25:      ANTHROPIC_DEFAULT_HAIKU_MODEL: "grok-4.7",
+/tmp/cc-switch-upstream-20261101/tests/config/xaiOauthProviderPresets.test.ts:26:      ANTHROPIC_DEFAULT_SONNET_MODEL: "grok-4.7",
+/tmp/cc-switch-upstream-20261101/tests/config/xaiOauthProviderPresets.test.ts:27:      ANTHROPIC_DEFAULT_OPUS_MODEL: "grok-4.7",
+/tmp/cc-switch-upstream-20261101/tests/config/xaiOauthProviderPresets.test.ts:30:      "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/tests/config/xaiOauthProviderPresets.test.ts:33:      "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/tests/config/tokenPlanProviderPresets.test.ts:203:        ANTHROPIC_BASE_URL: product.anthropicBaseUrl,
+/tmp/cc-switch-upstream-20261101/tests/config/tokenPlanProviderPresets.test.ts:204:        ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/tests/config/tokenPlanProviderPresets.test.ts:205:        ANTHROPIC_MODEL: product.model,
+/tmp/cc-switch-upstream-20261101/tests/config/tokenPlanProviderPresets.test.ts:206:        ANTHROPIC_DEFAULT_HAIKU_MODEL: product.model,
+/tmp/cc-switch-upstream-20261101/tests/config/tokenPlanProviderPresets.test.ts:207:        ANTHROPIC_DEFAULT_SONNET_MODEL: product.model,
+/tmp/cc-switch-upstream-20261101/tests/config/tokenPlanProviderPresets.test.ts:208:        ANTHROPIC_DEFAULT_OPUS_MODEL: product.model,
+/tmp/cc-switch-upstream-20261101/tests/config/therouterProviderPresets.test.ts:17:    expect(env.ANTHROPIC_BASE_URL).toBe("https://api.therouter.ai");
+/tmp/cc-switch-upstream-20261101/tests/config/therouterProviderPresets.test.ts:18:    expect(env.ANTHROPIC_AUTH_TOKEN).toBe("");
+/tmp/cc-switch-upstream-20261101/tests/config/therouterProviderPresets.test.ts:19:    expect(env.ANTHROPIC_API_KEY).toBe("");
+/tmp/cc-switch-upstream-20261101/tests/config/therouterProviderPresets.test.ts:20:    expect(env.ANTHROPIC_MODEL).toBe("anthropic/claude-sonnet-5-5");
+/tmp/cc-switch-upstream-20261101/tests/config/therouterProviderPresets.test.ts:21:    expect(env.ANTHROPIC_DEFAULT_HAIKU_MODEL).toBe(
+/tmp/cc-switch-upstream-20261101/tests/config/therouterProviderPresets.test.ts:24:    expect(env.ANTHROPIC_DEFAULT_SONNET_MODEL).toBe(
+/tmp/cc-switch-upstream-20261101/tests/config/therouterProviderPresets.test.ts:27:    expect(env.ANTHROPIC_DEFAULT_OPUS_MODEL).toBe("anthropic/claude-opus-5-5");
+/tmp/cc-switch-upstream-20261101/src/types.ts:309:export type ClaudeApiKeyField = "ANTHROPIC_AUTH_TOKEN" | "ANTHROPIC_API_KEY";
+/tmp/cc-switch-upstream-20261101/tests/config/subrouterProviderPresets.test.ts:27:    expect(env.ANTHROPIC_BASE_URL).toBe("https://subrouter.ai");
+/tmp/cc-switch-upstream-20261101/tests/config/subrouterProviderPresets.test.ts:28:    expect(env.ANTHROPIC_AUTH_TOKEN).toBe("");
+/tmp/cc-switch-upstream-20261101/tests/config/qianfanTokenPlanPresets.test.ts:33:    expect(env.ANTHROPIC_BASE_URL).toBe(ANTHROPIC_BASE);
+/tmp/cc-switch-upstream-20261101/tests/config/qianfanTokenPlanPresets.test.ts:38:      "ANTHROPIC_MODEL",
+/tmp/cc-switch-upstream-20261101/tests/config/qianfanTokenPlanPresets.test.ts:39:      "ANTHROPIC_DEFAULT_HAIKU_MODEL",
+/tmp/cc-switch-upstream-20261101/tests/config/qianfanTokenPlanPresets.test.ts:40:      "ANTHROPIC_DEFAULT_SONNET_MODEL",
+/tmp/cc-switch-upstream-20261101/tests/config/qianfanTokenPlanPresets.test.ts:41:      "ANTHROPIC_DEFAULT_OPUS_MODEL",
+/tmp/cc-switch-upstream-20261101/tests/config/commandCodeUsage.test.ts:22:        env: { ANTHROPIC_BASE_URL: CLAUDE_BASE_URL },
+/tmp/cc-switch-upstream-20261101/tests/config/moarkProviderPresets.test.ts:27:    expect(env.ANTHROPIC_BASE_URL).toBe("https://moark.com/anthropic");
+/tmp/cc-switch-upstream-20261101/tests/config/moarkProviderPresets.test.ts:28:    expect(env.ANTHROPIC_AUTH_TOKEN).toBe("");
+/tmp/cc-switch-upstream-20261101/tests/config/moarkProviderPresets.test.ts:30:    expect(env.ANTHROPIC_MODEL).toBe(`${DEFAULT_MODEL}[1M]`);
+/tmp/cc-switch-upstream-20261101/tests/config/moarkProviderPresets.test.ts:31:    expect(env.ANTHROPIC_DEFAULT_HAIKU_MODEL).toBe(`${DEFAULT_MODEL}[1M]`);
+/tmp/cc-switch-upstream-20261101/tests/config/moarkProviderPresets.test.ts:32:    expect(env.ANTHROPIC_DEFAULT_SONNET_MODEL).toBe(`${DEFAULT_MODEL}[1M]`);
+/tmp/cc-switch-upstream-20261101/tests/config/moarkProviderPresets.test.ts:33:    expect(env.ANTHROPIC_DEFAULT_OPUS_MODEL).toBe(`${DEFAULT_MODEL}[1M]`);
+/tmp/cc-switch-upstream-20261101/tests/config/claudePresetKeyFields.test.ts:56:      expect(keys).toContain("ANTHROPIC_BASE_URL");
+/tmp/cc-switch-upstream-20261101/tests/config/claudePresetKeyFields.test.ts:77:    expect(keys).toContain("ANTHROPIC_BASE_URL");
+/tmp/cc-switch-upstream-20261101/tests/config/claudePresetKeyFields.test.ts:80:        ["ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_API_KEY"].includes(key),
+/tmp/cc-switch-upstream-20261101/tests/config/commandCodeProviderPresets.test.ts:72:      ANTHROPIC_BASE_URL: CLAUDE_BASE_URL,
+/tmp/cc-switch-upstream-20261101/tests/config/commandCodeProviderPresets.test.ts:73:      ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/tests/config/commandCodeProviderPresets.test.ts:74:      ANTHROPIC_MODEL: "deepseek/deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/tests/config/commandCodeProviderPresets.test.ts:75:      ANTHROPIC_DEFAULT_HAIKU_MODEL: "deepseek/deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/tests/config/commandCodeProviderPresets.test.ts:76:      ANTHROPIC_DEFAULT_SONNET_MODEL: "deepseek/deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/tests/config/commandCodeProviderPresets.test.ts:77:      ANTHROPIC_DEFAULT_OPUS_MODEL: "deepseek/deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/tests/config/longcatProviderPresets.test.ts:35:      ANTHROPIC_MODEL: `${LONGCAT_MODEL}[1M]`,
+/tmp/cc-switch-upstream-20261101/tests/config/longcatProviderPresets.test.ts:37:      ANTHROPIC_DEFAULT_HAIKU_MODEL: `${LONGCAT_MODEL}[1M]`,
+/tmp/cc-switch-upstream-20261101/tests/config/longcatProviderPresets.test.ts:38:      ANTHROPIC_DEFAULT_SONNET_MODEL: `${LONGCAT_MODEL}[1M]`,
+/tmp/cc-switch-upstream-20261101/tests/config/longcatProviderPresets.test.ts:39:      ANTHROPIC_DEFAULT_OPUS_MODEL: `${LONGCAT_MODEL}[1M]`,
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:21:      ANTHROPIC_MODEL: "kimi-for-coding",
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:22:      ANTHROPIC_DEFAULT_HAIKU_MODEL: "kimi-for-coding",
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:23:      ANTHROPIC_DEFAULT_SONNET_MODEL: "kimi-for-coding",
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:24:      ANTHROPIC_DEFAULT_OPUS_MODEL: "kimi-for-coding",
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:65:      ANTHROPIC_BASE_URL: "https://opencode.ai/zen/go",
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:66:      ANTHROPIC_API_KEY: "",
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:67:      ANTHROPIC_MODEL: "deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:68:      ANTHROPIC_DEFAULT_HAIKU_MODEL: "deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:69:      ANTHROPIC_DEFAULT_SONNET_MODEL: "deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:70:      ANTHROPIC_DEFAULT_OPUS_MODEL: "deepseek-v4.1-flash[1M]",
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:73:    expect(env).not.toHaveProperty("ANTHROPIC_AUTH_TOKEN");
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:76:    expect(openCodeGo!.apiKeyField).toBe("ANTHROPIC_API_KEY");
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:103:    expect(env.ANTHROPIC_BASE_URL).toBe("https://opencode.ai/zen");
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:105:    expect(env).not.toHaveProperty("ANTHROPIC_AUTH_TOKEN");
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:106:    expect(openCodeZen!.apiKeyField).toBe("ANTHROPIC_API_KEY");
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:110:      "ANTHROPIC_MODEL",
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:111:      "ANTHROPIC_DEFAULT_HAIKU_MODEL",
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:112:      "ANTHROPIC_DEFAULT_SONNET_MODEL",
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:113:      "ANTHROPIC_DEFAULT_OPUS_MODEL",
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:149:    expect(env.ANTHROPIC_BASE_URL).toContain("bedrock-runtime");
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:150:    expect(env.ANTHROPIC_BASE_URL).toContain("${AWS_REGION}");
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:159:    expect(env.ANTHROPIC_MODEL).toContain("anthropic.claude");
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:204:    expect(env.ANTHROPIC_BASE_URL).toBe(
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:212:    expect(foundry!.apiKeyField).toBe("ANTHROPIC_API_KEY");
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:213:    expect(env).toHaveProperty("ANTHROPIC_API_KEY", "");
+/tmp/cc-switch-upstream-20261101/tests/config/claudeProviderPresets.test.ts:214:    expect(env).not.toHaveProperty("ANTHROPIC_AUTH_TOKEN");
+/tmp/cc-switch-upstream-20261101/src/components/UsageScriptModal.tsx:209:    const baseUrl = config?.env?.ANTHROPIC_BASE_URL;
+/tmp/cc-switch-upstream-20261101/src/components/UsageScriptModal.tsx:281:          // Claude / Claude Desktop: { env: { ANTHROPIC_AUTH_TOKEN | ANTHROPIC_API_KEY, ANTHROPIC_BASE_URL } }
+/tmp/cc-switch-upstream-20261101/src/components/UsageScriptModal.tsx:286:              env.ANTHROPIC_AUTH_TOKEN ||
+/tmp/cc-switch-upstream-20261101/src/components/UsageScriptModal.tsx:287:              env.ANTHROPIC_API_KEY ||
+/tmp/cc-switch-upstream-20261101/src/components/UsageScriptModal.tsx:290:            baseUrl: env.ANTHROPIC_BASE_URL,
+/tmp/cc-switch-upstream-20261101/src/components/universal/UniversalProviderFormModal.tsx:138:        ANTHROPIC_BASE_URL: baseUrl,
+/tmp/cc-switch-upstream-20261101/src/components/universal/UniversalProviderFormModal.tsx:139:        ANTHROPIC_AUTH_TOKEN: apiKey,
+/tmp/cc-switch-upstream-20261101/src/components/universal/UniversalProviderFormModal.tsx:140:        ANTHROPIC_MODEL: model,
+/tmp/cc-switch-upstream-20261101/src/components/universal/UniversalProviderFormModal.tsx:141:        ANTHROPIC_DEFAULT_HAIKU_MODEL: haiku,
+/tmp/cc-switch-upstream-20261101/src/components/universal/UniversalProviderFormModal.tsx:142:        ANTHROPIC_DEFAULT_SONNET_MODEL: sonnet,
+/tmp/cc-switch-upstream-20261101/src/components/universal/UniversalProviderFormModal.tsx:143:        ANTHROPIC_DEFAULT_OPUS_MODEL: opus,
+/tmp/cc-switch-upstream-20261101/src/components/providers/AddProviderDialog.tsx:384:          if (env?.ANTHROPIC_BASE_URL) {
+/tmp/cc-switch-upstream-20261101/src/components/providers/AddProviderDialog.tsx:385:            addUrl(env.ANTHROPIC_BASE_URL);
+/tmp/cc-switch-upstream-20261101/src/components/providers/AddProviderDialog.tsx:389:          if (env?.ANTHROPIC_BASE_URL) {
+/tmp/cc-switch-upstream-20261101/src/components/providers/AddProviderDialog.tsx:390:            addUrl(env.ANTHROPIC_BASE_URL);
+/tmp/cc-switch-upstream-20261101/src/components/providers/OpenTerminalDialog.tsx:180:    filled("ANTHROPIC_BASE_URL") &&
+/tmp/cc-switch-upstream-20261101/src/components/providers/OpenTerminalDialog.tsx:181:    (filled("ANTHROPIC_AUTH_TOKEN") || filled("ANTHROPIC_API_KEY"))
+/tmp/cc-switch-upstream-20261101/src/components/providers/ProviderCard.tsx:133:    const baseUrl = config?.env?.ANTHROPIC_BASE_URL;
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeStackModelsField.tsx:65:/** 模型映射里的字段：`ANTHROPIC_MODEL` 和各档，按后端 `mode::stack::mapped_models` 的顺序。 */
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeStackModelsField.tsx:67:  ["ANTHROPIC_MODEL", null],
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeStackModelsField.tsx:68:  ["ANTHROPIC_DEFAULT_OPUS_MODEL", "ANTHROPIC_DEFAULT_OPUS_MODEL_NAME"],
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeStackModelsField.tsx:69:  ["ANTHROPIC_DEFAULT_SONNET_MODEL", "ANTHROPIC_DEFAULT_SONNET_MODEL_NAME"],
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeStackModelsField.tsx:70:  ["ANTHROPIC_DEFAULT_HAIKU_MODEL", "ANTHROPIC_DEFAULT_HAIKU_MODEL_NAME"],
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeStackModelsField.tsx:153:                  "这些模型会出现在 Claude Code 的 /model 里，选中后请求直达这家。第一行是默认模型，也会写成这张卡的 ANTHROPIC_MODEL。",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/CommonConfigEditor.tsx:240:    "ANTHROPIC_BASE_URL": "https://your-api-endpoint.com",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/CommonConfigEditor.tsx:241:    "ANTHROPIC_AUTH_TOKEN": "your-api-key-here"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:163:  // Auth Field (ANTHROPIC_AUTH_TOKEN or ANTHROPIC_API_KEY)
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:275:    apiKeyField !== "ANTHROPIC_AUTH_TOKEN" ||
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:342:      return env?.ANTHROPIC_BASE_URL === baseUrl;
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:641:      modelField: "ANTHROPIC_DEFAULT_SONNET_MODEL",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:642:      displayNameField: "ANTHROPIC_DEFAULT_SONNET_MODEL_NAME",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:650:      modelField: "ANTHROPIC_DEFAULT_OPUS_MODEL",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:651:      displayNameField: "ANTHROPIC_DEFAULT_OPUS_MODEL_NAME",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:668:      modelField: "ANTHROPIC_DEFAULT_HAIKU_MODEL",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:669:      displayNameField: "ANTHROPIC_DEFAULT_HAIKU_MODEL_NAME",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:948:          <SelectItem value="ANTHROPIC_AUTH_TOKEN">
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:950:              defaultValue: "ANTHROPIC_AUTH_TOKEN（默认）",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:953:          <SelectItem value="ANTHROPIC_API_KEY">
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:955:              defaultValue: "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:1304:                          "写进 ANTHROPIC_MODEL，是 Claude Code 启动时用的主模型。后台任务另用 Haiku 那一档。",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:1316:                  "ANTHROPIC_MODEL",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:1320:                      "ANTHROPIC_MODEL",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeFormFields.tsx:1331:                        "ANTHROPIC_MODEL",
+/tmp/cc-switch-upstream-20261101/tests/components/CommonConfigEditor.test.tsx:73:      JSON.stringify({ env: { ANTHROPIC_BASE_URL: "https://a.example" } }),
+/tmp/cc-switch-upstream-20261101/tests/components/CommonConfigEditor.test.tsx:84:        ANTHROPIC_BASE_URL: "https://a.example",
+/tmp/cc-switch-upstream-20261101/tests/components/CommonConfigEditor.test.tsx:119:      JSON.stringify({ env: { ANTHROPIC_BASE_URL: "https://gw.example" } }),
+/tmp/cc-switch-upstream-20261101/tests/components/CommonConfigEditor.test.tsx:126:        ANTHROPIC_BASE_URL: "https://gw.example",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/CodexFormFields.tsx:1487:          <SelectItem value="ANTHROPIC_AUTH_TOKEN">
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/CodexFormFields.tsx:1489:              defaultValue: "ANTHROPIC_AUTH_TOKEN（Authorization）",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/CodexFormFields.tsx:1492:          <SelectItem value="ANTHROPIC_API_KEY">
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/CodexFormFields.tsx:1494:              defaultValue: "ANTHROPIC_API_KEY（x-api-key）",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/zh.json:1755:    "authFieldAuthToken": "ANTHROPIC_AUTH_TOKEN（默认）",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/zh.json:1756:    "authFieldApiKey": "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/zh.json:1770:    "stackModelDefaultHelp": "这些模型会出现在 Claude Code 的 /model 里，选中后请求直达这家。第一行是默认模型，也会写成这张卡的 ANTHROPIC_MODEL。",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/zh.json:1790:    "fallbackModelHelpDirect": "写进 ANTHROPIC_MODEL，是 Claude Code 启动时用的主模型。后台任务另用 Haiku 那一档。",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/zh.json:2022:    "anthropicAuthFieldAuthToken": "ANTHROPIC_AUTH_TOKEN（Authorization）",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/zh.json:2023:    "anthropicAuthFieldApiKey": "ANTHROPIC_API_KEY（x-api-key）",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:85:type ApiKeyField = "ANTHROPIC_AUTH_TOKEN" | "ANTHROPIC_API_KEY";
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:276:    envString(initialData?.settingsConfig, "ANTHROPIC_BASE_URL"),
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:279:    envString(initialData?.settingsConfig, "ANTHROPIC_AUTH_TOKEN") ||
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:280:      envString(initialData?.settingsConfig, "ANTHROPIC_API_KEY"),
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:283:    envString(initialData?.settingsConfig, "ANTHROPIC_API_KEY")
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:284:      ? "ANTHROPIC_API_KEY"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:285:      : "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:317:    // effect 用默认路由回填（默认 1M 声明、ANTHROPIC_MODEL 预填），避免过早
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:337:        envString(initialData?.settingsConfig, "ANTHROPIC_MODEL"),
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:450:    setApiKeyField(preset.apiKeyField ?? "ANTHROPIC_AUTH_TOKEN");
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:499:      setApiKeyField("ANTHROPIC_AUTH_TOKEN");
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:535:        // 默认路由（默认 1M 声明、ANTHROPIC_MODEL 预填）异步加载完成前，若当前
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:869:    delete env.ANTHROPIC_AUTH_TOKEN;
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:870:    delete env.ANTHROPIC_API_KEY;
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:874:          ANTHROPIC_BASE_URL: baseUrl.trim().replace(/\/+$/, ""),
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ClaudeDesktopProviderForm.tsx:878:          ANTHROPIC_BASE_URL: baseUrl.trim().replace(/\/+$/, ""),
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useSpeedTestEndpoints.ts:66:        env?: { ANTHROPIC_BASE_URL?: string; GOOGLE_GEMINI_BASE_URL?: string };
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useSpeedTestEndpoints.ts:69:        configEnv.env?.ANTHROPIC_BASE_URL,
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useSpeedTestEndpoints.ts:88:            ANTHROPIC_BASE_URL?: string;
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useSpeedTestEndpoints.ts:93:          presetEnv?.env?.ANTHROPIC_BASE_URL,
+/tmp/cc-switch-upstream-20261101/tests/components/CodexFormFields.test.tsx:66:    anthropicAuthField: "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/tests/components/CodexFormFields.subagent.test.tsx:43:    anthropicAuthField: "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:15:  | "ANTHROPIC_MODEL"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:16:  | "ANTHROPIC_DEFAULT_HAIKU_MODEL"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:17:  | "ANTHROPIC_DEFAULT_HAIKU_MODEL_NAME"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:18:  | "ANTHROPIC_DEFAULT_SONNET_MODEL"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:19:  | "ANTHROPIC_DEFAULT_SONNET_MODEL_NAME"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:20:  | "ANTHROPIC_DEFAULT_OPUS_MODEL"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:21:  | "ANTHROPIC_DEFAULT_OPUS_MODEL_NAME"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:52:      typeof env.ANTHROPIC_MODEL === "string" ? env.ANTHROPIC_MODEL : "";
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:58:      typeof env.ANTHROPIC_DEFAULT_HAIKU_MODEL === "string"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:59:        ? env.ANTHROPIC_DEFAULT_HAIKU_MODEL
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:62:      typeof env.ANTHROPIC_DEFAULT_HAIKU_MODEL_NAME === "string"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:63:        ? env.ANTHROPIC_DEFAULT_HAIKU_MODEL_NAME
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:66:      typeof env.ANTHROPIC_DEFAULT_SONNET_MODEL === "string"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:67:        ? env.ANTHROPIC_DEFAULT_SONNET_MODEL
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:70:      typeof env.ANTHROPIC_DEFAULT_SONNET_MODEL_NAME === "string"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:71:        ? env.ANTHROPIC_DEFAULT_SONNET_MODEL_NAME
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:74:      typeof env.ANTHROPIC_DEFAULT_OPUS_MODEL === "string"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:75:        ? env.ANTHROPIC_DEFAULT_OPUS_MODEL
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:78:      typeof env.ANTHROPIC_DEFAULT_OPUS_MODEL_NAME === "string"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:79:        ? env.ANTHROPIC_DEFAULT_OPUS_MODEL_NAME
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:126: * 支持 ANTHROPIC_MODEL 和各类型默认模型
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:189:      if (field === "ANTHROPIC_MODEL") setClaudeModel(value);
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:190:      if (field === "ANTHROPIC_DEFAULT_HAIKU_MODEL")
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:192:      if (field === "ANTHROPIC_DEFAULT_HAIKU_MODEL_NAME")
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:194:      if (field === "ANTHROPIC_DEFAULT_SONNET_MODEL")
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:196:      if (field === "ANTHROPIC_DEFAULT_SONNET_MODEL_NAME")
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:198:      if (field === "ANTHROPIC_DEFAULT_OPUS_MODEL") setDefaultOpusModel(value);
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useModelState.ts:199:      if (field === "ANTHROPIC_DEFAULT_OPUS_MODEL_NAME")
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/en.json:1755:    "authFieldAuthToken": "ANTHROPIC_AUTH_TOKEN (Default)",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/en.json:1756:    "authFieldApiKey": "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/en.json:1770:    "stackModelDefaultHelp": "These models appear in Claude Code's /model menu and picking one sends requests straight to this provider. The first row is the default model and is also written as this card's ANTHROPIC_MODEL.",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/en.json:1790:    "fallbackModelHelpDirect": "Written to ANTHROPIC_MODEL: the main model Claude Code starts with. Background tasks use the Haiku tier instead.",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/en.json:2022:    "anthropicAuthFieldAuthToken": "ANTHROPIC_AUTH_TOKEN (Authorization)",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/en.json:2023:    "anthropicAuthFieldApiKey": "ANTHROPIC_API_KEY (x-api-key)",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/zh-TW.json:1756:    "authFieldAuthToken": "ANTHROPIC_AUTH_TOKEN（預設）",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/zh-TW.json:1757:    "authFieldApiKey": "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/zh-TW.json:1771:    "stackModelDefaultHelp": "這些模型會出現在 Claude Code 的 /model 裡，選中後請求直達這家。第一行是預設模型，也會寫成這張卡的 ANTHROPIC_MODEL。",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/zh-TW.json:1791:    "fallbackModelHelpDirect": "寫進 ANTHROPIC_MODEL，是 Claude Code 啟動時使用的主模型。背景任務另用 Haiku 那一檔。",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/zh-TW.json:2026:    "anthropicAuthFieldAuthToken": "ANTHROPIC_AUTH_TOKEN（Authorization）",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/zh-TW.json:2027:    "anthropicAuthFieldApiKey": "ANTHROPIC_API_KEY（x-api-key）",
+/tmp/cc-switch-upstream-20261101/tests/components/CodexFormFields.modelFetch.test.tsx:113:    anthropicAuthField: "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/helpers/opencodeFormUtils.ts:10:      ANTHROPIC_BASE_URL: "",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/helpers/opencodeFormUtils.ts:11:      ANTHROPIC_AUTH_TOKEN: "",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useBaseUrlState.ts:57:      const envUrl: unknown = config?.env?.ANTHROPIC_BASE_URL;
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/hooks/useBaseUrlState.ts:111:        config.env.ANTHROPIC_BASE_URL = sanitized;
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/KimiProviderForm.tsx:193:              "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/tests/components/CodexFormFields.catalogReorder.test.tsx:37:    anthropicAuthField: "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/tests/components/OpenTerminalDialog.test.tsx:39:      ANTHROPIC_BASE_URL: "https://relay.example.com",
+/tmp/cc-switch-upstream-20261101/tests/components/OpenTerminalDialog.test.tsx:40:      ANTHROPIC_AUTH_TOKEN: "sk-test",
+/tmp/cc-switch-upstream-20261101/tests/components/AddProviderDialog.test.tsx:264:        env: { ANTHROPIC_BASE_URL: "https://claude.base" },
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeFormFields.test.tsx:101:    apiKeyField: "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeFormFields.test.tsx:262:      "ANTHROPIC_DEFAULT_HAIKU_MODEL",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/tr.json:1732:    "authFieldAuthToken": "ANTHROPIC_AUTH_TOKEN (Varsayılan)",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/tr.json:1733:    "authFieldApiKey": "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/tr.json:1747:    "stackModelDefaultHelp": "Bu modeller Claude Code'nin /model menüsünde görünür ve bir tanesini seçtiğinizde istekler doğrudan bu sağlayıcıya gönderilir. İlk satır varsayılan modeldir ve bu kartın ANTHROPIC_MODEL'i olarak da yazılır.",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/tr.json:1767:    "fallbackModelHelpDirect": "ANTHROPIC_MODEL'e yazıldı: Claude Code ana modeliyle başlıyor. Arka plan görevleri bunun yerine Haiku katmanını kullanır.",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/tr.json:1994:    "anthropicAuthFieldAuthToken": "ANTHROPIC_AUTH_TOKEN (Yetkilendirme)",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/tr.json:1995:    "anthropicAuthFieldApiKey": "ANTHROPIC_API_KEY (x-api-key)",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/ja.json:1755:    "authFieldAuthToken": "ANTHROPIC_AUTH_TOKEN（デフォルト）",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/ja.json:1756:    "authFieldApiKey": "ANTHROPIC_API_KEY",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/ja.json:1770:    "stackModelDefaultHelp": "これらのモデルは Claude Code の /model に表示され、選ぶとこのプロバイダーへ直接送られます。先頭の行がデフォルトモデルで、このカードの ANTHROPIC_MODEL にも書き込まれます。",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/ja.json:1790:    "fallbackModelHelpDirect": "ANTHROPIC_MODEL に書き込まれ、Claude Code の起動時のメインモデルになります。バックグラウンドタスクは Haiku の枠を使います。",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/ja.json:2022:    "anthropicAuthFieldAuthToken": "ANTHROPIC_AUTH_TOKEN（Authorization）",
+/tmp/cc-switch-upstream-20261101/src/i18n/locales/ja.json:2023:    "anthropicAuthFieldApiKey": "ANTHROPIC_API_KEY（x-api-key）",
+/tmp/cc-switch-upstream-20261101/tests/components/UsageScriptModal.test.tsx:38:      ANTHROPIC_BASE_URL: "https://api.example.com",
+/tmp/cc-switch-upstream-20261101/tests/components/UsageScriptModal.test.tsx:39:      ANTHROPIC_AUTH_TOKEN: "sk-test",
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.modeHints.test.tsx:55:  /^写进 ANTHROPIC_MODEL，是 Claude Code 启动时用的主模型/;
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.modeHints.test.tsx:78:              ANTHROPIC_BASE_URL: baseUrl,
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.modeHints.test.tsx:79:              ANTHROPIC_AUTH_TOKEN: "sk-test",
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.modeHints.test.tsx:80:              ANTHROPIC_MODEL: "m-a",
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.modeHints.test.tsx:159:    // Haiku 档缺省时表单从 ANTHROPIC_MODEL 回填，只有显式清空才会空着。
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.modeHints.test.tsx:161:      ANTHROPIC_DEFAULT_HAIKU_MODEL: "",
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.modeHints.test.tsx:169:      ANTHROPIC_DEFAULT_HAIKU_MODEL: "m-h",
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.modeHints.test.tsx:177:    renderClaude(undefined, "https://relay.example", { ANTHROPIC_MODEL: "" });
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.modeHints.test.tsx:277:    renderClaude(undefined, "https://relay.example", { ANTHROPIC_MODEL: "" });
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.modeHints.test.tsx:286:      ANTHROPIC_MODEL: "",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:170:            ANTHROPIC_BASE_URL: "https://api.example.com",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:204:          env: { ANTHROPIC_BASE_URL: "https://api.githubcopilot.com" },
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:253:          ANTHROPIC_BASE_URL: "https://api.githubcopilot.com",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:254:          ANTHROPIC_AUTH_TOKEN: "test-token",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:291:            ANTHROPIC_BASE_URL: initialUrl,
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:292:            ANTHROPIC_AUTH_TOKEN: "test-token",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:320:        ANTHROPIC_BASE_URL: finalUrl,
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:321:        ANTHROPIC_AUTH_TOKEN: "test-token",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:330:        env: { ANTHROPIC_BASE_URL: "https://api.example.com" },
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:414:          ANTHROPIC_BASE_URL: "https://api.example.com",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:415:          ANTHROPIC_AUTH_TOKEN: "sk-test",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:452:          ANTHROPIC_BASE_URL: "https://api.example.com",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:453:          ANTHROPIC_AUTH_TOKEN: "sk-test",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:486:          ANTHROPIC_BASE_URL: "https://api.example.com",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:487:          ANTHROPIC_AUTH_TOKEN: "sk-test",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:519:          ANTHROPIC_BASE_URL: "https://api.example.com",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:520:          ANTHROPIC_AUTH_TOKEN: "sk-test",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:547:          ANTHROPIC_BASE_URL: "https://api.example.com",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:548:          ANTHROPIC_AUTH_TOKEN: "sk-test",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:567:            ANTHROPIC_BASE_URL: "https://api.example.com",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:568:            ANTHROPIC_AUTH_TOKEN: "sk-test",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:615:            ANTHROPIC_BASE_URL: "https://api.example.com",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:616:            ANTHROPIC_AUTH_TOKEN: "sk-test",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:655:            ANTHROPIC_BASE_URL: "https://api.example.com",
+/tmp/cc-switch-upstream-20261101/tests/components/ClaudeDesktopProviderForm.test.tsx:656:            ANTHROPIC_AUTH_TOKEN: "sk-test",
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:273:/** 列表的第一个模型（默认模型）写进 `ANTHROPIC_MODEL` 的样子：1M 模型带标记。 */
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:534:      if (appId !== "claude") return "ANTHROPIC_AUTH_TOKEN";
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:539:      if (env?.ANTHROPIC_API_KEY !== undefined) return "ANTHROPIC_API_KEY";
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:540:      return "ANTHROPIC_AUTH_TOKEN";
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:608:      const candidate = parsed.env?.ANTHROPIC_BASE_URL;
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:747:  // 列表的第一个就是默认模型：它一变（设为默认、删掉、改名），`ANTHROPIC_MODEL` 当场跟着变；
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:753:      handleModelChange("ANTHROPIC_MODEL", next);
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:829:    initialData?.meta?.apiKeyField === "ANTHROPIC_API_KEY"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:830:      ? "ANTHROPIC_API_KEY"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:831:      : "ANTHROPIC_AUTH_TOKEN";
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:2090:        localApiKeyField !== "ANTHROPIC_AUTH_TOKEN"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:2095:              localCodexAnthropicAuthField !== "ANTHROPIC_AUTH_TOKEN"
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/ProviderForm.tsx:2445:    setLocalApiKeyField(preset.apiKeyField ?? "ANTHROPIC_AUTH_TOKEN");
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderFormSettingsConfigSnapshot.test.tsx:21:  { env: { ANTHROPIC_BASE_URL: "https://api.old.example" } },
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderFormSettingsConfigSnapshot.test.tsx:29:      ANTHROPIC_BASE_URL: "https://api.old.example",
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderFormSettingsConfigSnapshot.test.tsx:30:      ANTHROPIC_AUTH_TOKEN: "token-typed-in-json-editor",
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderFormSettingsConfigSnapshot.test.tsx:104:    expect(readConfig().env?.ANTHROPIC_AUTH_TOKEN).toBe(
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderFormSettingsConfigSnapshot.test.tsx:111:    expect(config.env?.ANTHROPIC_BASE_URL).toBe("https://api.new.example");
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderFormSettingsConfigSnapshot.test.tsx:112:    expect(config.env?.ANTHROPIC_AUTH_TOKEN).toBe("token-typed-in-json-editor");
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderFormSettingsConfigSnapshot.test.tsx:119:    expect(readConfig().env?.ANTHROPIC_BASE_URL).toBe(
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderFormSettingsConfigSnapshot.test.tsx:127:    expect(config.env?.ANTHROPIC_BASE_URL).toBe("https://api.new.example");
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderFormSettingsConfigSnapshot.test.tsx:128:    expect(config.env?.ANTHROPIC_AUTH_TOKEN).toBe("token-typed-in-json-editor");
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderCard.usageExpansion.test.tsx:40:      env: { ANTHROPIC_BASE_URL: "https://example.com" },
+/tmp/cc-switch-upstream-20261101/src/components/providers/forms/GrokBuildProviderForm.tsx:139:      initialData?.meta?.apiKeyField ?? "ANTHROPIC_AUTH_TOKEN",
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.stackModels.test.tsx:52:  ANTHROPIC_BASE_URL: "https://relay.example",
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.stackModels.test.tsx:53:  ANTHROPIC_AUTH_TOKEN: "sk-test",
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.stackModels.test.tsx:54:  ANTHROPIC_MODEL: "m-a",
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.stackModels.test.tsx:55:  ANTHROPIC_DEFAULT_SONNET_MODEL: "m-s[1M]",
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.stackModels.test.tsx:56:  ANTHROPIC_DEFAULT_SONNET_MODEL_NAME: "Model S",
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.stackModels.test.tsx:152:  it("没动过列表时保存不写 stackModels，ANTHROPIC_MODEL 不变", async () => {
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.stackModels.test.tsx:158:    expect(settings.env.ANTHROPIC_MODEL).toBe("m-a");
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.stackModels.test.tsx:161:  it("删掉第一行，保存时 ANTHROPIC_MODEL 跟着新的第一行", async () => {
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.stackModels.test.tsx:173:    expect(settings.env.ANTHROPIC_MODEL).toBe("m-s[1M]");
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.stackModels.test.tsx:174:    expect(settings.env.ANTHROPIC_DEFAULT_SONNET_MODEL).toBe("m-s[1M]");
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.stackModels.test.tsx:177:  it("行里配了列表就用它；编辑后保存，第一行没变时 ANTHROPIC_MODEL 也不变", async () => {
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.stackModels.test.tsx:194:    expect(settings.env.ANTHROPIC_MODEL).toBe("m-a");
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.stackModels.test.tsx:201:    // 从最后一行删起：第一行一直没变，删光了也不碰 ANTHROPIC_MODEL。
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.stackModels.test.tsx:214:    expect(JSON.parse(values.settingsConfig).env.ANTHROPIC_MODEL).toBe("m-a");
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.stackModels.test.tsx:227:    expect(settings.env.ANTHROPIC_MODEL).toBe("m-a");
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.stackModels.test.tsx:244:    expect(settings.env.ANTHROPIC_DEFAULT_SONNET_MODEL).toBe("m-s[1M]");
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderForm.stackModels.test.tsx:245:    expect(settings.env.ANTHROPIC_MODEL).toBe("m-a");
+/tmp/cc-switch-upstream-20261101/tests/components/ProviderList.test.tsx:922:        env: { ANTHROPIC_BASE_URL: "https://api.relay-example.com" },
+/tmp/cc-switch-upstream-20261101/tests/components/UsageFooter.tokenPlanBalance.test.tsx:14:      env: { ANTHROPIC_BASE_URL: "https://open.bigmodel.cn/api/anthropic" },
+/tmp/cc-switch-upstream-20261101/tests/components/UsagePolling.test.tsx:76:          env: { ANTHROPIC_BASE_URL: "https://example.com" },

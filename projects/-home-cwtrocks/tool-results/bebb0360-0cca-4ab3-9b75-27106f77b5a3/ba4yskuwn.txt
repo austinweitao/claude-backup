@@ -1,0 +1,222 @@
+/tmp/cc-switch-upstream-20261101/src-tauri/src/lib.rs:72:    remove_server_from_grokbuild, sync_enabled_to_claude, sync_enabled_to_codex,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/lib.rs:1540:            commands::get_claude_desktop_default_routes,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/lib.rs:1745:            commands::set_proxy_route,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/hermes_config.rs:1703:            set_provider("openrouter", config).unwrap();
+/tmp/cc-switch-upstream-20261101/src-tauri/src/hermes_config.rs:1718:            set_provider("openrouter", config2).unwrap();
+/tmp/cc-switch-upstream-20261101/src-tauri/src/hermes_config.rs:2192:            set_title("  provider: openrouter\n  model: google/gemini-flash\n");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/stack.rs:7://! 都指向默认那家列表里的第一个模型（[`claude_route_default`]），平时用哪个由用户在
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/stack.rs:397:    let Ok(routes) = crate::claude_desktop_config::configured_proxy_model_routes(provider) else {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/stack.rs:471:/// [`claude_route_default`]）。
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/stack.rs:562:pub fn claude_route_default(members: &[Member]) -> Option<StackModel> {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/stack.rs:564:    claude_models(&route.key, &route.provider)
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/stack.rs:1205:    fn a_claude_route_publishes_its_whole_list_and_leads_with_its_default() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/stack.rs:1210:            claude_published(&members(route))
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/stack.rs:1219:        assert_eq!(claude_route_default(&members(None)), None);
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/stack.rs:1220:        let default = claude_route_default(&members(Some("zhipu"))).unwrap();
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/stack.rs:1256:        let default = claude_route_default(&published).unwrap();
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/stack.rs:1461:                claude_desktop_model_routes: routes
+/tmp/cc-switch-upstream-20261101/src-tauri/src/session_manager/terminal/mod.rs:452:            build_shell_command("claude --resume abc-123", None),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/session_manager/terminal/mod.rs:461:            build_otty_tab_args("claude --resume abc-123", Some("/tmp/project-$(id -un)")),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/session_manager/terminal/mod.rs:479:            build_otty_window_args("claude --resume abc-123", Some("/tmp/project dir")),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/session_manager/terminal/mod.rs:581:            build_shell_command("claude --resume x", Some("/tmp/$(id -un)")),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/codex_history_migration.rs:2939:        let config = "model = \"gpt-5.5\"\n\n[model_providers.custom]\nname = \"custom\"\nbase_url = \"http://127.0.0.1:15721/v1\"\nexperimental_bearer_token = \"PROXY_MANAGED\"\n";
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/usage/logger.rs:95:    /// 供应商类型 (claude, claude_auth, codex, gemini, gemini_cli, openrouter)
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/tests.rs:899:fn test_build_claude_provider_preserves_custom_env_fields() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/tests.rs:968:fn test_build_claude_provider_without_config_unchanged() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/tests.rs:1699:fn test_api_format_marks_routed_formats_on_claude_codex_and_grok() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/codex_config.rs:316:        .is_none_or(|value| value.is_null() || value.as_str() == Some("PROXY_MANAGED"));
+/tmp/cc-switch-upstream-20261101/src-tauri/src/codex_config.rs:5437:                    settings: &route,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/codex_config.rs:5540:                    settings: &route,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/codex_config.rs:5854:        let plain = codex_model_catalog_from_settings(&route_settings, route_text, profile)
+/tmp/cc-switch-upstream-20261101/src-tauri/src/codex_config.rs:5862:                settings: &route_settings,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/codex_config.rs:5949:        let route_settings = json!({ "modelCatalog": { "models": [{ "model": "route-model" }] } });
+/tmp/cc-switch-upstream-20261101/src-tauri/src/codex_config.rs:5955:                settings: &route_settings,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/provider.rs:335:        AppType::Claude | AppType::ClaudeDesktop => build_claude_settings(request),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/deeplink/provider.rs:573:fn build_claude_settings(request: &DeepLinkImportRequest) -> serde_json::Value {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:185:/// 列表里的第一个，见 [`stack::claude_route_default`]；路由模式为 `None`）。`others` 是其余
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:197:        claude_proxy_auth(route),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:403:            let stack_default = stack::claude_route_default(&members);
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:494:            let profile = claude_desktop_config::route_profile(
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:842:    state.proxy_service.set_active_target(app, &route).await;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:1155:pub async fn set_route(
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:1249:            claude_desktop_config::configured_proxy_model_routes(provider).map_err(err)?;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:1491:    if let Some(settings) = codex_direct::settings_without_row_catalog(&route) {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:1494:            .update_provider_settings_config(app.as_str(), &route.id, &settings)
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:1613:    let members = published_members(state, app, &settled_stack(app)?, &route)?;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2073:            claude_contract(&route, "http://127.0.0.1:15721", &[], None, &[&other]);
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2780:            let result = set_route(&state, &AppType::Claude, "b").await.unwrap();
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2792:        let result = set_route(&state, &AppType::Claude, "a").await.unwrap();
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2801:        let result = set_route(&state, &AppType::Claude, "b").await.unwrap();
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:2807:        let result = set_route(&state, &AppType::Claude, "b").await.unwrap();
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:3175:                r#"{"env":{"ANTHROPIC_BASE_URL":"http://127.0.0.1:15721","ANTHROPIC_AUTH_TOKEN":"PROXY_MANAGED"},"hooks":{}}"#,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:3252:                "# my notes\nGEMINI_SANDBOX=true\nGEMINI_API_KEY=PROXY_MANAGED\nGOOGLE_GEMINI_BASE_URL={proxy_url}\n"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:3258:        assert!(!text.contains("PROXY_MANAGED"), "{text}");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:3301:        let error = resync_routes(&state).await.expect_err("claude fails");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:3340:        fs::write(settings_path(), &routed).unwrap();
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:3929:experimental_bearer_token = "PROXY_MANAGED"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:4118:        set_route(&state, &AppType::Codex, "b")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:5019:        assert!(env.contains("GEMINI_API_KEY=PROXY_MANAGED"), "{env}");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:6001:    async fn setting_the_route_in_direct_mode_only_records_it() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:6011:        set_route(&state, &AppType::Claude, "kimi")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:6022:        set_route(&state, &AppType::Claude, "missing")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:6025:        set_route(&state, &AppType::Claude, "official")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:6037:        set_route(&state, &AppType::Claude, "zhipu")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:6157:            claude_desktop_model_routes: [(
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:6182:    async fn claude_desktop_route_mode_writes_the_gateway_and_keeps_the_server_running() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:6231:            .claude_desktop_model_routes
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:6340:        meta.claude_desktop_model_routes = [(
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:6401:            for route in meta.claude_desktop_model_routes.values_mut() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:6475:    async fn claude_desktop_on_a_mapping_card_starts_in_route_mode_after_upgrade() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:6587:        let old = crate::claude_desktop_config::route_profile(
+/tmp/cc-switch-upstream-20261101/src-tauri/src/mode/controller.rs:7084:            set_route(&state, &AppType::Codex, "disabled")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/server.rs:306:            .route("/claude/v1/messages", post(handlers::handle_messages))
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/grok.rs:404:    const PLACEHOLDER: &str = "PROXY_MANAGED";
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/grok.rs:570:api_key = "PROXY_MANAGED"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:62:        route_id: "claude-sonnet-5",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:82:        route_id: "claude-fable-5",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:623:        .map(|meta| &meta.claude_desktop_model_routes)
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:635:        if !is_claude_safe_model_id(route_id) {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:637:                "claude_desktop.provider.route_invalid",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:639:                    "Claude Desktop 直连模型必须使用 claude-* 或 anthropic/claude-* 名称: {route_id}"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:642:                    "Claude Desktop direct model must use a claude-* or anthropic/claude-* name: {route_id}"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:688:            .is_none_or(|meta| meta.claude_desktop_model_routes.is_empty())
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:705:        routes.sort_by_key(|route| (claude_role_rank(&route.route_id), route.route_id.clone()));
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:719:        .map(|meta| &meta.claude_desktop_model_routes)
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:722:                "claude_desktop.provider.routes_missing",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:731:        .filter(|route_id| is_claude_safe_model_id(route_id))
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:744:        let repaired_route_id = if is_claude_safe_model_id(route_id) {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:759:                    (!is_claude_safe_model_id(route_id)).then(|| upstream_model.to_string())
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:766:        claude_role_rank(&a.route_id)
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:767:            .cmp(&claude_role_rank(&b.route_id))
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:774:            "claude_desktop.provider.routes_missing",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:792:/// Desktop 按新模型组请求。只换用户自己的键：修复非法 route 时借来的 `claude-haiku-4-5`
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:799:    crate::live::project::claude::point_release_client_id(&route_id, upstream_model)
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:898:    if uses_default_proxy_routes(provider) && is_claude_safe_model_id(requested) {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:915:            // 简短 route_id(claude-haiku-4-5)不精确相等。按 opus/haiku/fable/sonnet
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:925:                .find(|route| claude_role_keyword(&route.route_id) == Some(role))
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:934:                                .find(|route| claude_role_keyword(&route.route_id) == Some("opus"))
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:942:                "claude_desktop.provider.route_unknown",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:982:        .claude_desktop_model_routes
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:1835:            claude_desktop_model_routes: std::collections::HashMap::from([(
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:1860:            claude_desktop_model_routes: std::collections::HashMap::from([(
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:1888:            claude_desktop_model_routes: std::collections::HashMap::from([(
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:1906:            claude_desktop_model_routes: std::collections::HashMap::from([(
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:1999:            claude_desktop_model_routes: [
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2053:            .claude_desktop_model_routes = [
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2092:            .claude_desktop_model_routes
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2147:    fn claude_desktop_native_default_routes_preserve_requested_model_versions() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2166:    fn claude_desktop_native_default_routes_follow_tier_order() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2185:    fn claude_desktop_mapping_provider_still_requires_explicit_routes() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2191:            .claude_desktop_model_routes
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2201:    fn claude_desktop_default_routes_do_not_bypass_native_provider_validation() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2267:    fn claude_desktop_proxy_maps_known_route_and_rejects_unknown_route() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2298:            .claude_desktop_model_routes = std::collections::HashMap::from([
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2299:            ("claude-opus-5".to_string(), route("claude-opus-5.5")),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2302:                route("anthropic/claude-sonnet-5-5-20261001"),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2304:            ("claude-haiku-4-5".to_string(), route("glm-5")),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2341:            .claude_desktop_model_routes
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2344:                route("claude-opus-5-5-thinking"),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2373:                .claude_desktop_model_routes = std::collections::HashMap::from([
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2374:                ("claude-sonnet-5".to_string(), route("glm-5")),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2375:                ("claude-haiku-4-5".to_string(), route(upstream)),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2422:            .claude_desktop_model_routes
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2423:            .insert("claude-haiku-5-5".to_string(), route("minimax-m3"));
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2438:        // （claude-haiku-4-5-20251001），与 manifest 的简短 route_id（claude-haiku-4-5）
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2445:            .claude_desktop_model_routes = std::collections::HashMap::from([
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2501:            .claude_desktop_model_routes = std::collections::HashMap::from([
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2544:    fn claude_desktop_proxy_fable_without_opus_route_still_errors() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2551:            .claude_desktop_model_routes = std::collections::HashMap::from([(
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2569:    fn claude_desktop_proxy_maps_fable_to_dedicated_route() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2577:            .claude_desktop_model_routes = std::collections::HashMap::from([
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2628:            .claude_desktop_model_routes = current_routes;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2649:            .claude_desktop_model_routes = legacy_routes;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2754:    fn claude_desktop_proxy_repairs_legacy_unsafe_route_without_colliding() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2759:            claude_desktop_model_routes: std::collections::HashMap::from([
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2794:        assert_eq!(repaired.route_id, "claude-opus-5");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2801:        assert_eq!(repaired_old.route_id, "claude-haiku-4-5");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2821:    fn claude_desktop_proxy_strips_1m_suffix_before_route_lookup() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/claude_desktop_config.rs:2827:            .claude_desktop_model_routes = std::collections::HashMap::from([
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/gemini.rs:231:            GeminiProjection::proxy_contract(&route, "http://127.0.0.1:15721", "PROXY_MANAGED");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/gemini.rs:237:                (API_KEY_ENV.into(), "PROXY_MANAGED".into()),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/usage_stats.rs:2412:        // 以原始别名落库的行（如 openrouter/anthropic/claude-sonnet-4.5:free），
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/usage_stats.rs:5948:        // Claude Desktop 旧版/异常包装的非 Anthropic route：claude-gpt-5.5 → gpt-5.5
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:199:pub const PROXY_TOKEN_PLACEHOLDER: &str = "PROXY_MANAGED";
+/tmp/cc-switch-upstream-20261101/src-tauri/src/live/project/claude.rs:229:/// （`mode::stack::claude_route_default`）。
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/proxy.rs:116:pub async fn set_proxy_route(
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/proxy.rs:123:    let result = crate::mode::controller::set_route(state.inner(), &app, &provider_id).await;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/mod.rs:467:    fn test_from_app_type_claude_openrouter() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:317:pub fn get_claude_desktop_default_routes(
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:319:    crate::claude_desktop_config::default_proxy_routes()
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:349:        } else if let Some(routes) = suggested_claude_desktop_routes(provider) {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:351:            meta.claude_desktop_model_routes = routes;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:428:pub(crate) fn suggested_claude_desktop_routes(
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:532:        let primary_route = crate::claude_desktop_config::DEFAULT_PROXY_ROUTES[0].route_id;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1095:    use super::suggested_claude_desktop_routes;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1123:        let routes = suggested_claude_desktop_routes(&p).expect("routes built");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1124:        let r = routes.get("claude-sonnet-5").expect("sonnet route present");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1142:        let routes = suggested_claude_desktop_routes(&p).expect("routes built");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1143:        let r = routes.get("claude-sonnet-5").expect("sonnet route present");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1151:    fn route_uses_claude_code_model_name_as_label_override() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1159:        let routes = suggested_claude_desktop_routes(&p).expect("routes built");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1160:        let r = routes.get("claude-sonnet-5").expect("sonnet route present");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1174:        let routes = suggested_claude_desktop_routes(&p).expect("routes built");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1175:        let r = routes.get("claude-sonnet-5").expect("sonnet route present");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1189:        let routes = suggested_claude_desktop_routes(&p).expect("routes built");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1190:        let r = routes.get("claude-sonnet-5").expect("sonnet route present");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1206:        let routes = suggested_claude_desktop_routes(&p).expect("routes built");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1208:        let r = routes.get("claude-sonnet-5").expect("merged route present");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1224:        let routes = suggested_claude_desktop_routes(&p).expect("routes built");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1226:        let r = routes.get("claude-sonnet-5").expect("merged route present");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1240:        let routes = suggested_claude_desktop_routes(&p).expect("routes built");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1242:        assert_eq!(routes.get("claude-sonnet-5").unwrap().model, "GLM-4.6");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1243:        assert_eq!(routes.get("claude-opus-5").unwrap().model, "GLM-4-Air");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1244:        assert_eq!(routes.get("claude-haiku-4-5").unwrap().model, "GLM-4-Flash");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1264:        let routes = suggested_claude_desktop_routes(&p).expect("routes built");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1281:        let routes = suggested_claude_desktop_routes(&p).expect("routes built");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1282:        assert!(routes.contains_key("claude-sonnet-5"));
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1283:        assert!(!routes.contains_key("claude-claude-sonnet-4-5-20250929"));
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/provider.rs:1285:            routes.get("claude-sonnet-5").expect("route").label_override,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/model_fetch.rs:625:        let c = build_models_url_candidates("https://www.right.codes/claude", false, None).unwrap();
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:34:/// 优先级：meta.apiFormat > settings_config.api_format > openrouter_compat_mode > 默认 "anthropic"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:75:    let raw = provider.settings_config.get("openrouter_compat_mode");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2320:                prompt_cache_key: Some("claude-cache-route".to_string()),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/providers/claude.rs:2334:        assert_eq!(transformed["prompt_cache_key"], "claude-cache-route");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/provider_router.rs:384:        let breaker = router.get_or_create_circuit_breaker("claude:test").await;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/provider_router.rs:405:        let providers = router.select_providers("claude").await.unwrap();
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/provider_router.rs:438:        let providers = router.select_providers("claude").await.unwrap();
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/provider_router.rs:470:        let providers = router.select_providers("claude").await.unwrap();
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/provider_router.rs:584:        let providers = router.select_providers("claude").await.unwrap();
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/provider_router.rs:587:        assert!(router.allow_provider_request("b", "claude").await.allowed);
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/provider_router.rs:624:        let first = router.allow_provider_request("a", "claude").await;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/provider_router.rs:629:        let second = router.allow_provider_request("a", "claude").await;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/provider_router.rs:638:        let third = router.allow_provider_request("a", "claude").await;
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/forwarder.rs:48:const PROXY_AUTH_PLACEHOLDER: &str = "PROXY_MANAGED";
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/forwarder.rs:1458:        // Claude Desktop proxy 模式必须先把 Desktop 可见的 claude-* route
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/forwarder.rs:4251:        "Managed account proxy auth was not resolved; PROXY_MANAGED must not be sent upstream"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/forwarder.rs:5218:            HeaderValue::from_static("Bearer PROXY_MANAGED"),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/forwarder.rs:5229:            ProxyError::AuthError(message) if message.contains("PROXY_MANAGED")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/forwarder.rs:5239:            ProxyError::AuthError(message) if message.contains("PROXY_MANAGED")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/forwarder.rs:5248:            HeaderValue::from_static("Bearer PROXY_MANAGED"),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/forwarder.rs:5259:            ProxyError::AuthError(message) if message.contains("PROXY_MANAGED")
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/forwarder.rs:5268:            HeaderValue::from_static("Bearer PROXY_MANAGED"),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/forwarder.rs:5672:            HeaderValue::from_static("Bearer PROXY_MANAGED"),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/proxy/forwarder.rs:8631:                claude_desktop_model_routes: [(
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/proxy.rs:185:        let [claude, codex, gemini, grokbuild, claude_desktop] =
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/proxy.rs:275:    /// 客户端文件里有没有接管占位符 `PROXY_MANAGED`（旧版接管的遗留物，或新版接上代理
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:506:    pub claude_desktop_model_routes: HashMap<String, ClaudeDesktopModelRoute>,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/provider.rs:1631:    fn resolve_credentials_claude_openrouter_fallback() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/misc.rs:7335:            build_provider_command_line("/bin/zsh", &claude, None),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/misc.rs:7339:            build_provider_command_line("/bin/bash", &claude, Some(Path::new("/tmp/project"))),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/misc.rs:7440:            build_provider_command_line("/usr/bin/fish", "claude", Some(Path::new("/tmp/a\\'b"))),
+/tmp/cc-switch-upstream-20261101/src-tauri/src/commands/misc.rs:11167:        let claude_paths = build_tool_search_paths("claude");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/codex_terminal.rs:536:experimental_bearer_token = "PROXY_MANAGED"
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/claude_official.rs:252:        "This account is Claude Code's current sign-in, but Claude Code is set to another provider or the local router, so a new terminal wouldn't use this account. Switch to this card (or any official card) first, then open the terminal.",
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/codex_direct.rs:794:pub(crate) fn settings_without_row_catalog(route: &Provider) -> Option<Value> {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/codex_direct.rs:796:    let mut settings = route.settings_config.clone();
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/codex_direct.rs:947:            settings: &route.settings_config,
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/live.rs:1086:    // PROXY_MANAGED 占位符和本地代理地址，不是用户的真实配置。一旦导入，
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:2117:    async fn editing_the_routed_claude_provider_rewrites_the_proxy_contract() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:2188:        assert_eq!(env["ANTHROPIC_API_KEY"], "PROXY_MANAGED");
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:2315:    async fn update_claude_desktop_route_provider_rewrites_profile_in_route_mode() {
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:2342:            claude_desktop_model_routes: std::collections::HashMap::from([(
+/tmp/cc-switch-upstream-20261101/src-tauri/src/services/provider/mod.rs:2385:            claude_desktop_model_routes: std::collections::HashMap::from([(

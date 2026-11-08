@@ -5,7 +5,7 @@
       "repo": "anthropics/claude-plugins-official"
     },
     "installLocation": "/home/cwtrocks/.claude/plugins/marketplaces/claude-plugins-official",
-    "lastUpdated": "2026-08-30T03:40:27.538Z"
+    "lastUpdated": "2026-11-01T06:52:57.869Z"
   },
   "understand-anything": {
     "source": {
@@ -21,7 +21,7 @@
       "repo": "thedotmack/claude-mem"
     },
     "installLocation": "/home/cwtrocks/.claude/plugins/marketplaces/thedotmack",
-    "lastUpdated": "2026-08-30T03:40:27.241Z",
+    "lastUpdated": "2026-11-01T06:58:54.902Z",
     "autoUpdate": true
   }
 }
