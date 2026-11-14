@@ -36,7 +36,7 @@
     "workflow-size-prompting": 231,
     "plugin-disuse-review": 231
   },
-  "promptQueueUseCount": 343,
+  "promptQueueUseCount": 345,
   "btwUseCount": 21,
   "unpinOpus47LaunchEffort": true,
   "unpinOpus48LaunchEffort": true,
@@ -87,8 +87,8 @@
       "lastUsedNumStartups": 167
     },
     "claude-mem@thedotmack": {
-      "usageCount": 49763,
-      "lastUsedAt": 1794103173124,
+      "usageCount": 50187,
+      "lastUsedAt": 1794618043163,
       "lastUsedNumStartups": 231
     },
     "github@claude-plugins-official": {
@@ -97,8 +97,8 @@
       "lastUsedNumStartups": 149
     },
     "claude-mem@inline": {
-      "usageCount": 27,
-      "lastUsedAt": 1794101177923,
+      "usageCount": 36,
+      "lastUsedAt": 1794617127620,
       "lastUsedNumStartups": 231
     }
   },
