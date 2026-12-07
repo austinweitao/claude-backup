@@ -5,15 +5,13 @@
     "API_TIMEOUT_MS": "3000000",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
     "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-haiku-5-5",
-    "ANTHROPIC_DEFAULT_HAIKU_MODEL_NAME": "grok-4.7",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL_NAME": "claude-opus-5-5",
     "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-5[1M]",
-    "ANTHROPIC_DEFAULT_SONNET_MODEL_NAME": "grok-4.7",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL_NAME": "claude-opus-5-5",
     "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-5[1M]",
-    "ANTHROPIC_DEFAULT_OPUS_MODEL_NAME": "grok-4.7",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL_NAME": "claude-fable-5-2",
     "ANTHROPIC_DEFAULT_FABLE_MODEL": "claude-fable-5[1M]",
-    "ANTHROPIC_DEFAULT_FABLE_MODEL_NAME": "grok-4.7",
-    "CLAUDE_CODE_SUBAGENT_MODEL": "grok-4.7[1M]",
-    "CLAUDE_CODE_AUTO_MODE_SERVER": "0"
+    "ANTHROPIC_DEFAULT_FABLE_MODEL_NAME": "claude-fable-5-2"
   },
   "permissions": {
     "allow": [
@@ -33,6 +31,7 @@
     ],
     "defaultMode": "auto"
   },
+  "model": "opus",
   "enableAllProjectMcpServers": true,
   "hooks": {
     "SessionStart": [

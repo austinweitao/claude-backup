@@ -77,5 +77,8 @@
   "enableAllProjectMcpServers": true,
   "enabledMcpjsonServers": [
     "fetch"
-  ]
+  ],
+  "enabledPlugins": {
+    "claude-mem@thedotmack": false
+  }
 }
